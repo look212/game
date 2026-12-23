@@ -16,7 +16,7 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
   <h2>게임 목록</h2>
   <ul>
     {games.map((g) => (
-      <li><a href={`${base}games/${g.slug}/`}>{g.title}</a> - {g.summary}</li>
+      <li><a href={`${base}${g.slug}/`}>{g.title}</a> - {g.summary}</li>
     ))}
   </ul>
   <h2>이미지 출처</h2>
