@@ -311,8 +311,8 @@
  {
   "singer": "핑클",
   "title": "화이트",
-  "youtubeId": "azfvnow",
-  "status": "dead"
+  "youtubeId": "p9edF8_pkJU",
+  "status": "ok"
  },
  {
   "singer": "핑클",
@@ -1598,10 +1598,9 @@
  {
   "singer": "SHINee",
   "title": "Ring Ding Dong",
-  "youtubeId": "bm8oWRpQ5lM",
-  "startSec": 8,
+  "youtubeId": "roughtzsCDI",
   "soundcloudId": "5902101",
-  "status": "dead",
+  "status": "ok",
   "soundcloudStatus": "ok"
  },
  {
@@ -2275,10 +2274,9 @@
  {
   "singer": "티아라",
   "title": "Roly-Poly",
-  "youtubeId": "sF2quESVb9Y",
-  "startSec": 8,
+  "youtubeId": "FwSDuCYsRKs",
   "soundcloudId": "1164027724",
-  "status": "dead",
+  "status": "ok",
   "soundcloudStatus": "dead"
  },
  {
@@ -2293,10 +2291,9 @@
  {
   "singer": "티아라",
   "title": "Lovey-Dovey",
-  "youtubeId": "qZmNxCx01T8",
-  "startSec": 37,
+  "youtubeId": "whL-2sa708A",
   "soundcloudId": "65243094",
-  "status": "dead",
+  "status": "ok",
   "soundcloudStatus": "dead"
  },
  {
@@ -4387,8 +4384,8 @@
  {
   "singer": "지누션",
   "title": "말해줘",
-  "youtubeId": "aVHPoC2jdxQ",
-  "status": "dead"
+  "youtubeId": "Jb4ClasNrrw",
+  "status": "ok"
  },
  {
   "singer": "김종국",
@@ -4405,8 +4402,8 @@
  {
   "singer": "LE SSERAFIM (르세라핌)",
   "title": "FEARLESS",
-  "youtubeId": "9NuiUBwVDwQ",
-  "status": "dead"
+  "youtubeId": "4vbDFu0PUew",
+  "status": "ok"
  },
  {
   "singer": "NewJeans (뉴진스)",
@@ -4455,5 +4452,245 @@
   "soundcloudId": "1219737598",
   "status": "ok",
   "soundcloudStatus": "ok"
+ },
+ {
+  "singer": "NewJeans (뉴진스)",
+  "title": "Ditto",
+  "youtubeId": "pSUydWEqKwE",
+  "status": "ok"
+ },
+ {
+  "singer": "NewJeans (뉴진스)",
+  "title": "OMG",
+  "youtubeId": "_ZAgIHmHLdc",
+  "status": "ok"
+ },
+ {
+  "singer": "NewJeans (뉴진스)",
+  "title": "Super Shy",
+  "youtubeId": "ArmDp-zijuc",
+  "status": "ok"
+ },
+ {
+  "singer": "IVE (아이브)",
+  "title": "I AM",
+  "youtubeId": "6ZUIwj3FgUY",
+  "status": "ok"
+ },
+ {
+  "singer": "IVE (아이브)",
+  "title": "Kitsch",
+  "youtubeId": "pG6iaOMV46I",
+  "status": "ok"
+ },
+ {
+  "singer": "(여자)아이들",
+  "title": "퀸카 (Queencard)",
+  "youtubeId": "7HDeem-JaSY",
+  "status": "ok"
+ },
+ {
+  "singer": "aespa (에스파)",
+  "title": "Spicy",
+  "youtubeId": "Os_heh8vPfs",
+  "status": "ok"
+ },
+ {
+  "singer": "박재정",
+  "title": "헤어지자 말해요",
+  "youtubeId": "yFlxYHjHYAw",
+  "status": "ok"
+ },
+ {
+  "singer": "AKMU (악뮤)",
+  "title": "Love Lee",
+  "youtubeId": "EIz09kLzN9k",
+  "status": "ok"
+ },
+ {
+  "singer": "부석순",
+  "title": "파이팅 해야지",
+  "youtubeId": "mBXBOLG06Wc",
+  "status": "ok"
+ },
+ {
+  "singer": "aespa (에스파)",
+  "title": "Supernova",
+  "youtubeId": "phuiiNCxRMg",
+  "status": "ok"
+ },
+ {
+  "singer": "TWS (투어스)",
+  "title": "첫 만남은 계획대로 되지 않아",
+  "youtubeId": "hVAc1Vf2ITU",
+  "status": "ok"
+ },
+ {
+  "singer": "(여자)아이들",
+  "title": "나는 아픈 건 딱 질색이니까",
+  "youtubeId": "ATK7gAaZTOM",
+  "status": "ok"
+ },
+ {
+  "singer": "아이유",
+  "title": "Love wins all",
+  "youtubeId": "JleoAppaxi0",
+  "status": "ok"
+ },
+ {
+  "singer": "ILLIT (아일릿)",
+  "title": "Magnetic",
+  "youtubeId": "Vk5-c_v4gMU",
+  "status": "ok"
+ },
+ {
+  "singer": "비비",
+  "title": "밤양갱",
+  "youtubeId": "smdmEhkIRVc",
+  "status": "ok"
+ },
+ {
+  "singer": "QWER",
+  "title": "고민중독",
+  "youtubeId": "phsDrsw-tzc",
+  "status": "ok"
+ },
+ {
+  "singer": "NewJeans (뉴진스)",
+  "title": "How Sweet",
+  "youtubeId": "Q3K0TOvTOno",
+  "status": "ok"
+ },
+ {
+  "singer": "ROSÉ, Bruno Mars",
+  "title": "APT.",
+  "youtubeId": "ekr2nIex040",
+  "status": "ok"
+ },
+ {
+  "singer": "DAY6 (데이식스)",
+  "title": "HAPPY",
+  "youtubeId": "l-H4QHLC-Uc",
+  "status": "ok"
+ },
+ {
+  "singer": "HUNTR/X",
+  "title": "Golden",
+  "youtubeId": "yebNIHKAC4A",
+  "status": "ok"
+ },
+ {
+  "singer": "Saja Boys",
+  "title": "Soda Pop",
+  "youtubeId": "hAyPTJFgFEs",
+  "status": "ok"
+ },
+ {
+  "singer": "IVE (아이브)",
+  "title": "REBEL HEART",
+  "youtubeId": "g36q0ZLvygQ",
+  "status": "ok"
+ },
+ {
+  "singer": "JENNIE",
+  "title": "like JENNIE",
+  "youtubeId": "JSFG-IE8n_c",
+  "status": "ok"
+ },
+ {
+  "singer": "BLACKPINK",
+  "title": "뛰어 (JUMP)",
+  "youtubeId": "CgCVZdcKcqY",
+  "status": "ok"
+ },
+ {
+  "singer": "ALLDAY PROJECT",
+  "title": "FAMOUS",
+  "youtubeId": "VjvzYjU1mY0",
+  "status": "ok"
+ },
+ {
+  "singer": "BOYNEXTDOOR",
+  "title": "오늘만 I LOVE YOU",
+  "youtubeId": "B4mLKcVIERs",
+  "status": "ok"
+ },
+ {
+  "singer": "10CM",
+  "title": "너에게 닿기를",
+  "youtubeId": "Ry1RrIVyl1M",
+  "status": "ok"
+ },
+ {
+  "singer": "aespa (에스파)",
+  "title": "Dirty Work",
+  "youtubeId": "M2WTUoy4y6E",
+  "status": "ok"
+ },
+ {
+  "singer": "G-DRAGON",
+  "title": "TOO BAD",
+  "youtubeId": "o9DhvbqYzns",
+  "status": "ok"
+ },
+ {
+  "singer": "화사",
+  "title": "Good Goodbye",
+  "youtubeId": "Qe8fa4b5xNU",
+  "status": "ok"
+ },
+ {
+  "singer": "KiiiKiii",
+  "title": "404 (New Era)",
+  "youtubeId": "zhHB4dZTChw",
+  "status": "ok"
+ },
+ {
+  "singer": "IVE (아이브)",
+  "title": "BANG BANG",
+  "youtubeId": "9qkpcLK422o",
+  "status": "ok"
+ },
+ {
+  "singer": "BTS (방탄소년단)",
+  "title": "SWIM",
+  "youtubeId": "b4iVv91Z6lY",
+  "status": "ok"
+ },
+ {
+  "singer": "AKMU (악뮤)",
+  "title": "기쁨, 슬픔, 아름다운 마음",
+  "youtubeId": "SNn_H_Q2moo",
+  "status": "ok"
+ },
+ {
+  "singer": "AKMU (악뮤)",
+  "title": "소문의 낙원",
+  "youtubeId": "D54StAZFUrc",
+  "status": "ok"
+ },
+ {
+  "singer": "CORTIS (코르티스)",
+  "title": "REDRED",
+  "youtubeId": "U6BDbXIah-Y",
+  "status": "ok"
+ },
+ {
+  "singer": "I.O.I",
+  "title": "갑자기",
+  "youtubeId": "Jxgbfc89hNI",
+  "status": "ok"
+ },
+ {
+  "singer": "Hearts2Hearts",
+  "title": "RUDE!",
+  "youtubeId": "F7sGJVUrkjQ",
+  "status": "ok"
+ },
+ {
+  "singer": "소연",
+  "title": "퇴사할게여",
+  "youtubeId": "7mDDM0eBWR0",
+  "status": "ok"
  }
 ]

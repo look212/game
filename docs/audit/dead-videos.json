@@ -1,304 +1,171 @@
 {
   "checkedAt": "2026-12-23",
   "counts": {
-    "youtube:ok": 908,
-    "youtube:dead": 11,
-    "youtube:restricted": 1,
+    "youtube:ok": 960,
     "soundcloud:ok": 163,
     "soundcloud:dead": 23
   },
   "dead": [
     {
-      "category": "movie",
-      "work": "범죄와의 전쟁",
-      "singer": "장기하와 얼굴들",
-      "title": "풍문으로 들었소",
-      "youtubeId": "OLAK5uy_ny",
-      "status": "dead",
-      "http": 400
-    },
-    {
-      "category": "movie",
-      "work": "엑시트",
-      "singer": "이승환",
-      "title": "슈퍼히어로",
-      "youtubeId": "opPFWdpCO8c",
-      "status": "dead",
-      "http": 404
-    },
-    {
-      "category": "movie",
-      "work": "첨밀밀",
-      "singer": "등려군",
-      "title": "월량대표아적심",
-      "youtubeId": "0cvGxLtifIk",
-      "status": "dead",
-      "http": 404
-    },
-    {
-      "category": "movie",
-      "work": "슈퍼맨",
-      "singer": "John Williams",
-      "title": "Theme from Superman",
-      "youtubeId": "H73BnAwmG94",
-      "status": "restricted",
-      "http": 401
-    },
-    {
-      "category": "music",
-      "work": "",
-      "singer": "핑클",
-      "title": "화이트",
-      "youtubeId": "azfvnow",
-      "status": "dead",
-      "http": 400
-    },
-    {
-      "category": "music",
-      "work": "",
-      "singer": "SHINee",
-      "title": "Ring Ding Dong",
-      "youtubeId": "bm8oWRpQ5lM",
-      "status": "dead",
-      "http": 404
-    },
-    {
-      "category": "music",
-      "work": "",
-      "singer": "티아라",
-      "title": "Roly-Poly",
-      "youtubeId": "sF2quESVb9Y",
-      "status": "dead",
-      "http": 404
-    },
-    {
-      "category": "music",
-      "work": "",
-      "singer": "티아라",
-      "title": "Lovey-Dovey",
-      "youtubeId": "qZmNxCx01T8",
-      "status": "dead",
-      "http": 404
-    },
-    {
-      "category": "music",
-      "work": "",
-      "singer": "지누션",
-      "title": "말해줘",
-      "youtubeId": "aVHPoC2jdxQ",
-      "status": "dead",
-      "http": 404
-    },
-    {
-      "category": "music",
-      "work": "",
-      "singer": "LE SSERAFIM (르세라핌)",
-      "title": "FEARLESS",
-      "youtubeId": "9NuiUBwVDwQ",
-      "status": "dead",
-      "http": 404
-    },
-    {
-      "category": "classic",
-      "work": "",
-      "singer": "쇼팽",
-      "title": "녹턴",
-      "youtubeId": "zql8G-4gE7",
-      "status": "dead",
-      "http": 400
-    },
-    {
-      "category": "classic",
-      "work": "",
-      "singer": "브람스",
-      "title": "헝가리무곡",
-      "youtubeId": "HNmVe0Mmek",
-      "status": "dead",
-      "http": 400
-    },
-    {
       "category": "music(soundcloud)",
       "singer": "핑클",
       "title": "내 남자 친구에게",
       "soundcloudId": "719935108",
-      "status": "dead",
-      "http": 404
+      "status": "dead"
     },
     {
       "category": "music(soundcloud)",
       "singer": "핑클",
       "title": "Now",
       "soundcloudId": "1313444692",
-      "status": "dead",
-      "http": 404
+      "status": "dead"
     },
     {
       "category": "music(soundcloud)",
       "singer": "핑클",
       "title": "늘 지금처럼",
       "soundcloudId": "1111899136",
-      "status": "dead",
-      "http": 404
+      "status": "dead"
     },
     {
       "category": "music(soundcloud)",
       "singer": "S.E.S",
       "title": "꿈을 모아서",
       "soundcloudId": "1290059893",
-      "status": "dead",
-      "http": 404
+      "status": "dead"
     },
     {
       "category": "music(soundcloud)",
       "singer": "EXO",
       "title": "으르렁",
       "soundcloudId": "1044977731",
-      "status": "dead",
-      "http": 404
+      "status": "dead"
     },
     {
       "category": "music(soundcloud)",
       "singer": "아이유(IU)",
       "title": "Celebrity",
       "soundcloudId": "974908120",
-      "status": "dead",
-      "http": 404
+      "status": "dead"
     },
     {
       "category": "music(soundcloud)",
       "singer": "OH MY GIRL",
       "title": "Dun Dun Dance",
       "soundcloudId": "1061064610",
-      "status": "dead",
-      "http": 404
+      "status": "dead"
     },
     {
       "category": "music(soundcloud)",
       "singer": "OH MY GIRL",
       "title": "살짝 설렜어 (Nonstop)",
       "soundcloudId": "1098221800",
-      "status": "dead",
-      "http": 404
+      "status": "dead"
     },
     {
       "category": "music(soundcloud)",
       "singer": "OH MY GIRL",
       "title": "Dolphin",
       "soundcloudId": "1275001786",
-      "status": "dead",
-      "http": 404
+      "status": "dead"
     },
     {
       "category": "music(soundcloud)",
       "singer": "ITZY",
       "title": "달라달라",
       "soundcloudId": "1206360904",
-      "status": "dead",
-      "http": 404
+      "status": "dead"
     },
     {
       "category": "music(soundcloud)",
       "singer": "aespa (에스파)",
       "title": "Black Mamba",
       "soundcloudId": "1066292179",
-      "status": "dead",
-      "http": 404
+      "status": "dead"
     },
     {
       "category": "music(soundcloud)",
       "singer": "제시(Jessi)",
       "title": "눈누난나",
       "soundcloudId": "908601841",
-      "status": "dead",
-      "http": 404
+      "status": "dead"
     },
     {
       "category": "music(soundcloud)",
       "singer": "제시(Jessi)",
       "title": "ZOOM",
       "soundcloudId": "1258868500",
-      "status": "dead",
-      "http": 404
+      "status": "dead"
     },
     {
       "category": "music(soundcloud)",
       "singer": "H.O.T",
       "title": "캔디",
       "soundcloudId": "1015174678",
-      "status": "dead",
-      "http": 404
+      "status": "dead"
     },
     {
       "category": "music(soundcloud)",
       "singer": "애프터스쿨",
       "title": "Bang",
       "soundcloudId": "1109677990",
-      "status": "dead",
-      "http": 404
+      "status": "dead"
     },
     {
       "category": "music(soundcloud)",
       "singer": "티아라",
       "title": "너 때문에 미쳐",
       "soundcloudId": "1308346702",
-      "status": "dead",
-      "http": 404
+      "status": "dead"
     },
     {
       "category": "music(soundcloud)",
       "singer": "티아라",
       "title": "Roly-Poly",
       "soundcloudId": "1164027724",
-      "status": "dead",
-      "http": 404
+      "status": "dead"
     },
     {
       "category": "music(soundcloud)",
       "singer": "티아라",
       "title": "Lovey-Dovey",
       "soundcloudId": "65243094",
-      "status": "dead",
-      "http": 404
+      "status": "dead"
     },
     {
       "category": "music(soundcloud)",
       "singer": "브라운 아이드 걸스",
       "title": "Abracadabra",
       "soundcloudId": "1284086521",
-      "status": "dead",
-      "http": 404
+      "status": "dead"
     },
     {
       "category": "music(soundcloud)",
       "singer": "(여자)아이들",
       "title": "덤디덤디",
       "soundcloudId": "1253912746",
-      "status": "dead",
-      "http": 404
+      "status": "dead"
     },
     {
       "category": "music(soundcloud)",
       "singer": "선미",
       "title": "꼬리",
       "soundcloudId": "991108858",
-      "status": "dead",
-      "http": 404
+      "status": "dead"
     },
     {
       "category": "music(soundcloud)",
       "singer": "Apink",
       "title": "FIVE",
       "soundcloudId": "1244455747",
-      "status": "dead",
-      "http": 404
+      "status": "dead"
     },
     {
       "category": "music(soundcloud)",
       "singer": "STAYC (스테이씨)",
       "title": "ASAP",
       "soundcloudId": "1028534395",
-      "status": "dead",
-      "http": 404
+      "status": "dead"
     }
   ]
 }

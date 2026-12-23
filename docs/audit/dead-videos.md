@@ -5,18 +5,6 @@
 
 | 카테고리 | 작품/가수 | 곡명 | ID | 상태 |
 |---|---|---|---|---|
-| movie | 범죄와의 전쟁 | 풍문으로 들었소 | OLAK5uy_ny | dead |
-| movie | 엑시트 | 슈퍼히어로 | opPFWdpCO8c | dead |
-| movie | 첨밀밀 | 월량대표아적심 | 0cvGxLtifIk | dead |
-| movie | 슈퍼맨 | Theme from Superman | H73BnAwmG94 | restricted |
-| music | 핑클 | 화이트 | azfvnow | dead |
-| music | SHINee | Ring Ding Dong | bm8oWRpQ5lM | dead |
-| music | 티아라 | Roly-Poly | sF2quESVb9Y | dead |
-| music | 티아라 | Lovey-Dovey | qZmNxCx01T8 | dead |
-| music | 지누션 | 말해줘 | aVHPoC2jdxQ | dead |
-| music | LE SSERAFIM (르세라핌) | FEARLESS | 9NuiUBwVDwQ | dead |
-| classic | 쇼팽 | 녹턴 | zql8G-4gE7 | dead |
-| classic | 브람스 | 헝가리무곡 | HNmVe0Mmek | dead |
 | music(soundcloud) | 핑클 | 내 남자 친구에게 | 719935108 | dead |
 | music(soundcloud) | 핑클 | Now | 1313444692 | dead |
 | music(soundcloud) | 핑클 | 늘 지금처럼 | 1111899136 | dead |
