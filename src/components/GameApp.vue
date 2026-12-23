@@ -30,6 +30,7 @@ const marked = ref<boolean[]>([]);
 const shareMsg = ref('');
 const brokenAudio = ref(false);
 const brokenImage = ref(false);
+const coverOn = ref(true); // 영상 가림막: 클릭하면 사라지고, 다시 가릴 수 있다
 
 // 라이어 상태
 const liarWord = ref('');
@@ -209,6 +210,7 @@ async function start() {
     score.value = 0;
     marked.value = [];
     revealed.value = false;
+    coverOn.value = true;
     brokenAudio.value = false;
     brokenImage.value = false;
     phase.value = 'playing';
@@ -294,6 +296,7 @@ async function mark(correct: boolean) {
   }
   index.value++;
   revealed.value = false;
+  coverOn.value = true;
   brokenAudio.value = false;
     brokenImage.value = false;
   await nextTick();
@@ -304,6 +307,7 @@ async function goToQuestion(nextIndex: number) {
   stopAll();
   index.value = nextIndex;
   revealed.value = marked.value[index.value] !== undefined;
+  coverOn.value = !revealed.value;
   brokenAudio.value = false;
   brokenImage.value = false;
   await nextTick();
@@ -324,6 +328,7 @@ function skipBroken() {
   }
   index.value++;
   revealed.value = false;
+  coverOn.value = true;
   brokenAudio.value = false;
     brokenImage.value = false;
   nextTick().then(setupPlayers);
@@ -527,7 +532,19 @@ function nextReveal() {
           <button type="button" class="chip" @click="pauseAll">⏸ 일시정지</button>
           <button type="button" class="chip" @click="stopAll">⏹ 정지</button>
         </div>
-        <div :class="{ 'players-hidden': !revealed }">
+        <button
+          v-if="coverOn && !revealed"
+          type="button"
+          class="video-cover"
+          @click="coverOn = false"
+        >
+          <span class="video-cover-num">{{ index + 1 }}</span>
+          클릭하여 확인해주세요
+        </button>
+        <div v-else class="cover-toggle-row">
+          <button type="button" class="chip" @click="coverOn = true">영상 다시 가리기</button>
+        </div>
+        <div :class="{ 'players-hidden': coverOn && !revealed }">
           <div v-for="(a, i) in current.audios" :key="`${index}-${i}`" class="player-wrap">
             <div :id="`yt-player-${i}`"></div>
           </div>
@@ -620,6 +637,14 @@ function nextReveal() {
 .controls { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
 .player-wrap { width: 100%; aspect-ratio: 16 / 9; margin-bottom: 10px; }
 .player-wrap :deep(iframe) { width: 100%; height: 100%; border: 0; border-radius: 12px; }
+.video-cover {
+  width: 100%; aspect-ratio: 16 / 9; margin-bottom: 10px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
+  background: var(--border); color: var(--text); border: 0; border-radius: 12px;
+  font-size: clamp(18px, 5vw, 26px); font-weight: 700; cursor: pointer;
+}
+.video-cover-num { font-size: clamp(40px, 12vw, 64px); font-weight: 800; }
+.cover-toggle-row { display: flex; justify-content: flex-end; margin-bottom: 8px; }
 .players-hidden { position: absolute; left: -9999px; width: 320px; height: 180px; overflow: hidden; }
 .answer { font-size: clamp(20px, 5.5vw, 28px); font-weight: 800; text-align: center; margin: 18px 0 6px; word-break: keep-all; }
 .sub { text-align: center; color: var(--muted); margin: 0 0 8px; }
