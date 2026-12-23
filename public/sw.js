@@ -2,7 +2,7 @@
 // 페이지와 문제 JSON을 캐시해 오프라인에서도 텍스트 게임을 할 수 있게 한다.
 // YouTube 재생과 외부 이미지는 온라인 전용이다.
 // 캐시를 비우려면 CACHE_VERSION을 올린다.
-const CACHE_VERSION = 'v1';
+const CACHE_VERSION = 'v2';
 const CACHE = `quiz-games-${CACHE_VERSION}`;
 const scope = self.registration.scope;
 const DATA_FILES = [
