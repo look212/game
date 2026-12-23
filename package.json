@@ -14,6 +14,7 @@
     "verify": "node scripts/verify.mjs --full",
     "verify:fast": "node scripts/verify.mjs",
     "audit:videos": "node scripts/audit-videos.mjs",
+    "audit:images": "node scripts/audit-images.mjs",
     "extract": "node scripts/extract-legacy.mjs"
   },
   "dependencies": {

@@ -15,19 +15,22 @@
     "youtubeId": "ur3Pl7Pbnts",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "dead"
  },
  {
   "title": "유미의 세포들",
-  "screenshot": "https://image.kmib.co.kr/online_image/2021/1108/2021110720530692714_1636285986_0924217167.jpg"
+  "screenshot": "https://image.kmib.co.kr/online_image/2021/1108/2021110720530692714_1636285986_0924217167.jpg",
+  "imageStatus": "unknown"
  },
  {
   "title": "부부의 세계",
-  "screenshot": "https://www.sisajournal.com/news/photo/202005/200018_105324_4416.jpg"
+  "screenshot": "https://www.sisajournal.com/news/photo/202005/200018_105324_4416.jpg",
+  "imageStatus": "dead"
  },
  {
   "title": "별에서 온 그대",
-  "screenshot": "http://ojsfile.ohmynews.com/STD_IMG_FILE/2014/0102/IE001663430_STD.jpg",
+  "screenshot": "https://ojsfile.ohmynews.com/STD_IMG_FILE/2014/0102/IE001663430_STD.jpg",
   "soundList": [
    {
     "singer": "성시경",
@@ -41,7 +44,8 @@
     "youtubeId": "ll7iWEYR5jA",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "천국의 계단",
@@ -53,11 +57,13 @@
     "youtubeId": "F_w3jpFiiEw",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "unknown"
  },
  {
   "title": "동백꽃 필 무렵",
-  "screenshot": "https://www.sisajournal.com/news/photo/201911/193069_97967_488.jpg"
+  "screenshot": "https://www.sisajournal.com/news/photo/201911/193069_97967_488.jpg",
+  "imageStatus": "dead"
  },
  {
   "title": "파스타",
@@ -69,11 +75,13 @@
     "youtubeId": "qp2h-LWem38",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "dead"
  },
  {
   "title": "나인",
-  "screenshot": "https://imgbntnews.hankyung.com/bntdata/images/photo/201304/0169e2cbba19ef17566a7f265705b2c1.jpg"
+  "screenshot": "https://imgbntnews.hankyung.com/bntdata/images/photo/201304/0169e2cbba19ef17566a7f265705b2c1.jpg",
+  "imageStatus": "unknown"
  },
  {
   "title": "로맨스가 필요해2",
@@ -91,7 +99,8 @@
     "youtubeId": "qfCE37CVwsY",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "unknown"
  },
  {
   "title": "나의 아저씨",
@@ -109,15 +118,18 @@
     "youtubeId": "13vs5NfHSBs",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "눈이 부시게",
-  "screenshot": "https://newsimg.sedaily.com/2019/03/19/1VGNF5QR37_1.jpg"
+  "screenshot": "https://newsimg.sedaily.com/2019/03/19/1VGNF5QR37_1.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "마이네임",
-  "screenshot": "https://occ-0-2794-2219.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABVqxq2bV3874b30O61rFyzMhw4cEAWb5UVNBUBOnVBUtu25oSRDkjKxj5g9FqrpOjKv5Mp7sOr4NEET_MtcsU0WP7iHY9PAUJlwG.jpg"
+  "screenshot": "https://occ-0-2794-2219.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABVqxq2bV3874b30O61rFyzMhw4cEAWb5UVNBUBOnVBUtu25oSRDkjKxj5g9FqrpOjKv5Mp7sOr4NEET_MtcsU0WP7iHY9PAUJlwG.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "시그널",
@@ -129,15 +141,17 @@
     "youtubeId": "yCwJD6fl1tc",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "알고있지만",
-  "screenshot": "https://img.hankyung.com/photo/202106/01.26506443.1.jpg"
+  "screenshot": "https://img.hankyung.com/photo/202106/01.26506443.1.jpg",
+  "imageStatus": "dead"
  },
  {
   "title": "쌈 마이웨이",
-  "screenshot": "http://cdnimage.dailian.co.kr/news/201705/news_1495505075_634903_m_1.jpg",
+  "screenshot": "https://cdnimage.dailian.co.kr/news/201705/news_1495505075_634903_m_1.jpg",
   "soundList": [
    {
     "singer": "서은광, 임현식 및 Yook Sungjae",
@@ -151,7 +165,8 @@
     "youtubeId": "rr8WUYUXZMA",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "이태원클라쓰",
@@ -169,7 +184,8 @@
     "youtubeId": "Ah9FT78mjn4",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "도깨비",
@@ -193,7 +209,8 @@
     "youtubeId": "XRqMn6c0tsU",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "dead"
  },
  {
   "title": "오징어 게임",
@@ -205,11 +222,13 @@
     "youtubeId": "asQNnQmOVCE",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "dead"
  },
  {
   "title": "지금 우리 학교는",
-  "screenshot": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202202/12/8c0b774b-68ca-4c09-a7ee-8a95d2ecee04.jpg"
+  "screenshot": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202202/12/8c0b774b-68ca-4c09-a7ee-8a95d2ecee04.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "응답하라 1997",
@@ -227,7 +246,8 @@
     "youtubeId": "d3Valz3Zq10",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "dead"
  },
  {
   "title": "응답하라 1994",
@@ -239,7 +259,8 @@
     "youtubeId": "YE9YnrFgib8",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "응답하라 1988",
@@ -257,11 +278,12 @@
     "youtubeId": "gPgxBHRA0lc",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "슬기로운 의사생활",
-  "screenshot": "http://image.newsis.com/2022/02/15/NISI20220215_0000932281_web.jpg",
+  "screenshot": "https://image.newsis.com/2022/02/15/NISI20220215_0000932281_web.jpg",
   "soundList": [
    {
     "singer": "JOY",
@@ -281,15 +303,17 @@
     "youtubeId": "Qfot8rgOZvM",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "D.P",
-  "screenshot": "https://img.marieclairekorea.com/2021/08/mck_612c605eb1685.jpg"
+  "screenshot": "https://img.marieclairekorea.com/2021/08/mck_612c605eb1685.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "호텔 델루나",
-  "screenshot": "http://newsimg.hankookilbo.com/2019/08/12/201908121547745337_16.jpg",
+  "screenshot": "https://newsimg.hankookilbo.com/2019/08/12/201908121547745337_16.jpg",
   "soundList": [
    {
     "singer": "펀치",
@@ -303,7 +327,8 @@
     "youtubeId": "xQokqppnG4A",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "가을동화",
@@ -321,11 +346,12 @@
     "youtubeId": "Y6Me-IOyorA",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "겨울연가",
-  "screenshot": "http://image.cine21.com/resize/IMGDB/article/2002/0319/medium/164653_tv344[W578-].jpg",
+  "screenshot": "https://image.cine21.com/resize/IMGDB/article/2002/0319/medium/164653_tv344[W578-].jpg",
   "soundList": [
    {
     "singer": "류",
@@ -333,11 +359,13 @@
     "youtubeId": "cLSw-ygwvNo",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "여름향기",
-  "screenshot": "http://image.cine21.com/resize/IMGDB/article/2003/0709/medium/133020_tv410[W578-].jpg"
+  "screenshot": "https://image.cine21.com/resize/IMGDB/article/2003/0709/medium/133020_tv410[W578-].jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "태양의 후예",
@@ -361,11 +389,13 @@
     "youtubeId": "XvE8T99zpUw",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "www 검색어를 입력하세요",
-  "screenshot": "https://news.imaeil.com/photos/2019/07/04/2019070415445589333_l.png"
+  "screenshot": "https://news.imaeil.com/photos/2019/07/04/2019070415445589333_l.png",
+  "imageStatus": "dead"
  },
  {
   "title": "미안하다 사랑한다",
@@ -377,11 +407,13 @@
     "youtubeId": "BY4sHNaV4WU",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "비밀의 숲",
-  "screenshot": "https://img5.yna.co.kr/etc/inner/KR/2017/07/22/AKR20170722042300005_08_i_P2.jpg"
+  "screenshot": "https://img5.yna.co.kr/etc/inner/KR/2017/07/22/AKR20170722042300005_08_i_P2.jpg",
+  "imageStatus": "dead"
  },
  {
   "title": "파리의 연인",
@@ -393,7 +425,8 @@
     "youtubeId": "dEmoykqSrsE",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "별을 쏘다",
@@ -405,11 +438,13 @@
     "youtubeId": "UY1V4JAq39s",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "unknown"
  },
  {
   "title": "네 멋대로 해라",
-  "screenshot": "https://img.imbc.com/template/2021/04/program_cdf37316-997e-4124-92f1-0c9c6ab80bc8.jpg"
+  "screenshot": "https://img.imbc.com/template/2021/04/program_cdf37316-997e-4124-92f1-0c9c6ab80bc8.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "명량소녀 성공기",
@@ -421,11 +456,12 @@
     "youtubeId": "1_rZQzlpdwk",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "로망스",
-  "screenshot": "http://image.cine21.com/resize/IMGDB/article/2002/0703/medium/112432_tv359[S800,800].jpg",
+  "screenshot": "https://image.cine21.com/resize/IMGDB/article/2002/0703/medium/112432_tv359[S800,800].jpg",
   "soundList": [
    {
     "singer": "페이지",
@@ -433,7 +469,8 @@
     "youtubeId": "mIA_lez1Db4",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "풀하우스",
@@ -445,7 +482,8 @@
     "youtubeId": "FRFJ-tr9enE",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "아이리스",
@@ -457,7 +495,8 @@
     "youtubeId": "oKjT6LEOPxo",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "커피프린스 1호점",
@@ -475,7 +514,8 @@
     "youtubeId": "Tp0u1csyv_c",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "unknown"
  },
  {
   "title": "내 이름은 김삼순",
@@ -493,11 +533,12 @@
     "youtubeId": "O-ls1MKc688",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "unknown"
  },
  {
   "title": "대장금",
-  "screenshot": "http://www.sisa-news.com/data/photos/20131042/art_1382027935.jpg",
+  "screenshot": "https://www.sisa-news.com/data/photos/20131042/art_1382027935.jpg",
   "soundList": [
    {
     "singer": "김지현, 김슬기, 백보현",
@@ -505,7 +546,8 @@
     "youtubeId": "uFNmmg06PrU",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "일지매",
@@ -529,11 +571,13 @@
     "youtubeId": "-S7OK69LZ2k",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "dead"
  },
  {
   "title": "개와 늑대의 시간",
-  "screenshot": "https://t1.daumcdn.net/tistoryfile/fs12/21_tistory_2009_02_06_10_13_498b8ea103e37??original"
+  "screenshot": "https://t1.daumcdn.net/tistoryfile/fs12/21_tistory_2009_02_06_10_13_498b8ea103e37??original",
+  "imageStatus": "dead"
  },
  {
   "title": "궁",
@@ -545,19 +589,23 @@
     "youtubeId": "27zoaqIa7gc",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "발리에서 생긴일",
-  "screenshot": "https://i.ytimg.com/vi/t84nEOODTNs/maxresdefault.jpg"
+  "screenshot": "https://i.ytimg.com/vi/t84nEOODTNs/maxresdefault.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "하얀거탑",
-  "screenshot": "https://images.khan.co.kr/article/2018/02/01/2018020202000066700011021.jpg"
+  "screenshot": "https://images.khan.co.kr/article/2018/02/01/2018020202000066700011021.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "뉴하트",
-  "screenshot": "http://ojsfile.ohmynews.com/STD_IMG_FILE/2008/0122/IE000860473_STD.jpg"
+  "screenshot": "https://ojsfile.ohmynews.com/STD_IMG_FILE/2008/0122/IE000860473_STD.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "환상의 커플",
@@ -569,19 +617,23 @@
     "youtubeId": "TEsMQQMlkBw",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "dead"
  },
  {
   "title": "낭만닥터 김사부",
-  "screenshot": "https://img4.daumcdn.net/thumb/R658x0.q70/?fname=https://t1.daumcdn.net/news/202002/16/iMBC/20200216144154860dwzu.jpg"
+  "screenshot": "https://img4.daumcdn.net/thumb/R658x0.q70/?fname=https://t1.daumcdn.net/news/202002/16/iMBC/20200216144154860dwzu.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "마담 앙트완",
-  "screenshot": "https://spnimage.edaily.co.kr/images/Photo/files/NP/S/2016/01/PS16012800039.jpg"
+  "screenshot": "https://spnimage.edaily.co.kr/images/Photo/files/NP/S/2016/01/PS16012800039.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "메리대구공방전",
-  "screenshot": "https://uyjoqvxyzgvv9714092.cdn.ntruss.com/data2/content/image/2007/06/05/20070605032179.jpg"
+  "screenshot": "https://uyjoqvxyzgvv9714092.cdn.ntruss.com/data2/content/image/2007/06/05/20070605032179.jpg",
+  "imageStatus": "unknown"
  },
  {
   "title": "모래시계",
@@ -593,7 +645,8 @@
     "youtubeId": "R8Y1-zedSA8",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "디어마이프렌즈",
@@ -617,7 +670,8 @@
     "youtubeId": "ZVaTkbszNp8",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "베토벤 바이러스",
@@ -629,7 +683,8 @@
     "youtubeId": "GondDmX-N9s",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "dead"
  },
  {
   "title": "쾌도 홍길동",
@@ -641,19 +696,23 @@
     "youtubeId": "RjU5Op_KSBw",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "경성 스캔들",
-  "screenshot": "https://dimg.donga.com/wps/NEWS/IMAGE/2007/08/02/7022125.1.jpg"
+  "screenshot": "https://dimg.donga.com/wps/NEWS/IMAGE/2007/08/02/7022125.1.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "황진이",
-  "screenshot": "https://cdnweb01.wikitree.co.kr/webdata/editor/202109/11/img_20210911100431_6a64ef04.webp"
+  "screenshot": "https://cdnweb01.wikitree.co.kr/webdata/editor/202109/11/img_20210911100431_6a64ef04.webp",
+  "imageStatus": "ok"
  },
  {
   "title": "그들이 사는 세상",
-  "screenshot": "http://ojsfile.ohmynews.com/STD_IMG_FILE/2020/0928/IE002697084_STD.jpg"
+  "screenshot": "https://ojsfile.ohmynews.com/STD_IMG_FILE/2020/0928/IE002697084_STD.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "지붕뚫고 하이킥",
@@ -665,7 +724,8 @@
     "youtubeId": "KuCRSdpu3pY",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "거침없이 하이킥",
@@ -677,11 +737,13 @@
     "youtubeId": "QL3DqXSelcs",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "웬만해선 그들을 막을 수 없다",
-  "screenshot": "https://mblogthumb-phinf.pstatic.net/MjAxODA3MjFfMTUz/MDAxNTMyMTA1ODY1Njc4.zcvAsh8hJmOFwwuiY60Xk-ZuMyN0Npr9mvgHycvxQSYg.IkoRXrMRwlYBxicqfs5QBPMiZjfglp_JfThMqKo8Jdog.JPEG.raieminsun/image_3905924171532104995465.jpg?type=w800"
+  "screenshot": "https://mblogthumb-phinf.pstatic.net/MjAxODA3MjFfMTUz/MDAxNTMyMTA1ODY1Njc4.zcvAsh8hJmOFwwuiY60Xk-ZuMyN0Npr9mvgHycvxQSYg.IkoRXrMRwlYBxicqfs5QBPMiZjfglp_JfThMqKo8Jdog.JPEG.raieminsun/image_3905924171532104995465.jpg?type=w800",
+  "imageStatus": "ok"
  },
  {
   "title": "순풍산부인과",
@@ -693,7 +755,8 @@
     "youtubeId": "3gHR5rf2sOY",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "dead"
  },
  {
   "title": "안녕프란체스카",
@@ -705,7 +768,8 @@
     "youtubeId": "x2stvzzo478",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "dead"
  },
  {
   "title": "전원일기",
@@ -717,15 +781,18 @@
     "youtubeId": "oPGLWbqhqWw",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "김비서가 왜 그럴까",
-  "screenshot": "https://scsgozneamae10236445.cdn.ntruss.com/data2/content/image/2018/06/07/201806070652065.jpg"
+  "screenshot": "https://scsgozneamae10236445.cdn.ntruss.com/data2/content/image/2018/06/07/201806070652065.jpg",
+  "imageStatus": "unknown"
  },
  {
   "title": "뷰티 인사이드",
-  "screenshot": "https://img.hankyung.com/photo/201811/01.18240338.1.jpg"
+  "screenshot": "https://img.hankyung.com/photo/201811/01.18240338.1.jpg",
+  "imageStatus": "dead"
  },
  {
   "title": "킬미힐미",
@@ -737,11 +804,12 @@
     "youtubeId": "5uPyHqrGnZQ",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "미생",
-  "screenshot": "http://ojsfile.ohmynews.com/STD_IMG_FILE/2014/1221/IE001784583_STD.jpg",
+  "screenshot": "https://ojsfile.ohmynews.com/STD_IMG_FILE/2014/1221/IE001784583_STD.jpg",
   "soundList": [
    {
     "singer": "한희정",
@@ -749,7 +817,8 @@
     "youtubeId": "9rPhdh4W6rI",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "질투의 화신",
@@ -761,7 +830,8 @@
     "youtubeId": "ZwVjbfBBmmQ",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "괜찮아 사랑이야",
@@ -779,15 +849,18 @@
     "youtubeId": "A0p7lvSfDno",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "프로듀사",
-  "screenshot": "https://img1.yna.co.kr/etc/inner/KR/2015/12/31/AKR20151231134600033_02_i_P2.jpg"
+  "screenshot": "https://img1.yna.co.kr/etc/inner/KR/2015/12/31/AKR20151231134600033_02_i_P2.jpg",
+  "imageStatus": "dead"
  },
  {
   "title": "주군의 태양",
-  "screenshot": "https://img2.sbs.co.kr/img/sbs_cms/SR/2017/01/26/SR64284047_w1280_h720.jpg"
+  "screenshot": "https://img2.sbs.co.kr/img/sbs_cms/SR/2017/01/26/SR64284047_w1280_h720.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "최고의 사랑",
@@ -814,47 +887,58 @@
  },
  {
   "title": "건빵 선생과 별사탕",
-  "screenshot": "https://mblogthumb-phinf.pstatic.net/MjAxNzA2MTFfMTg1/MDAxNDk3MTIxNjc2NTA5.-g7TYoaafVozOhMyJiK1r6z6TqPinIgqchEmoo_HVoUg.nOvKsIve5w6puYhmdKFwuJLp2wBPdhApliGfLe8ZxNUg.JPEG.uclzzang/IMG_1174.jpg"
+  "screenshot": "https://mblogthumb-phinf.pstatic.net/MjAxNzA2MTFfMTg1/MDAxNDk3MTIxNjc2NTA5.-g7TYoaafVozOhMyJiK1r6z6TqPinIgqchEmoo_HVoUg.nOvKsIve5w6puYhmdKFwuJLp2wBPdhApliGfLe8ZxNUg.JPEG.uclzzang/IMG_1174.jpg",
+  "imageStatus": "dead"
  },
  {
   "title": "달콤한 나의 도시",
-  "screenshot": "http://www.pdjournal.com/news/photo/200808/17082_11218_5125.jpg"
+  "screenshot": "http://www.pdjournal.com/news/photo/200808/17082_11218_5125.jpg",
+  "imageStatus": "dead"
  },
  {
   "title": "빅",
-  "screenshot": "https://imgbntnews.hankyung.com/bntdata/images/photo/201207/b6ca32452622b552e0cd83dbb0703fee.jpg"
+  "screenshot": "https://imgbntnews.hankyung.com/bntdata/images/photo/201207/b6ca32452622b552e0cd83dbb0703fee.jpg",
+  "imageStatus": "unknown"
  },
  {
   "title": "킹덤",
-  "screenshot": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/201901/30/612cd0ee-b862-40e4-a7f3-707486321540.jpg"
+  "screenshot": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/201901/30/612cd0ee-b862-40e4-a7f3-707486321540.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "지옥",
-  "screenshot": "https://www.pdjournal.com/news/photo/202111/73151_74806_1426.jpg"
+  "screenshot": "https://www.pdjournal.com/news/photo/202111/73151_74806_1426.jpg",
+  "imageStatus": "dead"
  },
  {
   "title": "버닝",
-  "screenshot": "https://hermes.k-june.com/2018/09/Screenshot_20180905-221403-20180905.jpg"
+  "screenshot": "https://hermes.k-june.com/2018/09/Screenshot_20180905-221403-20180905.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "육룡이 나르샤",
-  "screenshot": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmuwgUgvLseXT8j3v1TzkGHzP3xR-QSuKt2w&usqp=CAU"
+  "screenshot": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmuwgUgvLseXT8j3v1TzkGHzP3xR-QSuKt2w&usqp=CAU",
+  "imageStatus": "dead"
  },
  {
   "title": "뿌리 깊은 나무",
-  "screenshot": "https://cdn.newscj.com/news/photo/201109/97659_76220_4830.jpg"
+  "screenshot": "https://cdn.newscj.com/news/photo/201109/97659_76220_4830.jpg",
+  "imageStatus": "dead"
  },
  {
   "title": "태왕사신기",
-  "screenshot": "https://cdn.nyjtoday.com/news/photo/200710/3411_2632_2726.jpg"
+  "screenshot": "https://cdn.nyjtoday.com/news/photo/200710/3411_2632_2726.jpg",
+  "imageStatus": "dead"
  },
  {
   "title": "팬트하우스",
-  "screenshot": "https://image.ajunews.com/content/image/2020/12/16/20201216084519313148.jpg"
+  "screenshot": "https://image.ajunews.com/content/image/2020/12/16/20201216084519313148.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "선덕여왕",
-  "screenshot": "https://image.kmib.co.kr/online_image/2020/1017/202010171104_13110924159958_1.jpg"
+  "screenshot": "https://image.kmib.co.kr/online_image/2020/1017/202010171104_13110924159958_1.jpg",
+  "imageStatus": "unknown"
  },
  {
   "title": "여인천하",
@@ -866,11 +950,13 @@
     "youtubeId": "swpDvrC3GY4",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "고백부부",
-  "screenshot": "https://cdn.entermedia.co.kr/news/photo/201711/7266_18238_1321.jpg"
+  "screenshot": "https://cdn.entermedia.co.kr/news/photo/201711/7266_18238_1321.jpg",
+  "imageStatus": "dead"
  },
  {
   "title": "그 해 우리는",
@@ -888,7 +974,8 @@
     "youtubeId": "2tX662C6Buw",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "dead"
  },
  {
   "title": "스카이캐슬",
@@ -900,23 +987,28 @@
     "youtubeId": "HX_XodQfscQ",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "빈센조",
-  "screenshot": "https://image.ytn.co.kr/general/jpg/2021/0412/202104121055580971_t.jpg"
+  "screenshot": "https://image.ytn.co.kr/general/jpg/2021/0412/202104121055580971_t.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "경이로운 소문",
-  "screenshot": "https://blog.kakaocdn.net/dn/UaUhU/btqUto8rtK8/1k0CqRJyAb5hHDVzZkh5F0/img.jpg"
+  "screenshot": "https://blog.kakaocdn.net/dn/UaUhU/btqUto8rtK8/1k0CqRJyAb5hHDVzZkh5F0/img.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "힘쎈여자 도봉순",
-  "screenshot": "https://img.etoday.co.kr/pto_db/2017/03/600/20170304044742_1029506_600_401.jpg"
+  "screenshot": "https://img.etoday.co.kr/pto_db/2017/03/600/20170304044742_1029506_600_401.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "스위트 홈",
-  "screenshot": "https://i.pinimg.com/originals/c9/db/95/c9db95aeef9c1c0381f3879d95528b22.png"
+  "screenshot": "https://i.pinimg.com/originals/c9/db/95/c9db95aeef9c1c0381f3879d95528b22.png",
+  "imageStatus": "ok"
  },
  {
   "title": "시크릿 가든",
@@ -946,7 +1038,8 @@
     "youtubeId": "PkHdYGAr0C0",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "추노",
@@ -967,7 +1060,8 @@
  },
  {
   "title": "동이",
-  "screenshot": "https://www.nemopan.com/files/attach/images/6294/978/391/003/04570f93a32697b7f8512e636f547aa2.jpg"
+  "screenshot": "https://www.nemopan.com/files/attach/images/6294/978/391/003/04570f93a32697b7f8512e636f547aa2.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "달의 연인 - 보보경심 려",
@@ -979,15 +1073,18 @@
     "youtubeId": "6GC8JF2FOgA",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "dead"
  },
  {
   "title": "이산",
-  "screenshot": "https://i.ytimg.com/vi/-MI7wejb-e4/maxresdefault.jpg"
+  "screenshot": "https://i.ytimg.com/vi/-MI7wejb-e4/maxresdefault.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "공부의 신",
-  "screenshot": "http://db.kookje.co.kr/news2000/photo/2010/0122/L20100122.22016200041i3.jpg"
+  "screenshot": "https://db.kookje.co.kr/news2000/photo/2010/0122/L20100122.22016200041i3.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "학교 2013",
@@ -999,7 +1096,8 @@
     "youtubeId": "W1a_fTUHtXM",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "드림하이",
@@ -1011,19 +1109,23 @@
     "youtubeId": "6YqL69Er0DQ",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "간 떨어지는 동거",
-  "screenshot": "https://blog.kakaocdn.net/dn/bb2esg/btq2P238bJW/PkMT3N693MbzBChtyjAAnK/img.png"
+  "screenshot": "https://blog.kakaocdn.net/dn/bb2esg/btq2P238bJW/PkMT3N693MbzBChtyjAAnK/img.png",
+  "imageStatus": "ok"
  },
  {
   "title": "성균관 스캔들",
-  "screenshot": "https://occ-0-1723-1722.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABXrL-o0p6VQMNNXInTHdqgQu6toyluvlFG8jev79QxKipPD3ayZx5eySDap8P437sEag1ITu4ZDmZ22JFN0ubX5tqN9SQApC29rg.jpg?r=ed8"
+  "screenshot": "https://occ-0-1723-1722.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABXrL-o0p6VQMNNXInTHdqgQu6toyluvlFG8jev79QxKipPD3ayZx5eySDap8P437sEag1ITu4ZDmZ22JFN0ubX5tqN9SQApC29rg.jpg?r=ed8",
+  "imageStatus": "ok"
  },
  {
   "title": "제빵왕 김탁구",
-  "screenshot": "https://t1.daumcdn.net/cfile/tistory/1351800F4C92935F14"
+  "screenshot": "https://t1.daumcdn.net/cfile/tistory/1351800F4C92935F14",
+  "imageStatus": "dead"
  },
  {
   "title": "아내의 유혹",
@@ -1035,23 +1137,28 @@
     "youtubeId": "46cXFkaqMxA",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "신기생뎐",
-  "screenshot": "https://img.huffingtonpost.com/asset/5f5b25b22800003c099d2862.jpeg?cache=YfAVsPwhcd&ops=scalefit_630_noupscale"
+  "screenshot": "https://img.huffingtonpost.com/asset/5f5b25b22800003c099d2862.jpeg?cache=YfAVsPwhcd&ops=scalefit_630_noupscale",
+  "imageStatus": "ok"
  },
  {
   "title": "푸른 바다의 전설",
-  "screenshot": "https://spnimage.edaily.co.kr/images/Photo/files/NP/S/2016/11/PS16112300071.jpg"
+  "screenshot": "https://spnimage.edaily.co.kr/images/Photo/files/NP/S/2016/11/PS16112300071.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "라이브",
-  "screenshot": "https://img.huffingtonpost.com/asset/5dac1410210000131934a796.jpeg?cache=lC6NrtYNX8&ops=scalefit_630_noupscale"
+  "screenshot": "https://img.huffingtonpost.com/asset/5dac1410210000131934a796.jpeg?cache=lC6NrtYNX8&ops=scalefit_630_noupscale",
+  "imageStatus": "ok"
  },
  {
   "title": "브레인",
-  "screenshot": "https://img.kbs.co.kr/pgm/resource/program/T2011/T2011-0747/PS-2011128826-01-000/PS-2011128826-01-000_S.png"
+  "screenshot": "https://img.kbs.co.kr/pgm/resource/program/T2011/T2011-0747/PS-2011128826-01-000/PS-2011128826-01-000_S.png",
+  "imageStatus": "ok"
  },
  {
   "title": "소문난 칠공주",
@@ -1063,11 +1170,13 @@
     "youtubeId": "_ts1uE-uooo",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "다모",
-  "screenshot": "https://mblogthumb-phinf.pstatic.net/20150918_149/eponine77_1442586978816Ty5nN_JPEG/110439_spe41W578-.jpg?type=w2"
+  "screenshot": "https://mblogthumb-phinf.pstatic.net/20150918_149/eponine77_1442586978816Ty5nN_JPEG/110439_spe41W578-.jpg?type=w2",
+  "imageStatus": "ok"
  },
  {
   "title": "빠담빠담",
@@ -1079,7 +1188,8 @@
     "youtubeId": "fqc4Ck7m1Vc",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "unknown"
  },
  {
   "title": "해를 품은 달",
@@ -1091,11 +1201,12 @@
     "youtubeId": "Hgt-Ts2VhRQ",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "신사의 품격",
-  "screenshot": "http://res.heraldm.com/content/image/2017/07/25/20170725000084_0.jpg",
+  "screenshot": "https://res.heraldm.com/content/image/2017/07/25/20170725000084_0.jpg",
   "soundList": [
    {
     "singer": "김태우",
@@ -1103,11 +1214,12 @@
     "youtubeId": "rOmykyOtU9c",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "넝쿨째 굴러온 당신",
-  "screenshot": "http://m.idunn-cosmetic.co.kr/file_data/wellmadecare/1e470efce8a41aa2d12bb204b566d7fb.jpg",
+  "screenshot": "https://m.idunn-cosmetic.co.kr/file_data/wellmadecare/1e470efce8a41aa2d12bb204b566d7fb.jpg",
   "soundList": [
    {
     "singer": "걸스데이",
@@ -1115,11 +1227,13 @@
     "youtubeId": "kZuW3ytvSlU",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "각시탈",
-  "screenshot": "https://t1.daumcdn.net/cfile/tistory/1143C339506046101B"
+  "screenshot": "https://t1.daumcdn.net/cfile/tistory/1143C339506046101B",
+  "imageStatus": "dead"
  },
  {
   "title": "야인시대",
@@ -1131,7 +1245,8 @@
     "youtubeId": "mUogPVHBpnA",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "피아노",
@@ -1143,7 +1258,8 @@
     "youtubeId": "0KE6GVp1ec4",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "dead"
  },
  {
   "title": "봄날",
@@ -1155,7 +1271,8 @@
     "youtubeId": "MkBPLuD4InI",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "또 오해영",
@@ -1173,11 +1290,12 @@
     "youtubeId": "ChD9X-j4XGo",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "연애의 발견",
-  "screenshot": "http://newsimg.hankookilbo.com/2014/10/08/201410081659215565_1.jpg",
+  "screenshot": "https://newsimg.hankookilbo.com/2014/10/08/201410081659215565_1.jpg",
   "soundList": [
    {
     "singer": "어쿠스틱 콜라보",
@@ -1191,11 +1309,13 @@
     "youtubeId": "JdbB8piuj2Y",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "그 겨울, 바람이 분다",
-  "screenshot": "https://i.ytimg.com/vi/1oJuRx9UzAo/maxresdefault.jpg"
+  "screenshot": "https://i.ytimg.com/vi/1oJuRx9UzAo/maxresdefault.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "논스톱4",
@@ -1213,19 +1333,23 @@
     "youtubeId": "466AK_wfr8k",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "dead"
  },
  {
   "title": "너의 목소리가 들려",
-  "screenshot": "https://t1.daumcdn.net/cfile/tistory/02625E4551E8059029"
+  "screenshot": "https://t1.daumcdn.net/cfile/tistory/02625E4551E8059029",
+  "imageStatus": "dead"
  },
  {
   "title": "피노키오",
-  "screenshot": "http://img2.sbs.co.kr/img/sbs_cms/VD/2014/12/25/VD82835690_w640_h360.jpg"
+  "screenshot": "https://img2.sbs.co.kr/img/sbs_cms/VD/2014/12/25/VD82835690_w640_h360.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "알함브라 궁전의 추억",
-  "screenshot": "https://img.khan.co.kr/news/2019/01/17/l_2019011801002024600160272.jpg"
+  "screenshot": "https://img.khan.co.kr/news/2019/01/17/l_2019011801002024600160272.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "스타트업",
@@ -1243,7 +1367,8 @@
     "youtubeId": "9Rkzr--mH9Q",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "unknown"
  },
  {
   "title": "뿌리깊은 나무",
@@ -1255,7 +1380,8 @@
     "youtubeId": "FUCsvyKlqAw",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "dead"
  },
  {
   "title": "명성황후",
@@ -1267,7 +1393,8 @@
     "youtubeId": "Kb3TaZoDjNc",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "올인",
@@ -1285,7 +1412,8 @@
     "youtubeId": "d3PaYnVjiFw",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "dead"
  },
  {
   "title": "멜로가 체질",
@@ -1297,7 +1425,8 @@
     "youtubeId": "_pcl_JPqMfw",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "쾌걸춘향",
@@ -1309,7 +1438,8 @@
     "youtubeId": "E-BvyQb7mWE",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "우리들의 블루스",
@@ -1327,14 +1457,17 @@
     "youtubeId": "3SsVs_npjYg",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "왜 오수재인가",
-  "screenshot": "https://cdn.entermedia.co.kr/news/photo/202206/29155_55655_3811.jpg"
+  "screenshot": "https://cdn.entermedia.co.kr/news/photo/202206/29155_55655_3811.jpg",
+  "imageStatus": "dead"
  },
  {
   "title": "이상한 변호사 우영우",
-  "screenshot": "https://newsimg.sedaily.com/2022/07/06/268F29QVZ1_1.jpg"
+  "screenshot": "https://newsimg.sedaily.com/2022/07/06/268F29QVZ1_1.jpg",
+  "imageStatus": "ok"
  }
 ]

@@ -1,0 +1,28 @@
+name: audit-images
+
+# 이미지 링크 전수점검은 승인 프롬프트 부담을 피하려고 로컬이 아니라 여기서 돌린다.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 3 * * 1' # 매주 월요일 03:00 UTC
+
+permissions:
+  contents: read
+
+jobs:
+  audit-images:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: 이미지 링크 전수점검
+        run: node scripts/audit-images.mjs
+      - name: 결과 업로드
+        uses: actions/upload-artifact@v4
+        with:
+          name: broken-images
+          path: |
+            docs/audit/broken-images.md
+            docs/audit/broken-images.json

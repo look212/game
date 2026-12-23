@@ -1,7 +1,8 @@
 [
  {
   "title": "쇼생크 탈출",
-  "screenshot": "https://search.pstatic.net/common?quality=75&direct=true&src=https%3A%2F%2Fmovie-phinf.pstatic.net%2F20160216_244%2F1455603307357dh5WY_JPEG%2Fmovie_image.jpg"
+  "screenshot": "https://search.pstatic.net/common?quality=75&direct=true&src=https%3A%2F%2Fmovie-phinf.pstatic.net%2F20160216_244%2F1455603307357dh5WY_JPEG%2Fmovie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "라라랜드",
@@ -25,18 +26,21 @@
     "youtubeId": "xkqfm3muuhM",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "인턴",
-  "screenshot": "https://search.pstatic.net/common?quality=75&direct=true&src=https%3A%2F%2Fmovie-phinf.pstatic.net%2F20150916_225%2F1442389492471m9uGb_JPEG%2Fmovie_image.jpg"
+  "screenshot": "https://search.pstatic.net/common?quality=75&direct=true&src=https%3A%2F%2Fmovie-phinf.pstatic.net%2F20150916_225%2F1442389492471m9uGb_JPEG%2Fmovie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "내부자들",
   "scriptList": [
    {
     "screenshot": "/images/movie/soqnwkemf.webp",
-    "script": "모히또 가서 몰디브 한 잔할라니까"
+    "script": "모히또 가서 몰디브 한 잔할라니까",
+    "imageStatus": "ok"
    }
   ]
  },
@@ -45,7 +49,8 @@
   "scriptList": [
    {
     "screenshot": "/images/movie/qnekdrjfo.webp",
-    "script": "호의가 계속되면 그게 권리인줄 알아요"
+    "script": "호의가 계속되면 그게 권리인줄 알아요",
+    "imageStatus": "ok"
    }
   ]
  },
@@ -54,11 +59,13 @@
   "scriptList": [
    {
     "screenshot": "/images/movie/qjawhldhkdmlwjswod.webp",
-    "script": "느그 서장 남천동 살제?"
+    "script": "느그 서장 남천동 살제?",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/sksflsksfl.webp",
-    "script": "난리났네 난리났어 어디 오빠 없는 사람 서러워 살겠나"
+    "script": "난리났네 난리났어 어디 오빠 없는 사람 서러워 살겠나",
+    "imageStatus": "ok"
    }
   ],
   "soundList": [
@@ -75,17 +82,20 @@
   "scriptList": [
    {
     "screenshot": "/images/movie/cnrurwk.webp",
-    "script": "야 4885 너지?"
+    "script": "야 4885 너지?",
+    "imageStatus": "ok"
    }
   ]
  },
  {
   "title": "늑대의 유혹",
-  "screenshot": "https://search.pstatic.net/common?quality=75&direct=true&src=https%3A%2F%2Fmovie-phinf.pstatic.net%2F20160204_147%2F1454589383205v7NjP_JPEG%2Fmovie_image.jpg"
+  "screenshot": "https://search.pstatic.net/common?quality=75&direct=true&src=https%3A%2F%2Fmovie-phinf.pstatic.net%2F20160204_147%2F1454589383205v7NjP_JPEG%2Fmovie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "노인을 위한 나라는 없다",
-  "screenshot": "https://search.pstatic.net/common?quality=75&direct=true&src=https%3A%2F%2Fmovie-phinf.pstatic.net%2F20180813_232%2F1534121461320IfxaF_JPEG%2Fmovie_image.jpg"
+  "screenshot": "https://search.pstatic.net/common?quality=75&direct=true&src=https%3A%2F%2Fmovie-phinf.pstatic.net%2F20180813_232%2F1534121461320IfxaF_JPEG%2Fmovie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "말할 수 없는 비밀",
@@ -115,15 +125,18 @@
     "youtubeId": "fOEeDDyMyws",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "어벤져스: 엔드게임",
-  "screenshot": "https://img.huffingtonpost.com/asset/5cc67e6d24000033007782ea.png?ops=scalefit_630_noupscale"
+  "screenshot": "https://img.huffingtonpost.com/asset/5cc67e6d24000033007782ea.png?ops=scalefit_630_noupscale",
+  "imageStatus": "ok"
  },
  {
   "title": "미스터 & 미세스 스미스",
-  "screenshot": "https://search.pstatic.net/common?quality=75&direct=true&src=https%3A%2F%2Fmovie-phinf.pstatic.net%2F20111223_205%2F1324582189493CRHBz_JPEG%2Fmovie_image.jpg"
+  "screenshot": "https://search.pstatic.net/common?quality=75&direct=true&src=https%3A%2F%2Fmovie-phinf.pstatic.net%2F20111223_205%2F1324582189493CRHBz_JPEG%2Fmovie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "기쿠지로의 여름",
@@ -141,27 +154,33 @@
   "scriptList": [
    {
     "screenshot": "/images/movie/tlstprp.webp",
-    "script": "뭐 갈때 가더라도 담배 한대 정도는 괜찮잖아?"
+    "script": "뭐 갈때 가더라도 담배 한대 정도는 괜찮잖아?",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/rjwnrrl.webp",
-    "script": "거 죽기 딱 좋은 날씨네"
+    "script": "거 죽기 딱 좋은 날씨네",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/ttlstprp.webp",
-    "script": "중구 형님 거 장난이 너무 심한거 아니오"
+    "script": "중구 형님 거 장난이 너무 심한거 아니오",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "https://blog.kakaocdn.net/dn/wzppq/btqTvRDBMok/gzeVAiVl7syECpaYfKW5H1/img.jpg",
-    "script": "살려는 드릴께"
+    "script": "살려는 드릴께",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/emfndhkemfndhk.webp",
-    "script": "드루와 드루와"
+    "script": "드루와 드루와",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/tlstprpvmfhwprxm.webp",
-    "script": "신세계 신세계 프로젝트"
+    "script": "신세계 신세계 프로젝트",
+    "imageStatus": "ok"
    }
   ]
  },
@@ -170,7 +189,8 @@
   "scriptList": [
    {
     "screenshot": "/images/movie/rjscnrgkrrofhs.webp",
-    "script": "키스라는건 말이야 봐봐 입술이 딱 붙잖아 근데 걔혀 니혀가 자연스럽게 들어온다고 스르륵 뱀처럼..."
+    "script": "키스라는건 말이야 봐봐 입술이 딱 붙잖아 근데 걔혀 니혀가 자연스럽게 들어온다고 스르륵 뱀처럼...",
+    "imageStatus": "ok"
    }
   ],
   "soundList": [
@@ -187,7 +207,8 @@
   "scriptList": [
    {
     "screenshot": "https://img.sbs.co.kr/newimg/news/20181211/201259490.jpg",
-    "script": "이거 마시면 나랑 사귀는거다?"
+    "script": "이거 마시면 나랑 사귀는거다?",
+    "imageStatus": "ok"
    }
   ]
  },
@@ -196,25 +217,30 @@
   "scriptList": [
    {
     "screenshot": "/images/movie/1987_01.webp",
-    "script": "조사관이 책상을 탁 치니 억 하고 읭? 쓰러졌답니다"
+    "script": "조사관이 책상을 탁 치니 억 하고 읭? 쓰러졌답니다",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/1987_02.webp",
-    "script": "그거 손으로 닦음 더 따가워요, 세수하세요."
+    "script": "그거 손으로 닦음 더 따가워요, 세수하세요.",
+    "imageStatus": "ok"
    }
   ]
  },
  {
   "title": "캐치 미 이프 유캔",
-  "screenshot": "https://movie-phinf.pstatic.net/20111223_19/1324578807821Gmlct_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20111223_19/1324578807821Gmlct_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "시동",
-  "screenshot": "/images/movie/tlehd.webp"
+  "screenshot": "/images/movie/tlehd.webp",
+  "imageStatus": "ok"
  },
  {
   "title": "가타카",
-  "screenshot": "https://movie-phinf.pstatic.net/20111222_47/1324541845985qvCC9_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20111222_47/1324541845985qvCC9_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "비포선라이즈",
@@ -226,24 +252,28 @@
     "youtubeId": "rHBZ5TohNYI",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "극한직업",
   "scriptList": [
    {
     "screenshot": "/images/movie/d0050518_5c87c9cad0963.webp",
-    "script": "지금까지 이런 맛은 없었다. 이것은 갈비인가 통닭인가"
+    "script": "지금까지 이런 맛은 없었다. 이것은 갈비인가 통닭인가",
+    "imageStatus": "ok"
    }
   ]
  },
  {
   "title": "어바웃타임",
-  "screenshot": "https://movie-phinf.pstatic.net/20131017_111/13819797321865byFb_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20131017_111/13819797321865byFb_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "트루먼쇼",
-  "screenshot": "https://movie-phinf.pstatic.net/20111221_261/1324475725070XHLGR_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20111221_261/1324475725070XHLGR_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "화양연화",
@@ -255,11 +285,13 @@
     "youtubeId": "LUssJ1oi4cA",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "소림축구",
-  "screenshot": "https://movie-phinf.pstatic.net/20111222_80/1324544020449IrzCV_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20111222_80/1324544020449IrzCV_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "노팅힐",
@@ -271,11 +303,13 @@
     "youtubeId": "ZWG8enSfkCY",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "이웃집 토토로",
-  "screenshot": "https://movie-phinf.pstatic.net/20190605_90/1559698578705XYqxw_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20190605_90/1559698578705XYqxw_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "하울의 움직이는 성",
@@ -287,7 +321,8 @@
     "youtubeId": "Cj-AL-J98U0",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "센과 치히로의 행방불명",
@@ -299,7 +334,8 @@
     "youtubeId": "ESJ7TQvFFrA",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "인터스텔라",
@@ -311,46 +347,56 @@
     "youtubeId": "7GlsxNI4LVI",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "기생충",
   "scriptList": [
    {
     "screenshot": "https://i.ytimg.com/vi/j_SiPdl-9c8/sddefault.jpg",
-    "script": "아들아 너는 다 계획이 있구나"
+    "script": "아들아 너는 다 계획이 있구나",
+    "imageStatus": "dead"
    },
    {
     "screenshot": "/images/movie/jessica.webp",
-    "script": "제시카 외동딸 일리노이 시카고 과선배는 김진모 그는 네 사촌."
+    "script": "제시카 외동딸 일리노이 시카고 과선배는 김진모 그는 네 사촌.",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/tkdwldwjr.webp",
-    "script": "진짜 상징적이다."
+    "script": "진짜 상징적이다.",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/dhk.webp",
-    "script": "와 여기 진짜 상징적이다. 아부지 우리가 기사식당에서 밥을 먹고있네요 하필이면"
+    "script": "와 여기 진짜 상징적이다. 아부지 우리가 기사식당에서 밥을 먹고있네요 하필이면",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/tlfwjsdmsrltp.webp",
-    "script": "실전은 기세야. 기세. 알겠어?"
+    "script": "실전은 기세야. 기세. 알겠어?",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/belt.webp",
-    "script": "I'm deadly serious. 믿는 사람 소개로 연결 연결.. 이게 베스트 인거 같아요. 일종의 뭐랄까 믿음의 벨트?"
+    "script": "I'm deadly serious. 믿는 사람 소개로 연결 연결.. 이게 베스트 인거 같아요. 일종의 뭐랄까 믿음의 벨트?",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/sofurkqhtlrp.webp",
-    "script": "같이 내려가 보시겠어요?"
+    "script": "같이 내려가 보시겠어요?",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/respect.webp",
-    "script": "Respect!!!"
+    "script": "Respect!!!",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/noplan.webp",
-    "script": "너 절대 실패하지 않는 계획이 뭔줄 아니? 무계획이야, 무계획. No plan."
+    "script": "너 절대 실패하지 않는 계획이 뭔줄 아니? 무계획이야, 무계획. No plan.",
+    "imageStatus": "ok"
    }
   ],
   "soundList": [
@@ -364,72 +410,86 @@
  },
  {
   "title": "완벽한 타인",
-  "screenshot": "https://movie-phinf.pstatic.net/20181001_259/1538357997818FRHvN_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20181001_259/1538357997818FRHvN_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "당신 거기 있어줄래요",
-  "screenshot": "https://movie-phinf.pstatic.net/20161031_217/1477891709300J1mdG_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20161031_217/1477891709300J1mdG_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "택시운전사",
-  "screenshot": "https://movie-phinf.pstatic.net/20170619_291/1497860513033DKbVq_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20170619_291/1497860513033DKbVq_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "아바타",
   "scriptList": [
    {
     "screenshot": "https://t1.daumcdn.net/cfile/tistory/192262044B94BE3B72",
-    "script": "I see you"
+    "script": "I see you",
+    "imageStatus": "dead"
    }
   ]
  },
  {
   "title": "아가씨",
-  "screenshot": "https://movie-phinf.pstatic.net/20160411_25/1460361115500WvGpr_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20160411_25/1460361115500WvGpr_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "엽기적인 그녀",
   "scriptList": [
    {
     "screenshot": "/images/movie/duqrlwjrdlsrmsu.webp",
-    "script": "견우야 미안해 나도 정말 어쩔 수가 없나봐, 난 다르다고 생각했는데 나도 어쩔 수 없는 여잔가봐"
+    "script": "견우야 미안해 나도 정말 어쩔 수가 없나봐, 난 다르다고 생각했는데 나도 어쩔 수 없는 여잔가봐",
+    "imageStatus": "ok"
    }
   ]
  },
  {
   "title": "신과함께 죄와 벌",
-  "screenshot": "https://movie-phinf.pstatic.net/20171211_26/1512956431379ySenO_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20171211_26/1512956431379ySenO_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "리틀포레스트",
-  "screenshot": "https://movie-phinf.pstatic.net/20180205_174/1517796368738tiA8V_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20180205_174/1517796368738tiA8V_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "타짜",
   "scriptList": [
    {
     "screenshot": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202001/30/6034a444-c3cb-4d41-af98-08aa8947cb80.jpg",
-    "script": "묻고 더블로 가"
+    "script": "묻고 더블로 가",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "https://image.kmib.co.kr/online_image/2019/0923/611718110013743046_1.jpg",
-    "script": "마포 대교는 무너졌냐 이 새끼야"
+    "script": "마포 대교는 무너졌냐 이 새끼야",
+    "imageStatus": "unknown"
    },
    {
     "screenshot": "/images/movie/dleoskdhsduwk.webp",
-    "script": "나 이대나온 여자야"
+    "script": "나 이대나온 여자야",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/thftndlTdj.webp",
-    "script": "쏠 수 있어"
+    "script": "쏠 수 있어",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/ehdwkrrmaks.webp",
-    "script": "동작그만 밑장빼기냐?"
+    "script": "동작그만 밑장빼기냐?",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/rktmadpqltnrk.webp",
-    "script": "싸늘하다, 가슴에 비수가 날아와 꽃힌다. 하지만 걱정하지마라. 손은 눈보다 빠르니까."
+    "script": "싸늘하다, 가슴에 비수가 날아와 꽃힌다. 하지만 걱정하지마라. 손은 눈보다 빠르니까.",
+    "imageStatus": "ok"
    }
   ],
   "soundList": [
@@ -446,19 +506,23 @@
   "scriptList": [
    {
     "screenshot": "/images/movie/smrmdkqnwl.webp",
-    "script": "느그 아부지 뭐하시노?"
+    "script": "느그 아부지 뭐하시노?",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/slrkrkfk.webp",
-    "script": "니가 가라 하와이"
+    "script": "니가 가라 하와이",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/tlekqkfl.webp",
-    "script": "내가 니 시다바리가"
+    "script": "내가 니 시다바리가",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/rhakgofk.webp",
-    "script": "마 마이 무따 아이가 고마해라"
+    "script": "마 마이 무따 아이가 고마해라",
+    "imageStatus": "ok"
    }
   ],
   "soundList": [
@@ -481,7 +545,8 @@
   "scriptList": [
    {
     "screenshot": "/images/movie/rmfkansdkseho.webp",
-    "script": "그라믄 안돼 정상한테 처 밟히고 그렇게 해서는 안돼!"
+    "script": "그라믄 안돼 정상한테 처 밟히고 그렇게 해서는 안돼!",
+    "imageStatus": "ok"
    }
   ]
  },
@@ -490,11 +555,13 @@
   "scriptList": [
    {
     "screenshot": "/images/movie/ghfflepdl.webp",
-    "script": "이건 경고 사격을 위한 공포탄"
+    "script": "이건 경고 사격을 위한 공포탄",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/anwjsdbwhl.webp",
-    "script": "유전무죄 무전유죄"
+    "script": "유전무죄 무전유죄",
+    "imageStatus": "ok"
    }
   ]
  },
@@ -503,11 +570,13 @@
   "scriptList": [
    {
     "screenshot": "/images/movie/silmido01.webp",
-    "script": "비겁한 변명입니다!"
+    "script": "비겁한 변명입니다!",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/silmido02.webp",
-    "script": "날 쏘고가라"
+    "script": "날 쏘고가라",
+    "imageStatus": "ok"
    }
   ],
   "soundList": [
@@ -524,7 +593,8 @@
   "scriptList": [
    {
     "screenshot": "/images/movie/geumja.webp",
-    "script": "너나 잘하세요"
+    "script": "너나 잘하세요",
+    "imageStatus": "ok"
    }
   ]
  },
@@ -533,11 +603,13 @@
   "scriptList": [
    {
     "screenshot": "/images/movie/bomnal01.webp",
-    "script": "라면 먹을래요?"
+    "script": "라면 먹을래요?",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/bomnal02.webp",
-    "script": "어떻게 사랑이 변하니?"
+    "script": "어떻게 사랑이 변하니?",
+    "imageStatus": "ok"
    }
   ]
  },
@@ -546,19 +618,23 @@
   "scriptList": [
    {
     "screenshot": "/images/movie/oldboy01.webp",
-    "script": "누구냐 너"
+    "script": "누구냐 너",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/oldboy02.webp",
-    "script": "잘가라 오대수"
+    "script": "잘가라 오대수",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/oldboy03.webp",
-    "script": "내가 이제부터 이우진의 개야. 나 개새끼야. 왈 왈왈 왈왈. 꼬리 살랑살랑"
+    "script": "내가 이제부터 이우진의 개야. 나 개새끼야. 왈 왈왈 왈왈. 꼬리 살랑살랑",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/oldboy04.webp",
-    "script": "사랑해요 아저씨"
+    "script": "사랑해요 아저씨",
+    "imageStatus": "ok"
    }
   ],
   "soundList": [
@@ -581,11 +657,13 @@
   "scriptList": [
    {
     "screenshot": "/images/movie/myeongryang02.webp",
-    "script": "아직 신에게는 아직 12척의 배가 남아있사옵니다."
+    "script": "아직 신에게는 아직 12척의 배가 남아있사옵니다.",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/myeongryang01.webp",
-    "script": "목숨에 기대지마라. 살고자하면 필히 죽을것이고 또한 죽고자하면 살것이니 "
+    "script": "목숨에 기대지마라. 살고자하면 필히 죽을것이고 또한 죽고자하면 살것이니 ",
+    "imageStatus": "ok"
    }
   ]
  },
@@ -594,11 +672,13 @@
   "scriptList": [
    {
     "screenshot": "/images/movie/sunflower01.webp",
-    "script": "나다 이씹새끼야"
+    "script": "나다 이씹새끼야",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/sunflower02.webp",
-    "script": "꼭 그렇게 다 가져 가야만 속이후련했냐!!"
+    "script": "꼭 그렇게 다 가져 가야만 속이후련했냐!!",
+    "imageStatus": "ok"
    }
   ]
  },
@@ -607,11 +687,13 @@
   "scriptList": [
    {
     "screenshot": "/images/movie/face01.webp",
-    "script": "어째 내 얼굴이 왕이될 상인가"
+    "script": "어째 내 얼굴이 왕이될 상인가",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/face02.webp",
-    "script": "헌데 관상가 양반, 생각해 보니 영 이상하구만. 이미 나는 왕이 되었는데 왕이 될 상이라니."
+    "script": "헌데 관상가 양반, 생각해 보니 영 이상하구만. 이미 나는 왕이 되었는데 왕이 될 상이라니.",
+    "imageStatus": "ok"
    }
   ]
  },
@@ -620,11 +702,13 @@
   "scriptList": [
    {
     "screenshot": "/images/movie/thieves01.webp",
-    "script": "안가니? (저 아세요?) 내가 널 어떻게 아니? 내 차 끌고 왔으니까 알지."
+    "script": "안가니? (저 아세요?) 내가 널 어떻게 아니? 내 차 끌고 왔으니까 알지.",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/thieves02.webp",
-    "script": "내가 볼 땐 어마어마한 썅년같애"
+    "script": "내가 볼 땐 어마어마한 썅년같애",
+    "imageStatus": "ok"
    }
   ]
  },
@@ -633,19 +717,23 @@
   "scriptList": [
    {
     "screenshot": "/images/movie/veteran01.webp",
-    "script": "어이가 없네 ?"
+    "script": "어이가 없네 ?",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/veteran02.webp",
-    "script": "우리 쪽팔리게 살진 말자"
+    "script": "우리 쪽팔리게 살진 말자",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/veteran03.webp",
-    "script": "야 우리가 돈이 없지 가오가 없어?"
+    "script": "야 우리가 돈이 없지 가오가 없어?",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/veteran04.webp",
-    "script": "나 여기 아트박스 사장인데..."
+    "script": "나 여기 아트박스 사장인데...",
+    "imageStatus": "ok"
    }
   ],
   "soundList": [
@@ -662,7 +750,8 @@
   "scriptList": [
    {
     "screenshot": "/images/movie/marathon.webp",
-    "script": "초원이 다리는 백만불짜리 다리"
+    "script": "초원이 다리는 백만불짜리 다리",
+    "imageStatus": "ok"
    }
   ]
  },
@@ -671,7 +760,8 @@
   "scriptList": [
    {
     "screenshot": "/images/movie/mint.webp",
-    "script": "나 다시 돌아갈래~~~~~"
+    "script": "나 다시 돌아갈래~~~~~",
+    "imageStatus": "ok"
    }
   ]
  },
@@ -680,7 +770,8 @@
   "scriptList": [
    {
     "screenshot": "/images/movie/dhkddmlskawk.webp",
-    "script": "너 거기있고 나여기있지? 아니지 너 여기있고 나거기있지?"
+    "script": "너 거기있고 나여기있지? 아니지 너 여기있고 나거기있지?",
+    "imageStatus": "ok"
    }
   ]
  },
@@ -689,7 +780,8 @@
   "scriptList": [
    {
     "screenshot": "/images/movie/sweetlife.webp",
-    "script": "넌 나에게 모욕감을 줬어"
+    "script": "넌 나에게 모욕감을 줬어",
+    "imageStatus": "ok"
    }
   ]
  },
@@ -698,15 +790,18 @@
   "scriptList": [
    {
     "screenshot": "/images/movie/goksung01.webp",
-    "script": "뭣이 중헌디?"
+    "script": "뭣이 중헌디?",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/goksung02.webp",
-    "script": "그 놈은 미끼를 던져분 것이고, 자네 딸래미는 고것을 콱 물어분 것이여"
+    "script": "그 놈은 미끼를 던져분 것이고, 자네 딸래미는 고것을 콱 물어분 것이여",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/goksung03.webp",
-    "script": "와따시다!!!!"
+    "script": "와따시다!!!!",
+    "imageStatus": "ok"
    }
   ]
  },
@@ -715,7 +810,8 @@
   "scriptList": [
    {
     "screenshot": "/images/movie/exit.webp",
-    "script": "따따따 따 따 따 따따따"
+    "script": "따따따 따 따 따 따따따",
+    "imageStatus": "ok"
    }
   ],
   "soundList": [
@@ -766,7 +862,8 @@
     "youtubeId": "mp01r_1g7tE",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "라이온킹",
@@ -796,7 +893,8 @@
     "youtubeId": "LYRn9S2hhOY",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "dead"
  },
  {
   "title": "신데렐라",
@@ -808,52 +906,63 @@
     "youtubeId": "AIp_9eAt2Cc",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "살인의 추억",
   "scriptList": [
    {
     "screenshot": "/images/movie/tkfdlsdmlcndjr01.webp",
-    "script": "향숙이? 향숙이 예쁘지"
+    "script": "향숙이? 향숙이 예쁘지",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/tkfdlsdmlcndjr02.webp",
-    "script": "밥은 먹고 다니냐?"
+    "script": "밥은 먹고 다니냐?",
+    "imageStatus": "ok"
    }
   ]
  },
  {
   "title": "500일의 썸머",
-  "screenshot": "http://t1.daumcdn.net/movie/360f48053a5d34a8bb3b7cbe1a2df633d5ca0770"
+  "screenshot": "https://t1.daumcdn.net/movie/360f48053a5d34a8bb3b7cbe1a2df633d5ca0770",
+  "imageStatus": "ok"
  },
  {
   "title": "쿵푸팬더",
-  "screenshot": "http://t1.daumcdn.net/cfile/13497810B04369D307"
+  "screenshot": "http://t1.daumcdn.net/cfile/13497810B04369D307",
+  "imageStatus": "dead"
  },
  {
   "title": "설국열차",
-  "screenshot": "http://t1.daumcdn.net/cfile/2740BA4751D65C7F33"
+  "screenshot": "http://t1.daumcdn.net/cfile/2740BA4751D65C7F33",
+  "imageStatus": "dead"
  },
  {
   "title": "오아시스",
-  "screenshot": "/images/movie/oasis.webp"
+  "screenshot": "/images/movie/oasis.webp",
+  "imageStatus": "ok"
  },
  {
   "title": "라푼젤",
-  "screenshot": "http://t1.daumcdn.net/cfile/14378B364D51091514"
+  "screenshot": "http://t1.daumcdn.net/cfile/14378B364D51091514",
+  "imageStatus": "dead"
  },
  {
   "title": "공조",
-  "screenshot": "http://t1.daumcdn.net/movie/962fc7b195455f21a4a7da7617283291f43d05fa"
+  "screenshot": "https://t1.daumcdn.net/movie/962fc7b195455f21a4a7da7617283291f43d05fa",
+  "imageStatus": "ok"
  },
  {
   "title": "검사외전",
-  "screenshot": "http://t1.daumcdn.net/movie/fc9b3cef912a7c5546104fc4f4db8ba54df362d8"
+  "screenshot": "https://t1.daumcdn.net/movie/fc9b3cef912a7c5546104fc4f4db8ba54df362d8",
+  "imageStatus": "ok"
  },
  {
   "title": "좋은놈 나쁜놈 이상한놈",
-  "screenshot": "http://t1.daumcdn.net/cfile/15492110B04F886224"
+  "screenshot": "http://t1.daumcdn.net/cfile/15492110B04F886224",
+  "imageStatus": "dead"
  },
  {
   "title": "국가대표",
@@ -865,23 +974,28 @@
     "youtubeId": "GBxX5f1UDOg",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "dead"
  },
  {
   "title": "아수라",
-  "screenshot": "http://t1.daumcdn.net/movie/e6e4e6cafa20e1e0cc6dfb26723b18d0f34ff753"
+  "screenshot": "https://t1.daumcdn.net/movie/e6e4e6cafa20e1e0cc6dfb26723b18d0f34ff753",
+  "imageStatus": "ok"
  },
  {
   "title": "은밀하게 위대하게",
-  "screenshot": "http://t1.daumcdn.net/cfile/251E394851789C292E"
+  "screenshot": "http://t1.daumcdn.net/cfile/251E394851789C292E",
+  "imageStatus": "dead"
  },
  {
   "title": "색계",
-  "screenshot": "http://t1.daumcdn.net/movie/3f0592e7fef3e8c09ae96e2f0291c75a4566002a"
+  "screenshot": "https://t1.daumcdn.net/movie/3f0592e7fef3e8c09ae96e2f0291c75a4566002a",
+  "imageStatus": "ok"
  },
  {
   "title": "의형제",
-  "screenshot": "http://t1.daumcdn.net/cfile/1332ED0E4B4657FF36"
+  "screenshot": "http://t1.daumcdn.net/cfile/1332ED0E4B4657FF36",
+  "imageStatus": "dead"
  },
  {
   "title": "007 스카이폴",
@@ -893,11 +1007,12 @@
     "youtubeId": "LJzp_mDxaT0",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "dead"
  },
  {
   "title": "미션 임파서블: 폴아웃",
-  "screenshot": "http://t1.daumcdn.net/movie/8a0fc02b9a3eb8869ef2682735826f60d09bd0fc",
+  "screenshot": "https://t1.daumcdn.net/movie/8a0fc02b9a3eb8869ef2682735826f60d09bd0fc",
   "soundList": [
    {
     "singer": "론 밸프",
@@ -905,11 +1020,12 @@
     "youtubeId": "w9xe9nYe9NQ",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "매트릭스",
-  "screenshot": "http://t1.daumcdn.net/movie/395e534d66ea43488009d52d87a3a6af1567760609800",
+  "screenshot": "https://t1.daumcdn.net/movie/395e534d66ea43488009d52d87a3a6af1567760609800",
   "soundList": [
    {
     "singer": "",
@@ -917,45 +1033,53 @@
     "youtubeId": "iCBL33NKvPA",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "히말라야",
-  "screenshot": "http://t1.daumcdn.net/movie/459a7ccc0cfc901d255dc1d0c8707bd02b6e5a5a"
+  "screenshot": "https://t1.daumcdn.net/movie/459a7ccc0cfc901d255dc1d0c8707bd02b6e5a5a",
+  "imageStatus": "ok"
  },
  {
   "title": "터널",
   "scriptList": [
    {
     "screenshot": "/images/movie/tunnel01.webp",
-    "script": "다 꺼져 이 개새끼들아. 라고 이분이 말씀하셨습니다."
+    "script": "다 꺼져 이 개새끼들아. 라고 이분이 말씀하셨습니다.",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/tunnel02.webp",
-    "script": "누구? 나? 왜?"
+    "script": "누구? 나? 왜?",
+    "imageStatus": "ok"
    }
   ]
  },
  {
   "title": "부산행",
-  "screenshot": "https://movie-phinf.pstatic.net/20160427_60/1461745425689JBP24_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20160427_60/1461745425689JBP24_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "국제시장",
   "scriptList": [
    {
     "screenshot": "/images/movie/globalmarket01.webp",
-    "script": "여 운동장이 아이다. 놀러나온게 아이다."
+    "script": "여 운동장이 아이다. 놀러나온게 아이다.",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/globalmarket02.webp",
-    "script": "아버지. 내 약속 잘 지켰지예? 막순이도 찾았고, 이만하면 내 잘 살았지예? 근데 내 진짜 힘들었거든예"
+    "script": "아버지. 내 약속 잘 지켰지예? 막순이도 찾았고, 이만하면 내 잘 살았지예? 근데 내 진짜 힘들었거든예",
+    "imageStatus": "ok"
    }
   ]
  },
  {
   "title": "트랜스포머",
-  "screenshot": "http://t1.daumcdn.net/cfile/126F1B10AB8C7E4691"
+  "screenshot": "http://t1.daumcdn.net/cfile/126F1B10AB8C7E4691",
+  "imageStatus": "dead"
  },
  {
   "title": "늑대소년",
@@ -967,11 +1091,13 @@
     "youtubeId": "rzgN6xaE_eY",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "dead"
  },
  {
   "title": "이터널 선샤인",
-  "screenshot": "http://t1.daumcdn.net/movie/6f004dfd2b0e90f4e5f4973a4e76d7114f772cc1"
+  "screenshot": "https://t1.daumcdn.net/movie/6f004dfd2b0e90f4e5f4973a4e76d7114f772cc1",
+  "imageStatus": "ok"
  },
  {
   "title": "사도",
@@ -983,7 +1109,8 @@
     "youtubeId": "rw1OERVGQxs",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "웰컴 투 동막골",
@@ -995,11 +1122,13 @@
     "youtubeId": "6q3tR5nMcWs",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "내 아내의 모든것",
-  "screenshot": "https://movie-phinf.pstatic.net/20120423_299/1335166025862kFb6W_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20120423_299/1335166025862kFb6W_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "김종욱 찾기",
@@ -1011,7 +1140,8 @@
     "youtubeId": "w-7UgoD6pxY",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "전우치",
@@ -1023,11 +1153,13 @@
     "youtubeId": "xzsRBKZh1No",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "dead"
  },
  {
   "title": "군도",
-  "screenshot": "/images/movie/gundo.webp"
+  "screenshot": "/images/movie/gundo.webp",
+  "imageStatus": "ok"
  },
  {
   "title": "괴물",
@@ -1039,11 +1171,13 @@
     "youtubeId": "t6GBX-3BsZE",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "dead"
  },
  {
   "title": "화이: 괴물을 삼킨 아이",
-  "screenshot": "http://t1.daumcdn.net/cfile/214858495215AB990A"
+  "screenshot": "http://t1.daumcdn.net/cfile/214858495215AB990A",
+  "imageStatus": "dead"
  },
  {
   "title": "독전",
@@ -1055,7 +1189,8 @@
     "youtubeId": "aowespOjqso",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "접속",
@@ -1065,24 +1200,28 @@
     "youtubeId": "bRlicxf8iJQ",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "약속",
   "scriptList": [
    {
     "screenshot": "/images/movie/promise.webp",
-    "script": "당신께서 저한테... 니 죄가 무엇이냐 고 물으신다면... 이 사람을 만나고... 사랑하고... 홀로 남겨두고 떠난다는 것이 가장 큰 죄일 것입니다."
+    "script": "당신께서 저한테... 니 죄가 무엇이냐 고 물으신다면... 이 사람을 만나고... 사랑하고... 홀로 남겨두고 떠난다는 것이 가장 큰 죄일 것입니다.",
+    "imageStatus": "ok"
    }
   ]
  },
  {
   "title": "은교",
-  "screenshot": "https://movie-phinf.pstatic.net/20120330_215/1333097862663h3pdn_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20120330_215/1333097862663h3pdn_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "우리들의 행복한 시간",
-  "screenshot": "https://movie-phinf.pstatic.net/20111222_44/13245617131446aDli_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20111222_44/13245617131446aDli_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "뷰티 인사이드",
@@ -1100,11 +1239,13 @@
     "youtubeId": "G1jQahN-Zcc",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "퍼펙트 게임",
-  "screenshot": "https://movie-phinf.pstatic.net/20111224_230/1324654398379Mg753_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20111224_230/1324654398379Mg753_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "킬빌 1부",
@@ -1128,15 +1269,18 @@
     "youtubeId": "ebMrRxK5S3U",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "피아니스트",
-  "screenshot": "https://movie-phinf.pstatic.net/20111223_151/1324569051618gDbvE_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20111223_151/1324569051618gDbvE_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "엑스맨 탄생: 울버린",
-  "screenshot": "https://movie-phinf.pstatic.net/20111223_78/1324576397382QIJbl_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20111223_78/1324576397382QIJbl_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "물랑루즈",
@@ -1148,11 +1292,13 @@
     "youtubeId": "h1h3YJwsAqc",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "메멘토",
-  "screenshot": "https://movie-phinf.pstatic.net/20111221_83/1324475874184WP9ic_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20111221_83/1324475874184WP9ic_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "아멜리에",
@@ -1164,7 +1310,8 @@
     "youtubeId": "07xTvC5a9YQ",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "원스",
@@ -1176,31 +1323,38 @@
     "youtubeId": "agf4tUnxotA",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "파이트 클럽",
-  "screenshot": "https://movie-phinf.pstatic.net/20160920_84/1474337305472yMUGj_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20160920_84/1474337305472yMUGj_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "슬럼독 밀리어네어",
-  "screenshot": "https://movie-phinf.pstatic.net/20111222_229/1324553086754yGHg1_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20111222_229/1324553086754yGHg1_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "줄무늬 파자마를 입은 소년",
-  "screenshot": "https://movie-phinf.pstatic.net/20111222_74/1324549617849aJnuH_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20111222_74/1324549617849aJnuH_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "예스맨",
-  "screenshot": "https://movie-phinf.pstatic.net/20111222_140/1324549400129w5OXL_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20111222_140/1324549400129w5OXL_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "레버넌트: 죽음에서 돌아온 자",
-  "screenshot": "https://movie-phinf.pstatic.net/20151230_22/1451452245216Qbc6W_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20151230_22/1451452245216Qbc6W_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "벤자민 버튼의 시간은 거꾸로 간다",
-  "screenshot": "https://movie-phinf.pstatic.net/20111223_58/13245713751510Pbra_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20111223_58/13245713751510Pbra_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "러브 액츄얼리",
@@ -1212,14 +1366,16 @@
     "youtubeId": "1t8Y2yv9wP4",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "러브레터",
   "scriptList": [
    {
     "screenshot": "/images/movie/loveletter.webp",
-    "script": "오겡끼데스까? 와타시와 겡끼데스"
+    "script": "오겡끼데스까? 와타시와 겡끼데스",
+    "imageStatus": "ok"
    }
   ]
  },
@@ -1251,19 +1407,23 @@
     "youtubeId": "ds_AzQLn-1w",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "오펀: 천사의 비밀",
-  "screenshot": "https://movie-phinf.pstatic.net/20111223_104/1324590764362Ic953_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20111223_104/1324590764362Ic953_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "아는 여자",
-  "screenshot": "https://movie-phinf.pstatic.net/20111223_36/1324568174965MJr1e_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20111223_36/1324568174965MJr1e_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "만추",
-  "screenshot": "https://movie-phinf.pstatic.net/20111223_116/1324632929745ihOzx_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20111223_116/1324632929745ihOzx_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "아저씨",
@@ -1271,17 +1431,21 @@
   "scriptList": [
    {
     "screenshot": "/images/movie/mister01.webp",
-    "script": "옆집 아저씨"
+    "script": "옆집 아저씨",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/mister02.webp",
-    "script": "야이 개새끼야 이거 방탄유리야 개새끼야!"
+    "script": "야이 개새끼야 이거 방탄유리야 개새끼야!",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/mister03.webp",
-    "script": "아직 한발 남았다"
+    "script": "아직 한발 남았다",
+    "imageStatus": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "미녀는 괴로워",
@@ -1305,15 +1469,18 @@
     "youtubeId": "yG3iqtcrAlA",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "태극기 휘날리며",
-  "screenshot": "https://movie-phinf.pstatic.net/20111223_22/13245676076460jSYG_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20111223_22/13245676076460jSYG_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "주유소 습격사건",
-  "screenshot": "https://movie-phinf.pstatic.net/20111223_243/13245883997338cPAh_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20111223_243/13245883997338cPAh_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "타이타닉",
@@ -1325,30 +1492,36 @@
     "youtubeId": "pZk_YV7yqeA",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "우리 형",
-  "screenshot": "https://movie-phinf.pstatic.net/20111223_193/1324580870173DhQuk_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20111223_193/1324580870173DhQuk_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "마더",
-  "screenshot": "https://movie-phinf.pstatic.net/20111223_170/13245803909535HqqY_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20111223_170/13245803909535HqqY_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "웜바디스",
-  "screenshot": "https://movie-phinf.pstatic.net/20130320_266/1363746856854S5Xoc_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20130320_266/1363746856854S5Xoc_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "월드워Z",
-  "screenshot": "/images/movie/worldwarz.webp"
+  "screenshot": "/images/movie/worldwarz.webp",
+  "imageStatus": "ok"
  },
  {
   "title": "세 얼간이",
   "scriptList": [
    {
     "screenshot": "/images/movie/3idiots.webp",
-    "script": "알 이즈 웰"
+    "script": "알 이즈 웰",
+    "imageStatus": "ok"
    }
   ]
  },
@@ -1362,32 +1535,38 @@
     "youtubeId": "t6wjCcWC2aE",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "미이라",
   "scriptList": [
    {
     "screenshot": "/images/movie/mira01.webp",
-    "script": "이모텝 이모텝"
+    "script": "이모텝 이모텝",
+    "imageStatus": "ok"
    },
    {
     "screenshot": "/images/movie/mira02.webp",
-    "script": "아낙수나문"
+    "script": "아낙수나문",
+    "imageStatus": "ok"
    }
   ]
  },
  {
   "title": "슈퍼배드",
-  "screenshot": "https://movie-phinf.pstatic.net/20111223_196/13246094547977tJTS_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20111223_196/13246094547977tJTS_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "죽은 시인의 사회",
-  "screenshot": "https://movie-phinf.pstatic.net/20160721_117/1469077572662cGmI6_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20160721_117/1469077572662cGmI6_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "굿 윌 헌팅",
-  "screenshot": "https://movie-phinf.pstatic.net/20160719_9/14688962939878hHWT_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20160719_9/14688962939878hHWT_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "스타 이즈 본",
@@ -1399,7 +1578,8 @@
     "youtubeId": "oOWqKsK8N3Y",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "헤드윅",
@@ -1417,7 +1597,8 @@
     "youtubeId": "O8MnYqe5si4",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "위대한 쇼맨",
@@ -1441,7 +1622,8 @@
     "youtubeId": "nT0CYXcre0c",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "파리넬리",
@@ -1453,7 +1635,8 @@
     "youtubeId": "AifjiYzoQW0",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "클래식",
@@ -1465,7 +1648,8 @@
     "youtubeId": "SZkkZLSCv44",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "보디가드",
@@ -1477,11 +1661,13 @@
     "youtubeId": "6BTNH3p4mmM",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "원초적 본능",
-  "screenshot": "https://movie-phinf.pstatic.net/20111223_130/13246420715643PquM_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20111223_130/13246420715643PquM_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "로마의 휴일",
@@ -1493,7 +1679,8 @@
     "youtubeId": "xl6qDlPCTUM",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "티파니에서 아침을",
@@ -1505,7 +1692,8 @@
     "youtubeId": "Mjkl4rfDy_Y",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "쉬즈 올 댓",
@@ -1531,11 +1719,13 @@
  },
  {
   "title": "감기",
-  "screenshot": "https://movie-phinf.pstatic.net/20130620_213/1371713339443DKoyc_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20130620_213/1371713339443DKoyc_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "연가시",
-  "screenshot": "https://movie-phinf.pstatic.net/20120725_179/1343201235803sw351_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20120725_179/1343201235803sw351_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "시네마 천국",
@@ -1553,7 +1743,8 @@
     "youtubeId": "FZObAbdosEk",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "사운드 오브 뮤직",
@@ -1577,48 +1768,58 @@
     "youtubeId": "HR43hf2hJhg",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "다빈치 코드",
-  "screenshot": "http://t1.daumcdn.net/cfile/13110210A8D3A4F17D"
+  "screenshot": "http://t1.daumcdn.net/cfile/13110210A8D3A4F17D",
+  "imageStatus": "dead"
  },
  {
   "title": "포레스트 검프",
-  "screenshot": "http://t1.daumcdn.net/cfile/136F1B10ABE1C32622"
+  "screenshot": "http://t1.daumcdn.net/cfile/136F1B10ABE1C32622",
+  "imageStatus": "dead"
  },
  {
   "title": "더 테러 라이브",
-  "screenshot": "https://movie-phinf.pstatic.net/20130620_194/1371695843808Fgxcm_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20130620_194/1371695843808Fgxcm_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "스쿨 오브 락",
-  "screenshot": "https://movie-phinf.pstatic.net/20171024_127/15088100462704o4Uz_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20171024_127/15088100462704o4Uz_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "말죽거리 잔혹사",
   "scriptList": [
    {
     "screenshot": "/images/movie/akfwnrrjfl.webp",
-    "script": "야 이 개새끼야. 너 이리나와. 이 씨발놈아, 니가 그렇게 싸움을 잘해? 옥상으로 올라와"
+    "script": "야 이 개새끼야. 너 이리나와. 이 씨발놈아, 니가 그렇게 싸움을 잘해? 옥상으로 올라와",
+    "imageStatus": "ok"
    }
   ]
  },
  {
   "title": "히트맨",
-  "screenshot": "https://movie-phinf.pstatic.net/20191223_299/1577064164417jcV9X_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20191223_299/1577064164417jcV9X_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "동갑내기 과외하기",
-  "screenshot": "https://movie-phinf.pstatic.net/20111222_76/1324522479177F8sP3_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20111222_76/1324522479177F8sP3_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "협상",
-  "screenshot": "https://movie-phinf.pstatic.net/20180905_67/1536108767422axMlE_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20180905_67/1536108767422axMlE_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "돈 룩 업",
-  "screenshot": "https://movie-phinf.pstatic.net/20211207_166/1638860863135vsqqG_JPEG/movie_image.jpg"
+  "screenshot": "https://movie-phinf.pstatic.net/20211207_166/1638860863135vsqqG_JPEG/movie_image.jpg",
+  "imageStatus": "ok"
  },
  {
   "title": "과속스캔들",
@@ -1630,7 +1831,8 @@
     "youtubeId": "yzceLp3GPIQ",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "어린 신부",
@@ -1642,7 +1844,8 @@
     "youtubeId": "eI9XDBISoj8",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "수상한 그녀",
@@ -1654,7 +1857,8 @@
     "youtubeId": "9c-X9_bge5w",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "보헤미안 랩소디",
@@ -1678,7 +1882,8 @@
     "youtubeId": "lWxQ55EsOVs",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "레미제라블",
@@ -1690,7 +1895,8 @@
     "youtubeId": "EJmB7AGyrXI",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "미녀와 야수",
@@ -1702,7 +1908,8 @@
     "youtubeId": "txLzrERgJ1k",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "영웅본색",
@@ -1714,7 +1921,8 @@
     "youtubeId": "xnBnKdsmC34",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "첨밀밀",
@@ -1755,7 +1963,8 @@
     "youtubeId": "Jf5VVKZVpb8",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "겨울왕국2",
@@ -1767,7 +1976,8 @@
     "youtubeId": "2qPlX1FMJXI",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "인어공주",
@@ -1785,7 +1995,8 @@
     "youtubeId": "TGIjTh_hBZI",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "록키",
@@ -1797,14 +2008,16 @@
     "youtubeId": "AxWejrVYcCg",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "해리포터와 비밀의 방",
   "scriptList": [
    {
     "screenshot": "https://d1afp87kao145y.cloudfront.net/video/movie/Harry_Potter_Shutup_Malfoy.jpg",
-    "script": "Shut up Malfoy(입닥쳐 말포이)"
+    "script": "Shut up Malfoy(입닥쳐 말포이)",
+    "imageStatus": "unknown"
    }
   ],
   "soundList": [
@@ -1826,7 +2039,8 @@
     "youtubeId": "TA1W-pHNKl8",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "맘마미아",
@@ -1850,7 +2064,8 @@
     "youtubeId": "9tTFJ24IUUg",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "드림 걸즈(Dream Girls)",
@@ -1868,7 +2083,8 @@
     "youtubeId": "honPlOzVRCU",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "비긴 어게인(Begin Again)",
@@ -1886,7 +2102,8 @@
     "youtubeId": "Tk1G5DVWRp8",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "찰리와 초콜릿 공장",
@@ -1898,7 +2115,8 @@
     "youtubeId": "k8R9-AtX_vA",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "포카혼타스",
@@ -1910,7 +2128,8 @@
     "youtubeId": "MpLnqOvGuMs",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "그 여자 작사 그 남자 작곡",
@@ -1922,7 +2141,8 @@
     "youtubeId": "0bwWy67MsOU",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "약속",
@@ -1956,7 +2176,8 @@
     "youtubeId": "JXhr_KFEZ40",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "레옹",
@@ -1968,7 +2189,8 @@
     "youtubeId": "dOjFcx3GJHg",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "Happy Together",
@@ -2002,7 +2224,8 @@
     "youtubeId": "Dp5xM_rM1yU",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "dead"
  },
  {
   "title": "미션",
@@ -2042,7 +2265,8 @@
     "youtubeId": "ysG1SHujxRc",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "스탠 바이 미",
@@ -2076,7 +2300,8 @@
     "youtubeId": "te51eVrFWEc",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "토요일 밤의 열기",
@@ -2132,7 +2357,8 @@
     "youtubeId": "iKd3-0RvuAM",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "사랑은 비를 타고",
@@ -2155,7 +2381,8 @@
     "youtubeId": "0hG-2tQtdlE",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "주토피아",
@@ -2167,7 +2394,8 @@
     "youtubeId": "230sI_WxO7Y",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "코코",
@@ -2179,7 +2407,8 @@
     "youtubeId": "5KgpwyuSVns",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "뮬란",
@@ -2191,7 +2420,8 @@
     "youtubeId": "GcC3rYEZv9o",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "피노키오",
@@ -2203,7 +2433,8 @@
     "youtubeId": "0oyxywZJsIs",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "백설공주와 일곱 난쟁이",
@@ -2221,7 +2452,8 @@
     "youtubeId": "30l0QA_ITMk",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "캐리비안의 해적-블랙 펄의 저주",
@@ -2233,20 +2465,23 @@
     "youtubeId": "BuYf0taXoNw",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "암살",
   "scriptList": [
    {
     "screenshot": "/images/movie/dkatkf.webp",
-    "script": "내 몸 속에 일본놈들의 총알이 6개나 박혀있습니다. 1911년 경성에서 태라우치 총독 암살때 총 맞은 자립니다. 구멍이 2개지요."
+    "script": "내 몸 속에 일본놈들의 총알이 6개나 박혀있습니다. 1911년 경성에서 태라우치 총독 암살때 총 맞은 자립니다. 구멍이 2개지요.",
+    "imageStatus": "ok"
    }
   ]
  },
  {
   "title": "탐정 : 더 비기닝",
-  "screenshot": "http://t1.daumcdn.net/movie/9ff0cfa49e2660089652c9d030ac85213e883651"
+  "screenshot": "https://t1.daumcdn.net/movie/9ff0cfa49e2660089652c9d030ac85213e883651",
+  "imageStatus": "ok"
  },
  {
   "title": "스타워즈",
@@ -2258,7 +2493,8 @@
     "youtubeId": "OX4LPg2YLF4",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "인디아나 존스",
@@ -2270,11 +2506,12 @@
     "youtubeId": "qR1o3e3fpoI",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "인생은 아름다워",
-  "screenshot": "http://t1.daumcdn.net/movie/395e534d66ea43488009d52d87a3a6af1567760609800",
+  "screenshot": "https://t1.daumcdn.net/movie/395e534d66ea43488009d52d87a3a6af1567760609800",
   "soundList": [
    {
     "singer": "buon giorno principessa",
@@ -2282,7 +2519,8 @@
     "youtubeId": "6sC-jHv3mlo",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "ok"
  },
  {
   "title": "슈퍼맨",
@@ -2294,6 +2532,7 @@
     "youtubeId": "JpZTWhRdWVc",
     "status": "ok"
    }
-  ]
+  ],
+  "imageStatus": "dead"
  }
 ]

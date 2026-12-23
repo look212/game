@@ -29,6 +29,7 @@ const score = ref(0);
 const marked = ref<boolean[]>([]);
 const shareMsg = ref('');
 const brokenAudio = ref(false);
+const brokenImage = ref(false);
 
 // 라이어 상태
 const liarWord = ref('');
@@ -113,8 +114,9 @@ function toQuestions(sub: Subject, raw: Raw[]): Question[] {
     case 'work-image':
       return raw.flatMap((w) => {
         const out: Question[] = [];
-        if (w.screenshot) out.push({ answer: w.title, image: w.screenshot });
-        for (const s of w.scriptList || []) out.push({ answer: w.title, image: s.screenshot });
+        if (w.screenshot && w.imageStatus === 'ok') out.push({ answer: w.title, image: w.screenshot });
+        for (const s of w.scriptList || [])
+          if (s.screenshot && s.imageStatus === 'ok') out.push({ answer: w.title, image: s.screenshot });
         return out;
       });
     case 'work-script':
@@ -122,12 +124,12 @@ function toQuestions(sub: Subject, raw: Raw[]): Question[] {
         (w.scriptList || []).map((s: Raw) => ({
           answer: w.title,
           sub: `“${s.script}”`,
-          image: s.screenshot,
+          image: s.imageStatus === 'ok' ? s.screenshot : undefined,
           prompt: '이 장면의 대사는 무엇일까요?',
         })),
       );
     case 'photo':
-      return raw.map((p) => ({ answer: p.value, image: p.url }));
+      return raw.filter((p) => p.imageStatus === 'ok').map((p) => ({ answer: p.value, image: p.url }));
     case 'complete':
       return raw.map((p) => ({
         answer: p.value,
@@ -208,6 +210,7 @@ async function start() {
     marked.value = [];
     revealed.value = false;
     brokenAudio.value = false;
+    brokenImage.value = false;
     phase.value = 'playing';
     await nextTick();
     setupPlayers();
@@ -287,6 +290,7 @@ async function mark(correct: boolean) {
   index.value++;
   revealed.value = false;
   brokenAudio.value = false;
+    brokenImage.value = false;
   await nextTick();
   setupPlayers();
 }
@@ -300,6 +304,7 @@ function skipBroken() {
   index.value++;
   revealed.value = false;
   brokenAudio.value = false;
+    brokenImage.value = false;
   nextTick().then(setupPlayers);
 }
 
@@ -476,7 +481,12 @@ function nextReveal() {
         class="question-image"
         loading="lazy"
         referrerpolicy="no-referrer"
+        @error="brokenImage = true"
       />
+      <p v-if="current.image && brokenImage" class="error">
+        이 이미지는 불러올 수 없어요.
+        <button type="button" class="chip" @click="skipBroken">건너뛰기</button>
+      </p>
       <p v-if="current.prompt" class="prompt">{{ current.prompt }}</p>
 
       <div v-if="current.audios?.length" class="audio-area">

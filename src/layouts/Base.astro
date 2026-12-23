@@ -16,6 +16,9 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
     <link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
+    <link rel="manifest" href={`${base}manifest.webmanifest`} />
+    <meta name="theme-color" content="#4f46e5" />
+    <link rel="apple-touch-icon" href={`${base}icons/icon-192.png`} />
   </head>
   <body>
     <header class="site-header">
@@ -25,9 +28,47 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
         <a href={`${base}privacy/`}>개인정보처리방침</a>
       </nav>
     </header>
+    <div id="offline-banner" class="offline-banner" hidden>
+      지금 오프라인이에요. 속담·초성 같은 텍스트 게임은 그대로 할 수 있지만,
+      노래(YouTube) 재생과 외부 이미지는 온라인에서만 됩니다.
+    </div>
+    <div id="install-banner" class="install-banner" hidden>
+      <span>홈 화면에 설치하면 앱처럼 바로 열 수 있어요.</span>
+      <button type="button" id="install-button">설치하기</button>
+      <button type="button" id="install-dismiss" aria-label="설치 안내 닫기">닫기</button>
+    </div>
     <main>
       <slot />
     </main>
+    <script is:inline define:vars={{ base }}>
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register(base + 'sw.js').catch(() => {});
+      }
+      const offlineBanner = document.getElementById('offline-banner');
+      const updateOffline = () => { offlineBanner.hidden = navigator.onLine; };
+      window.addEventListener('online', updateOffline);
+      window.addEventListener('offline', updateOffline);
+      updateOffline();
+
+      let installPrompt = null;
+      const installBanner = document.getElementById('install-banner');
+      window.addEventListener('beforeinstallprompt', (event) => {
+        event.preventDefault();
+        installPrompt = event;
+        if (!localStorage.getItem('install-dismissed')) installBanner.hidden = false;
+      });
+      document.getElementById('install-button').addEventListener('click', async () => {
+        if (!installPrompt) return;
+        installPrompt.prompt();
+        await installPrompt.userChoice;
+        installPrompt = null;
+        installBanner.hidden = true;
+      });
+      document.getElementById('install-dismiss').addEventListener('click', () => {
+        localStorage.setItem('install-dismissed', '1');
+        installBanner.hidden = true;
+      });
+    </script>
     <footer class="site-footer">
       <p>설치 없이 브라우저에서 바로 즐기는 모임용 퀴즈 게임 모음입니다.</p>
       <p>
@@ -74,6 +115,15 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
       .site-footer {
         max-width: 760px; margin: 0 auto; padding: 24px 16px 40px;
         color: var(--muted); font-size: 14px; border-top: 1px solid var(--border);
+      }
+      .offline-banner, .install-banner {
+        max-width: 760px; margin: 12px auto 0; padding: 10px 16px;
+        border: 1px solid var(--border); border-radius: 12px; background: var(--surface);
+        font-size: 14px;
+      }
+      .install-banner button {
+        margin-left: 8px; padding: 4px 12px; border-radius: 999px;
+        border: 1px solid var(--border); background: var(--bg); color: var(--text); cursor: pointer;
       }
       h1 { font-size: clamp(28px, 7vw, 40px); line-height: 1.25; margin: 12px 0; }
       h2 { margin-top: 32px; }

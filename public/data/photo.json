@@ -1,1858 +1,2322 @@
 [
  {
   "value": "윤아",
-  "url": "https://img.hankyung.com/photo/201907/01.20148284.1.jpg"
+  "url": "https://img.hankyung.com/photo/201907/01.20148284.1.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "김태리",
-  "url": "http://daily.hankooki.com/news/photo/202012/20201214_1_bodyFimg_688790.jpg"
+  "url": "http://daily.hankooki.com/news/photo/202012/20201214_1_bodyFimg_688790.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "남주혁",
-  "url": "https://images.chosun.com/resizer/5a58VCLAwLMoRqUq_jJbklb8h0k=/616x0/smart/cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/NCDPZL6KOZ24H33RJIBNSQCXKM.jpg"
+  "url": "https://images.chosun.com/resizer/5a58VCLAwLMoRqUq_jJbklb8h0k=/616x0/smart/cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/NCDPZL6KOZ24H33RJIBNSQCXKM.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "이보영",
-  "url": "https://spnimage.edaily.co.kr/images/Photo/files/NP/S/2021/05/PS21051000090.jpg"
+  "url": "https://spnimage.edaily.co.kr/images/Photo/files/NP/S/2021/05/PS21051000090.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "지성",
-  "url": "http://news.kbs.co.kr/data/news/2018/09/20/4041034_GR2.jpg"
+  "url": "https://news.kbs.co.kr/data/news/2018/09/20/4041034_GR2.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "박지성",
-  "url": "https://blog.kakaocdn.net/dn/t71xZ/btqVqFuC6dH/stKfVb9PcZtL2YG05FR2ok/img.jpg"
+  "url": "https://blog.kakaocdn.net/dn/t71xZ/btqVqFuC6dH/stKfVb9PcZtL2YG05FR2ok/img.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "김태희",
-  "url": "http://www.city.kr/files/attach/images/238/749/757/025/37c9c241643b15a8f5dc8c8dcd53e09a.jpg"
+  "url": "http://www.city.kr/files/attach/images/238/749/757/025/37c9c241643b15a8f5dc8c8dcd53e09a.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "한채영",
-  "url": "https://blog.kakaocdn.net/dn/bW2kET/btq9MFATxtt/QFcxfT7ZaKuPReDQMw4Wr1/img.jpg"
+  "url": "https://blog.kakaocdn.net/dn/bW2kET/btq9MFATxtt/QFcxfT7ZaKuPReDQMw4Wr1/img.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "손흥민",
-  "url": "https://file2.nocutnews.co.kr/newsroom/image/2022/04/10/202204100335480227_0.jpg"
+  "url": "https://file2.nocutnews.co.kr/newsroom/image/2022/04/10/202204100335480227_0.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "정우성",
-  "url": "https://s.gae9.com/trend/4d6948f6f2ff0114.orig"
+  "url": "https://s.gae9.com/trend/4d6948f6f2ff0114.orig",
+  "imageStatus": "unknown"
  },
  {
   "value": "이정재",
-  "url": "https://newsimg-hams.hankookilbo.com/2021/11/08/826b5c15-036b-44d4-b439-9a66b1cdc858.jpg"
+  "url": "https://newsimg-hams.hankookilbo.com/2021/11/08/826b5c15-036b-44d4-b439-9a66b1cdc858.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "조이현",
-  "url": "https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2022/02/17/0dacca65-206d-4b1f-a189-3f6aa8416b99.jpg"
+  "url": "https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2022/02/17/0dacca65-206d-4b1f-a189-3f6aa8416b99.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "이준기",
-  "url": "https://img.hankyung.com/photo/202009/01.23940839.1.jpg"
+  "url": "https://img.hankyung.com/photo/202009/01.23940839.1.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "이동국",
-  "url": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosunbiz/GZEGEMMJOGPJQPPTPHWE5YMAAI.png"
+  "url": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosunbiz/GZEGEMMJOGPJQPPTPHWE5YMAAI.png",
+  "imageStatus": "ok"
  },
  {
   "value": "안정환",
-  "url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202202/22/891be2b2-ead5-4caa-baf3-9596edbf13fa.jpg"
+  "url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202202/22/891be2b2-ead5-4caa-baf3-9596edbf13fa.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "이정현",
-  "url": "https://mblogthumb-phinf.pstatic.net/20151204_56/itcostabeisl_1449219520104TEgzL_JPEG/1.JPG?type=w420"
+  "url": "https://mblogthumb-phinf.pstatic.net/20151204_56/itcostabeisl_1449219520104TEgzL_JPEG/1.JPG?type=w420",
+  "imageStatus": "ok"
  },
  {
   "value": "김성주",
-  "url": "https://img6.yna.co.kr/etc/inner/KR/2022/02/14/AKR20220214128451005_01_i_P2.jpg"
+  "url": "https://img6.yna.co.kr/etc/inner/KR/2022/02/14/AKR20220214128451005_01_i_P2.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "김용만",
-  "url": "https://t1.daumcdn.net/cfile/tistory/99A541465C502F1409"
+  "url": "https://t1.daumcdn.net/cfile/tistory/99A541465C502F1409",
+  "imageStatus": "dead"
  },
  {
   "value": "유재석",
-  "url": "https://cdn.ppomppu.co.kr/zboard/data3/2019/0117/20190117180112_wmcfibbf.jpg"
+  "url": "https://cdn.ppomppu.co.kr/zboard/data3/2019/0117/20190117180112_wmcfibbf.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "지석진",
-  "url": "https://newsimg.sedaily.com/2021/09/07/22RDFCJBJT_1.png"
+  "url": "https://newsimg.sedaily.com/2021/09/07/22RDFCJBJT_1.png",
+  "imageStatus": "ok"
  },
  {
   "value": "정준하",
-  "url": "https://static.news.zumst.com/images/91/2018/03/30/136c48e3657f402dbbc6789d542013dd.jpg"
+  "url": "https://static.news.zumst.com/images/91/2018/03/30/136c48e3657f402dbbc6789d542013dd.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "박명수",
-  "url": "https://pds.joongang.co.kr//news/component/htmlphoto_mmdata/201804/01/a366b31c-5204-4d24-9f38-e69311a91c53.jpg"
+  "url": "https://pds.joongang.co.kr//news/component/htmlphoto_mmdata/201804/01/a366b31c-5204-4d24-9f38-e69311a91c53.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "전소민",
-  "url": "https://mblogthumb-phinf.pstatic.net/MjAyMDEyMDhfMjUy/MDAxNjA3NDI2MzE1NzM0.RxiEffsKUPiRdoylkXIRsNXEY0oYJAcOnAfYkzH4RAAg.iVSwPYIu4LWL0ReqkQsZ995D0SmPBg-_xXhkpd9wOfcg.JPEG.whwh0122/A578A3BB-6AF0-48C8-B27A-743799AB0259-4870-000001298E73E805_file.jpg?type=w800"
+  "url": "https://mblogthumb-phinf.pstatic.net/MjAyMDEyMDhfMjUy/MDAxNjA3NDI2MzE1NzM0.RxiEffsKUPiRdoylkXIRsNXEY0oYJAcOnAfYkzH4RAAg.iVSwPYIu4LWL0ReqkQsZ995D0SmPBg-_xXhkpd9wOfcg.JPEG.whwh0122/A578A3BB-6AF0-48C8-B27A-743799AB0259-4870-000001298E73E805_file.jpg?type=w800",
+  "imageStatus": "ok"
  },
  {
   "value": "하하",
-  "url": "https://mblogthumb-phinf.pstatic.net/MjAxNzA5MjVfNTgg/MDAxNTA2MzA1NzA1MDMz.lNQq72qCkowtQwb4PSYMoZBu2z7tXmDhRBfU9naJFlEg.6OrtZfyM80Mxoa_qK7qVOJWdiI3PKs9kApiWSvDKI40g.JPEG.lccthebox/%ED%95%98%ED%95%98.JPG?type=w800"
+  "url": "https://mblogthumb-phinf.pstatic.net/MjAxNzA5MjVfNTgg/MDAxNTA2MzA1NzA1MDMz.lNQq72qCkowtQwb4PSYMoZBu2z7tXmDhRBfU9naJFlEg.6OrtZfyM80Mxoa_qK7qVOJWdiI3PKs9kApiWSvDKI40g.JPEG.lccthebox/%ED%95%98%ED%95%98.JPG?type=w800",
+  "imageStatus": "ok"
  },
  {
   "value": "이광수",
-  "url": "https://t1.daumcdn.net/liveboard/sbsnoriter/ba478851174440ceb8606c8d9019bbb4.JPG"
+  "url": "https://t1.daumcdn.net/liveboard/sbsnoriter/ba478851174440ceb8606c8d9019bbb4.JPG",
+  "imageStatus": "ok"
  },
  {
   "value": "양세찬",
-  "url": "https://i.ytimg.com/vi/fwk41hzw2pY/maxresdefault.jpg"
+  "url": "https://i.ytimg.com/vi/fwk41hzw2pY/maxresdefault.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "양세형",
-  "url": "https://mblogthumb-phinf.pstatic.net/MjAxODAyMDVfMTMy/MDAxNTE3NzU4NzQ4Nzcx.BPARxEeE3pdcZxEzo-7P4aOJvfCr_ALG-LFvDxzU3L4g.2pTxwDrI-tg8COxrF-h5VqhcdSFVGjM01IP1CSwaUWgg.JPEG.greenyoung91/KakaoTalk_20180204_181522733.jpg?type=w800"
+  "url": "https://mblogthumb-phinf.pstatic.net/MjAxODAyMDVfMTMy/MDAxNTE3NzU4NzQ4Nzcx.BPARxEeE3pdcZxEzo-7P4aOJvfCr_ALG-LFvDxzU3L4g.2pTxwDrI-tg8COxrF-h5VqhcdSFVGjM01IP1CSwaUWgg.JPEG.greenyoung91/KakaoTalk_20180204_181522733.jpg?type=w800",
+  "imageStatus": "ok"
  },
  {
   "value": "김종국",
-  "url": "https://cdn.newsculture.press/news/photo/202202/504503_608684_2835.jpg"
+  "url": "https://cdn.newsculture.press/news/photo/202202/504503_608684_2835.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "송지효",
-  "url": "http://file3.instiz.net/data/cached_img/upload/2019/04/03/23/7a2b7dc06d83e765ab8ee3205294f588.jpg"
+  "url": "http://file3.instiz.net/data/cached_img/upload/2019/04/03/23/7a2b7dc06d83e765ab8ee3205294f588.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "강호동",
-  "url": "https://mblogthumb-phinf.pstatic.net/MjAxODA0MzBfOTUg/MDAxNTI1MTAwMzU3NzIx.KdaiUazu7lXPgPvyJWVJziE7WEzAtySJd8aecAc99xsg.8QnHCsL5hJMCqY7KFjbrcRbz11oG-CJzbSxFQ5bSa0Ag.JPEG.cosl922/output_134261224.jpg?type=w800"
+  "url": "https://mblogthumb-phinf.pstatic.net/MjAxODA0MzBfOTUg/MDAxNTI1MTAwMzU3NzIx.KdaiUazu7lXPgPvyJWVJziE7WEzAtySJd8aecAc99xsg.8QnHCsL5hJMCqY7KFjbrcRbz11oG-CJzbSxFQ5bSa0Ag.JPEG.cosl922/output_134261224.jpg?type=w800",
+  "imageStatus": "ok"
  },
  {
   "value": "피오 블락비",
-  "url": "https://mblogthumb-phinf.pstatic.net/MjAxODEyMDRfMTEg/MDAxNTQzODUzMjg5NTUz.2S2dTYyoI6piv5yQ1H9x13Lqjzdny91HQh2euH9CnvAg.z7CIpO-WjibGvfN8TE5uDmQEkeUoTIj7W4Y2QnEbSvMg.JPEG.elly_1214/Screenshot_20181204-004310_Samsung_Internet.jpg?type=w800"
+  "url": "https://mblogthumb-phinf.pstatic.net/MjAxODEyMDRfMTEg/MDAxNTQzODUzMjg5NTUz.2S2dTYyoI6piv5yQ1H9x13Lqjzdny91HQh2euH9CnvAg.z7CIpO-WjibGvfN8TE5uDmQEkeUoTIj7W4Y2QnEbSvMg.JPEG.elly_1214/Screenshot_20181204-004310_Samsung_Internet.jpg?type=w800",
+  "imageStatus": "ok"
  },
  {
   "value": "이수근",
-  "url": "https://i.pinimg.com/originals/8f/ea/46/8fea4628efd1f5cea2753233641f0543.jpg"
+  "url": "https://i.pinimg.com/originals/8f/ea/46/8fea4628efd1f5cea2753233641f0543.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "은지원",
-  "url": "https://mblogthumb-phinf.pstatic.net/MjAyMDEyMDJfMjMg/MDAxNjA2ODM5MTY2NzA3.788ml3B98xv9Sp11cDrQpTSkPgJ4K8bftjx0kIrQBKgg.-MlXWK65WEHG9zDrqwM8KCh6IGixTt0uRPrGqcINbXEg.JPEG.cosl922/output_2571527899.jpg?type=w800"
+  "url": "https://mblogthumb-phinf.pstatic.net/MjAyMDEyMDJfMjMg/MDAxNjA2ODM5MTY2NzA3.788ml3B98xv9Sp11cDrQpTSkPgJ4K8bftjx0kIrQBKgg.-MlXWK65WEHG9zDrqwM8KCh6IGixTt0uRPrGqcINbXEg.JPEG.cosl922/output_2571527899.jpg?type=w800",
+  "imageStatus": "ok"
  },
  {
   "value": "나영석",
-  "url": "https://mblogthumb-phinf.pstatic.net/MjAxNzA2MjJfMTUx/MDAxNDk4MTQwMTc1MjY1.GeKzeRL1oAd4hVMml3N26qjxd5R2yq5ca4C7dAigQskg.qSNQaeiRyrXEEY0s6DUfuk6lx4tMM8OowIQUdj63dxwg.PNG.smoker3/025.png?type=w800"
+  "url": "https://mblogthumb-phinf.pstatic.net/MjAxNzA2MjJfMTUx/MDAxNDk4MTQwMTc1MjY1.GeKzeRL1oAd4hVMml3N26qjxd5R2yq5ca4C7dAigQskg.qSNQaeiRyrXEEY0s6DUfuk6lx4tMM8OowIQUdj63dxwg.PNG.smoker3/025.png?type=w800",
+  "imageStatus": "ok"
  },
  {
   "value": "송민호",
-  "url": "https://mblogthumb-phinf.pstatic.net/MjAyMDEwMTVfNDYg/MDAxNjAyNzQ1MDczMTk5.Bk_Tqi8Pf14uVo8XHTUol_9bIUdk3AY6MFHS7gwVwHwg.7UZ4f2SzCtpV6Mz97UQVe7tdAYwUGdu7R-eP3OcsuPMg.JPEG.lumos_y/1602745072807.jpg?type=w800"
+  "url": "https://mblogthumb-phinf.pstatic.net/MjAyMDEwMTVfNDYg/MDAxNjAyNzQ1MDczMTk5.Bk_Tqi8Pf14uVo8XHTUol_9bIUdk3AY6MFHS7gwVwHwg.7UZ4f2SzCtpV6Mz97UQVe7tdAYwUGdu7R-eP3OcsuPMg.JPEG.lumos_y/1602745072807.jpg?type=w800",
+  "imageStatus": "ok"
  },
  {
   "value": "안재현",
-  "url": "https://blog.kakaocdn.net/dn/Uc1yg/btqyg8FR3xQ/imGYAECEsvkDujBBb8gS5K/img.png"
+  "url": "https://blog.kakaocdn.net/dn/Uc1yg/btqyg8FR3xQ/imGYAECEsvkDujBBb8gS5K/img.png",
+  "imageStatus": "dead"
  },
  {
   "value": "김창완",
-  "url": "https://thumb.zumst.com/530x0/https://static.news.zumst.com/images/9/2020/10/16/NISI20201016_0016789690_web_20201016220224.jpg"
+  "url": "https://thumb.zumst.com/530x0/https://static.news.zumst.com/images/9/2020/10/16/NISI20201016_0016789690_web_20201016220224.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "공유",
-  "url": "https://t1.daumcdn.net/cfile/tistory/99E4E43359E8B3C621"
+  "url": "https://t1.daumcdn.net/cfile/tistory/99E4E43359E8B3C621",
+  "imageStatus": "dead"
  },
  {
   "value": "윤은혜",
-  "url": "http://image.newsis.com/2022/04/26/NISI20220426_0000983419_web.jpg"
+  "url": "https://image.newsis.com/2022/04/26/NISI20220426_0000983419_web.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "아이유",
-  "url": "https://images.chosun.com/resizer/B51_UsTAD6zyKGwvZLgvgnZaV1E=/616x0/smart/cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/TVGFXBZZGJKP5CCZWYKBTDRKUA.JPG"
+  "url": "https://images.chosun.com/resizer/B51_UsTAD6zyKGwvZLgvgnZaV1E=/616x0/smart/cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/TVGFXBZZGJKP5CCZWYKBTDRKUA.JPG",
+  "imageStatus": "ok"
  },
  {
   "value": "손예진",
-  "url": "https://butterpopcorn.kr/wp-content/uploads/2020/02/120-13.jpg"
+  "url": "https://butterpopcorn.kr/wp-content/uploads/2020/02/120-13.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "장동민",
-  "url": "https://pds.joins.com/news/component/htmlphoto_mmdata/201504/14/htm_20150414152842401.jpg"
+  "url": "https://pds.joins.com/news/component/htmlphoto_mmdata/201504/14/htm_20150414152842401.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "유세윤",
-  "url": "https://cdn.ppomppu.co.kr/zboard/data3/2017/0814/m_20170814213845_siooonui.jpg"
+  "url": "https://cdn.ppomppu.co.kr/zboard/data3/2017/0814/m_20170814213845_siooonui.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "문세윤",
-  "url": "http://res.heraldm.com/phpwas/restmb_jhidxmake.php?idx=5&simg=202002191934369098934_20200219201650_01.jpg"
+  "url": "https://res.heraldm.com/phpwas/restmb_jhidxmake.php?idx=5&simg=202002191934369098934_20200219201650_01.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "유상무",
-  "url": "https://t1.daumcdn.net/cfile/tistory/230BAE3E557AC4953B"
+  "url": "https://t1.daumcdn.net/cfile/tistory/230BAE3E557AC4953B",
+  "imageStatus": "dead"
  },
  {
   "value": "전광렬",
-  "url": "https://bunny.jjalbot.com/2018/12/7xVmjV4cos/zzal.png"
+  "url": "https://bunny.jjalbot.com/2018/12/7xVmjV4cos/zzal.png",
+  "imageStatus": "unknown"
  },
  {
   "value": "김준호",
-  "url": "https://t1.daumcdn.net/thumb/R1024x0/?fname=http://t1.daumcdn.net/cafeattach/aVeZ/34c9b0269136b9b57a8ce957174616b7367a8bff"
+  "url": "https://t1.daumcdn.net/thumb/R1024x0/?fname=http://t1.daumcdn.net/cafeattach/aVeZ/34c9b0269136b9b57a8ce957174616b7367a8bff",
+  "imageStatus": "ok"
  },
  {
   "value": "김대희",
-  "url": "https://mblogthumb-phinf.pstatic.net/20150110_224/jinna21125_1420880375729m5o0G_JPEG/51283200_2.jpg?type=w2"
+  "url": "https://mblogthumb-phinf.pstatic.net/20150110_224/jinna21125_1420880375729m5o0G_JPEG/51283200_2.jpg?type=w2",
+  "imageStatus": "ok"
  },
  {
   "value": "이용진",
-  "url": "https://mblogthumb-phinf.pstatic.net/MjAxOTA4MjdfMTE2/MDAxNTY2OTE3MDI0MjEz.djD3iPy7gx7JcOTWwq0VV5FKQHZ-5WiHY41Ox67pxgYg.xhKpRtfmx6IYcWIzj-AHUC-LrWhAQHxvhF0_Op83EPog.JPEG.cosl922/output_1621615859.jpg?type=w800"
+  "url": "https://mblogthumb-phinf.pstatic.net/MjAxOTA4MjdfMTE2/MDAxNTY2OTE3MDI0MjEz.djD3iPy7gx7JcOTWwq0VV5FKQHZ-5WiHY41Ox67pxgYg.xhKpRtfmx6IYcWIzj-AHUC-LrWhAQHxvhF0_Op83EPog.JPEG.cosl922/output_1621615859.jpg?type=w800",
+  "imageStatus": "ok"
  },
  {
   "value": "이진호",
-  "url": "https://blog.kakaocdn.net/dn/bYk87Q/btq3mgGZFsI/pdiKCa2oGK1KzkBbdlAgjk/img.jpg"
+  "url": "https://blog.kakaocdn.net/dn/bYk87Q/btq3mgGZFsI/pdiKCa2oGK1KzkBbdlAgjk/img.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "뱃사공",
-  "url": "https://image.fmkorea.com/files/attach/new2/20220516/2120028041/3100694838/4623272834/99b983892094b5c6d2fc3736e15da7d1.jpg"
+  "url": "https://image.fmkorea.com/files/attach/new2/20220516/2120028041/3100694838/4623272834/99b983892094b5c6d2fc3736e15da7d1.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "정호연",
-  "url": "https://img7.yna.co.kr/etc/inner/KR/2022/02/28/AKR20220228085900005_01_i_P4.jpg"
+  "url": "https://img7.yna.co.kr/etc/inner/KR/2022/02/28/AKR20220228085900005_01_i_P4.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "김사랑",
-  "url": "http://www.sisaweek.com/news/photo/201903/119578_104502_457.jpg"
+  "url": "http://www.sisaweek.com/news/photo/201903/119578_104502_457.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "백예린",
-  "url": "https://i.ytimg.com/vi/sQFSh9K5Y-s/maxresdefault.jpg"
+  "url": "https://i.ytimg.com/vi/sQFSh9K5Y-s/maxresdefault.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "츄",
-  "url": "https://blog.kakaocdn.net/dn/QFRSi/btq8RtgZ06e/YoEk8ZI3pw5pLHlJz3TEB0/img.jpg"
+  "url": "https://blog.kakaocdn.net/dn/QFRSi/btq8RtgZ06e/YoEk8ZI3pw5pLHlJz3TEB0/img.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "유리",
-  "url": "http://img.segye.com/content/image/2020/07/28/20200728510350.JPG"
+  "url": "http://img.segye.com/content/image/2020/07/28/20200728510350.JPG",
+  "imageStatus": "unknown"
  },
  {
   "value": "이효리",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/%28Marie_Claire_Korea%29_Feel_The_Soul_-_%EC%9D%B4%ED%9A%A8%EB%A6%AC_%284%29.jpg"
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/%28Marie_Claire_Korea%29_Feel_The_Soul_-_%EC%9D%B4%ED%9A%A8%EB%A6%AC_%284%29.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "성유리",
-  "url": "https://img.sbs.co.kr/newsnet/etv/upload/2018/08/16/30000610333_1280.jpg"
+  "url": "https://img.sbs.co.kr/newsnet/etv/upload/2018/08/16/30000610333_1280.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "유진",
-  "url": "https://img.theqoo.net/img/YpOOo.jpg"
+  "url": "https://img.theqoo.net/img/YpOOo.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "성시경",
-  "url": "https://t1.daumcdn.net/cfile/tistory/9908483C5DE3C6CD1B"
+  "url": "https://t1.daumcdn.net/cfile/tistory/9908483C5DE3C6CD1B",
+  "imageStatus": "dead"
  },
  {
   "value": "장기하",
-  "url": "https://img.hankyung.com/photo/202203/01.29354921.1.png"
+  "url": "https://img.hankyung.com/photo/202203/01.29354921.1.png",
+  "imageStatus": "ok"
  },
  {
   "value": "조세호",
-  "url": "https://t1.daumcdn.net/cfile/tistory/24043F3D572C8EA30B"
+  "url": "https://t1.daumcdn.net/cfile/tistory/24043F3D572C8EA30B",
+  "imageStatus": "dead"
  },
  {
   "value": "장원영",
-  "url": "http://www.pharmnews.com/news/photo/202107/106011_57282_837.jpg"
+  "url": "http://www.pharmnews.com/news/photo/202107/106011_57282_837.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "미주 러블리즈",
-  "url": "https://www.topstarnews.net/news/photo/202010/841203_567347_1522.jpg"
+  "url": "https://www.topstarnews.net/news/photo/202010/841203_567347_1522.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "입짧은햇님",
-  "url": "https://images.khan.co.kr/article/2021/12/28/l_2021122802001492200303341.jpg"
+  "url": "https://images.khan.co.kr/article/2021/12/28/l_2021122802001492200303341.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "김지원",
-  "url": "https://dispatch.cdnser.be/wp-content/uploads/2017/05/24bf20a168de58a4fc12e5498a5fe7bf.jpg"
+  "url": "https://dispatch.cdnser.be/wp-content/uploads/2017/05/24bf20a168de58a4fc12e5498a5fe7bf.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "혜리",
-  "url": "https://post-phinf.pstatic.net/MjAyMDA4MDNfMTMy/MDAxNTk2NDIzODQwODk2.dBubiIHpQ5NL9z91nK22nPyAu1jb7MjL94eeGaRx7usg.dBaUasVck3bV-Dhh687NuAPIA5kW5dELtkgCUupUCQwg.PNG/18.png?type=w1200"
+  "url": "https://post-phinf.pstatic.net/MjAyMDA4MDNfMTMy/MDAxNTk2NDIzODQwODk2.dBubiIHpQ5NL9z91nK22nPyAu1jb7MjL94eeGaRx7usg.dBaUasVck3bV-Dhh687NuAPIA5kW5dELtkgCUupUCQwg.PNG/18.png?type=w1200",
+  "imageStatus": "unknown"
  },
  {
   "value": "박서준",
-  "url": "https://image.musinsa.com/mfile_s01/_news/cover62393b8d0514c.jpg?ver=v=20220322150003"
+  "url": "https://image.musinsa.com/mfile_s01/_news/cover62393b8d0514c.jpg?ver=v=20220322150003",
+  "imageStatus": "ok"
  },
  {
   "value": "최우식",
-  "url": "https://img.tvreportcdn.de/cms-content/uploads/2022/05/27/463d9bb2-5a6c-4038-8dae-4d5873778ae8.jpg"
+  "url": "https://img.tvreportcdn.de/cms-content/uploads/2022/05/27/463d9bb2-5a6c-4038-8dae-4d5873778ae8.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "김다미",
-  "url": "https://image.msscdn.net/images/campaign_img/2022040714242300000047670.jpg"
+  "url": "https://image.msscdn.net/images/campaign_img/2022040714242300000047670.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "안재홍",
-  "url": "https://post-phinf.pstatic.net/MjAxOTA1MjBfMTk1/MDAxNTU4MzE1ODgxNzIz.kUjRNSUEYsgihXuv2Y8RYhEdlDhPiVrPs8QwSg-5goMg.176PbVbDgSY-h3ugPB8vvXGeqWBeEs6I7YttvCElVH4g.JPEG/2-6.jpg?type=w1200"
+  "url": "https://post-phinf.pstatic.net/MjAxOTA1MjBfMTk1/MDAxNTU4MzE1ODgxNzIz.kUjRNSUEYsgihXuv2Y8RYhEdlDhPiVrPs8QwSg-5goMg.176PbVbDgSY-h3ugPB8vvXGeqWBeEs6I7YttvCElVH4g.JPEG/2-6.jpg?type=w1200",
+  "imageStatus": "unknown"
  },
  {
   "value": "이병헌",
-  "url": "https://file2.nocutnews.co.kr/newsroom/image/2022/03/06/202203061018083885_0.jpg"
+  "url": "https://file2.nocutnews.co.kr/newsroom/image/2022/03/06/202203061018083885_0.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "이민정",
-  "url": "https://news.nateimg.co.kr/orgImg/xs/2021/10/18/1634536062809451.jpg"
+  "url": "https://news.nateimg.co.kr/orgImg/xs/2021/10/18/1634536062809451.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "현빈",
-  "url": "https://img.hankyung.com/photo/202002/2020022109320029376-540x360.jpg"
+  "url": "https://img.hankyung.com/photo/202002/2020022109320029376-540x360.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "송혜교",
-  "url": "https://cdn.spotvnews.co.kr/news/photo/202103/409721_518495_5226.jpg"
+  "url": "https://cdn.spotvnews.co.kr/news/photo/202103/409721_518495_5226.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "조승우",
-  "url": "https://mblogthumb-phinf.pstatic.net/MjAyMDA4MTlfMjMy/MDAxNTk3ODI0MzQxNjQx.5gPOAIwmNdVDfRp5d3wwZGrjxV7NFuiPv7ssoECqPcog.a7s3EQvp_BqAMYY3DwwWuW3CWcbhoFXHYZFPeAV1lGwg.PNG.qwasqwas93/%EC%A1%B0%EC%8A%B9%EC%9A%B0%E3%85%87%E3%84%B9%E3%85%87%E3%84%B9%E3%84%B7%E3%84%B9%E3%84%B7-005.PNG?type=w800"
+  "url": "https://mblogthumb-phinf.pstatic.net/MjAyMDA4MTlfMjMy/MDAxNTk3ODI0MzQxNjQx.5gPOAIwmNdVDfRp5d3wwZGrjxV7NFuiPv7ssoECqPcog.a7s3EQvp_BqAMYY3DwwWuW3CWcbhoFXHYZFPeAV1lGwg.PNG.qwasqwas93/%EC%A1%B0%EC%8A%B9%EC%9A%B0%E3%85%87%E3%84%B9%E3%85%87%E3%84%B9%E3%84%B7%E3%84%B9%E3%84%B7-005.PNG?type=w800",
+  "imageStatus": "ok"
  },
  {
   "value": "조정석",
-  "url": "https://t1.daumcdn.net/news/202108/20/entermedia/20210820115252604fqiv.jpg"
+  "url": "https://t1.daumcdn.net/news/202108/20/entermedia/20210820115252604fqiv.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "유연석",
-  "url": "https://entertainimg.kbsmedia.co.kr/cms/uploads/PERSON_20210822084226_fc5740ab3f2ff802b96a64a47ce2814f.jpg"
+  "url": "https://entertainimg.kbsmedia.co.kr/cms/uploads/PERSON_20210822084226_fc5740ab3f2ff802b96a64a47ce2814f.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "전미도",
-  "url": "https://blog.kakaocdn.net/dn/cVesIa/btqCTwBcJyX/vKVVsPCjrAXkOybLWH4cW0/img.jpg"
+  "url": "https://blog.kakaocdn.net/dn/cVesIa/btqCTwBcJyX/vKVVsPCjrAXkOybLWH4cW0/img.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "사나",
-  "url": "https://newsimg.sedaily.com/2018/11/15/1S7766EMFS_1.jpg"
+  "url": "https://newsimg.sedaily.com/2018/11/15/1S7766EMFS_1.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "조나단",
-  "url": "https://news.imaeil.com/photos/2022/01/27/2022012710280440361_l.png"
+  "url": "https://news.imaeil.com/photos/2022/01/27/2022012710280440361_l.png",
+  "imageStatus": "dead"
  },
  {
   "value": "조이",
-  "url": "https://d2u3dcdbebyaiu.cloudfront.net/uploads/atch_img/240/b80b233f0b8153b67059a1f8831c3d0f_res.jpeg"
+  "url": "https://d2u3dcdbebyaiu.cloudfront.net/uploads/atch_img/240/b80b233f0b8153b67059a1f8831c3d0f_res.jpeg",
+  "imageStatus": "ok"
  },
  {
   "value": "박나래",
-  "url": "https://mblogthumb-phinf.pstatic.net/MjAyMDAyMjdfMTgw/MDAxNTgyNzMyMDAwODkx.MnL5kWCRIMXlP2A4Ytq79ESb0ybhsOenDJe5I4IG5Hwg.x1iZWTbFKH-KgUhkBs0TCkWLllLZcgWqURZd06bfw_Yg.JPEG.cosl922/output_1881146516.jpg?type=w800"
+  "url": "https://mblogthumb-phinf.pstatic.net/MjAyMDAyMjdfMTgw/MDAxNTgyNzMyMDAwODkx.MnL5kWCRIMXlP2A4Ytq79ESb0ybhsOenDJe5I4IG5Hwg.x1iZWTbFKH-KgUhkBs0TCkWLllLZcgWqURZd06bfw_Yg.JPEG.cosl922/output_1881146516.jpg?type=w800",
+  "imageStatus": "ok"
  },
  {
   "value": "장도연",
-  "url": "https://nnycrhhkuqxy896291.gcdn.ntruss.com/1/2022/6234/16234251327cb37614230ce73e9a94fc33e2430f7ff2bc77908820ce5b100a231_o_st.jpg"
+  "url": "https://nnycrhhkuqxy896291.gcdn.ntruss.com/1/2022/6234/16234251327cb37614230ce73e9a94fc33e2430f7ff2bc77908820ce5b100a231_o_st.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "베네딕트 컴버배치",
-  "url": "https://cdn.nbntv.co.kr/news/photo/202201/949177_59002_216.png"
+  "url": "https://cdn.nbntv.co.kr/news/photo/202201/949177_59002_216.png",
+  "imageStatus": "dead"
  },
  {
   "value": "안젤리나 졸리",
-  "url": "https://mblogthumb-phinf.pstatic.net/MjAxNzA2MTNfMjA4/MDAxNDk3MzM3MDQwNDk0.m5jhRsty64eCQRxs51_6eCP3Nt8RyWclpJWC5vTmLBEg.WUZoEcrzfeqI1yuNZWQ1B1sFTZSbxixf6Tz6NRDPSmYg.PNG.spwoweiehdsu/20170612_150111.png?type=w800"
+  "url": "https://mblogthumb-phinf.pstatic.net/MjAxNzA2MTNfMjA4/MDAxNDk3MzM3MDQwNDk0.m5jhRsty64eCQRxs51_6eCP3Nt8RyWclpJWC5vTmLBEg.WUZoEcrzfeqI1yuNZWQ1B1sFTZSbxixf6Tz6NRDPSmYg.PNG.spwoweiehdsu/20170612_150111.png?type=w800",
+  "imageStatus": "ok"
  },
  {
   "value": "임창정",
-  "url": "https://photo.jtbc.joins.com/news/jam_photo/202111/19/b085aff1-f605-4f54-86eb-9336e1f87878.jpg"
+  "url": "https://photo.jtbc.joins.com/news/jam_photo/202111/19/b085aff1-f605-4f54-86eb-9336e1f87878.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "비욘세",
-  "url": "https://img.vogue.co.kr/vogue/2019/06/style_5d0b52624fca4-930x696.jpg"
+  "url": "https://img.vogue.co.kr/vogue/2019/06/style_5d0b52624fca4-930x696.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "탐 크루즈",
-  "url": "https://image.kmib.co.kr/online_image/2020/1216/611315110015329836_1.jpg"
+  "url": "https://image.kmib.co.kr/online_image/2020/1216/611315110015329836_1.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "이순재",
-  "url": "https://mblogthumb-phinf.pstatic.net/MjAyMDAzMTlfMTA4/MDAxNTg0NjE4OTgxOTMx.3Q7_JILU6nLqV4oYctSGplLgwrZV0xWsf-rQcHT7aV8g.VZr_me8F-F9af8p8k80SOfVI2Q07ZVEiE9W-g39so5Eg.PNG.hose10193/SE-2c2c757e-b837-4efa-9677-88eac9500502.png?type=w800"
+  "url": "https://mblogthumb-phinf.pstatic.net/MjAyMDAzMTlfMTA4/MDAxNTg0NjE4OTgxOTMx.3Q7_JILU6nLqV4oYctSGplLgwrZV0xWsf-rQcHT7aV8g.VZr_me8F-F9af8p8k80SOfVI2Q07ZVEiE9W-g39so5Eg.PNG.hose10193/SE-2c2c757e-b837-4efa-9677-88eac9500502.png?type=w800",
+  "imageStatus": "ok"
  },
  {
   "value": "나문희",
-  "url": "https://t1.daumcdn.net/cfile/tistory/999AF5335A23E81B1F"
+  "url": "https://t1.daumcdn.net/cfile/tistory/999AF5335A23E81B1F",
+  "imageStatus": "dead"
  },
  {
   "value": "윤여정",
-  "url": "https://images.chosun.com/resizer/8pe5nNn140bJcjjrXHLIKOgS4PA=/616x0/smart/cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/52MRZXFL7NEKTOH7474ZJ4F2FE.jpg"
+  "url": "https://images.chosun.com/resizer/8pe5nNn140bJcjjrXHLIKOgS4PA=/616x0/smart/cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/52MRZXFL7NEKTOH7474ZJ4F2FE.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "박민영",
-  "url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202204/08/0cb5ef22-a495-4401-af88-f5e59bbc4e16.jpg"
+  "url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202204/08/0cb5ef22-a495-4401-af88-f5e59bbc4e16.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "송강",
-  "url": "https://img.marieclairekorea.com/2020/11/mck_5fb7903729fa8.jpg"
+  "url": "https://img.marieclairekorea.com/2020/11/mck_5fb7903729fa8.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "유인나",
-  "url": "https://img3.daumcdn.net/thumb/R658x0.q70/?fname=https://t1.daumcdn.net/news/201901/30/SpoHankook/20190130050301112pzje.jpg"
+  "url": "https://img3.daumcdn.net/thumb/R658x0.q70/?fname=https://t1.daumcdn.net/news/201901/30/SpoHankook/20190130050301112pzje.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "이성경",
-  "url": "http://image.newsis.com/2021/09/15/NISI20210915_0000830090_web.jpg"
+  "url": "https://image.newsis.com/2021/09/15/NISI20210915_0000830090_web.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "구자철",
-  "url": "https://cdn.interfootball.co.kr/news/photo/202005/385092_301665_1020.jpg"
+  "url": "https://cdn.interfootball.co.kr/news/photo/202005/385092_301665_1020.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "리오넬 메시",
-  "url": "http://www.sisa-news.com/data/photos/20200936/art_159925706306_74852d.jpg"
+  "url": "https://www.sisa-news.com/data/photos/20200936/art_159925706306_74852d.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "윌 스미스",
-  "url": "https://img.insight.co.kr/static/2019/06/19/700/045jo290ku0h83365npv.jpg"
+  "url": "https://img.insight.co.kr/static/2019/06/19/700/045jo290ku0h83365npv.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "모건 프리먼",
-  "url": "https://img.hani.co.kr/imgdb/resize/2018/0525/00501193_20180525.JPG"
+  "url": "https://img.hani.co.kr/imgdb/resize/2018/0525/00501193_20180525.JPG",
+  "imageStatus": "ok"
  },
  {
   "value": "아만다 사이프리드",
-  "url": "https://image.edaily.co.kr/images/Photo/files/NP/S/2019/08/PS19080300028.jpg"
+  "url": "https://image.edaily.co.kr/images/Photo/files/NP/S/2019/08/PS19080300028.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "한지민",
-  "url": "https://jmagazine.joins.com/_data/photo/2019/04/2949993301_QGcF14Px_1.jpg"
+  "url": "https://jmagazine.joins.com/_data/photo/2019/04/2949993301_QGcF14Px_1.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "김혜자",
-  "url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202106/24/b3cc9f29-ce17-478c-a1bf-cc40bb373d31.jpg"
+  "url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202106/24/b3cc9f29-ce17-478c-a1bf-cc40bb373d31.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "신구",
-  "url": "https://t1.daumcdn.net/cfile/tistory/99A46A3B5B751BAB0F"
+  "url": "https://t1.daumcdn.net/cfile/tistory/99A46A3B5B751BAB0F",
+  "imageStatus": "dead"
  },
  {
   "value": "에릭",
-  "url": "https://cdn.gukjenews.com/news/photo/202103/2180465_2173491_107.jpg"
+  "url": "https://cdn.gukjenews.com/news/photo/202103/2180465_2173491_107.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "정유미",
-  "url": "https://mblogthumb-phinf.pstatic.net/20160426_115/benefitkorea_1461647411507cU0ap_PNG/%BA%A3%B3%D7%C7%C7%C6%AE_%BD%B4%B0%A1%B9%E3_%BC%AD%BA%EA_%B7%CE%B0%ED.png?type=w800"
+  "url": "https://mblogthumb-phinf.pstatic.net/20160426_115/benefitkorea_1461647411507cU0ap_PNG/%BA%A3%B3%D7%C7%C7%C6%AE_%BD%B4%B0%A1%B9%E3_%BC%AD%BA%EA_%B7%CE%B0%ED.png?type=w800",
+  "imageStatus": "ok"
  },
  {
   "value": "앤 헤서워이",
-  "url": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=20190124005002039859ecba8d8b8617764132.jpg"
+  "url": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=20190124005002039859ecba8d8b8617764132.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "류승룡",
-  "url": "https://post-phinf.pstatic.net/MjAyMTExMThfNTMg/MDAxNjM3MjE3NzI2NjI3._dVK84zrkTlTzjpvlyJSoQnSDOhoBJ6hH_LkULil_z4g.w1e9RGZVAKE88bpweF8bue5ayaaH1mbVaxIiBbfuZz8g.JPEG/%EB%A5%98%EC%8A%B9%EB%A3%A1.jpg?type=w1200"
+  "url": "https://post-phinf.pstatic.net/MjAyMTExMThfNTMg/MDAxNjM3MjE3NzI2NjI3._dVK84zrkTlTzjpvlyJSoQnSDOhoBJ6hH_LkULil_z4g.w1e9RGZVAKE88bpweF8bue5ayaaH1mbVaxIiBbfuZz8g.JPEG/%EB%A5%98%EC%8A%B9%EB%A3%A1.jpg?type=w1200",
+  "imageStatus": "unknown"
  },
  {
   "value": "이하늬",
-  "url": "http://img.segye.com/content/image/2021/12/22/20211222516179.jpg"
+  "url": "http://img.segye.com/content/image/2021/12/22/20211222516179.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "공명",
-  "url": "https://img.wkorea.com/w/2021/11/style_6189e09fbe579.jpg"
+  "url": "https://img.wkorea.com/w/2021/11/style_6189e09fbe579.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "장동건",
-  "url": "http://file.carisyou.com/upload/2018/11/30/EDITOR_201811301009296520.jpg"
+  "url": "https://file.carisyou.com/upload/2018/11/30/EDITOR_201811301009296520.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "원빈",
-  "url": "https://cdn.gukjenews.com/news/photo/202109/2311838_2302082_1946.jpg"
+  "url": "https://cdn.gukjenews.com/news/photo/202109/2311838_2302082_1946.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "이나영",
-  "url": "https://cphoto.asiae.co.kr/listimglink/6/2015080814562838699_1.jpg"
+  "url": "https://cphoto.asiae.co.kr/listimglink/6/2015080814562838699_1.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "강동원",
-  "url": "https://cdn.dailyimpact.co.kr/news/photo/202007/61265_32154_1316.jpg"
+  "url": "https://cdn.dailyimpact.co.kr/news/photo/202007/61265_32154_1316.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "양조위",
-  "url": "https://d2u3dcdbebyaiu.cloudfront.net/uploads/atch_img/477/1f066a72561bb67398ee5f0a986dd4ee_res.jpeg"
+  "url": "https://d2u3dcdbebyaiu.cloudfront.net/uploads/atch_img/477/1f066a72561bb67398ee5f0a986dd4ee_res.jpeg",
+  "imageStatus": "ok"
  },
  {
   "value": "천우희",
-  "url": "https://cdn.mhnse.com/news/photo/202106/76408_50283_2547.jpg"
+  "url": "https://cdn.mhnse.com/news/photo/202106/76408_50283_2547.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "영심이",
-  "url": "https://t1.daumcdn.net/cfile/tistory/243DD14F545B7C0316"
+  "url": "https://t1.daumcdn.net/cfile/tistory/243DD14F545B7C0316",
+  "imageStatus": "dead"
  },
  {
   "value": "빨간머리 앤",
-  "url": "https://ppss.kr/wp-content/uploads/2015/12/interest_me_20130104_095920.jpg"
+  "url": "https://ppss.kr/wp-content/uploads/2015/12/interest_me_20130104_095920.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "달려라 하니",
-  "url": "https://cdn.topstarnews.net/news/photo/201805/409155_55678_4456.jpg"
+  "url": "https://cdn.topstarnews.net/news/photo/201805/409155_55678_4456.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "소닉",
-  "url": "https://mblogthumb-phinf.pstatic.net/MjAxODA1MTdfMjM1/MDAxNTI2NTYxNTM4Njk3.Ff1fjONzKzerln0WghjdQg-W9RmQKsfJjw70xJIKR14g.LI77sNXoh11HWn9AapgseS_Bi6BaNBSMgE2QEpr_r80g.PNG.aidiid/01%EC%86%8C%EB%8B%89.png?type=w2"
+  "url": "https://mblogthumb-phinf.pstatic.net/MjAxODA1MTdfMjM1/MDAxNTI2NTYxNTM4Njk3.Ff1fjONzKzerln0WghjdQg-W9RmQKsfJjw70xJIKR14g.LI77sNXoh11HWn9AapgseS_Bi6BaNBSMgE2QEpr_r80g.PNG.aidiid/01%EC%86%8C%EB%8B%89.png?type=w2",
+  "imageStatus": "ok"
  },
  {
   "value": "피카츄",
-  "url": "https://mblogthumb-phinf.pstatic.net/20160817_259/retspe_14714118890125sC2j_PNG/%C7%C7%C4%AB%C3%F2_%281%29.png?type=w800"
+  "url": "https://mblogthumb-phinf.pstatic.net/20160817_259/retspe_14714118890125sC2j_PNG/%C7%C7%C4%AB%C3%F2_%281%29.png?type=w800",
+  "imageStatus": "ok"
  },
  {
   "value": "배두나",
-  "url": "http://ojsfile.ohmynews.com/STD_IMG_FILE/2013/0109/IE001537259_STD.jpg"
+  "url": "https://ojsfile.ohmynews.com/STD_IMG_FILE/2013/0109/IE001537259_STD.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "김혜수",
-  "url": "https://isplus.joins.com/data/photo/originals/202004/17/fb672cd3-754b-43b5-8afe-a795f130df78.jpg"
+  "url": "https://isplus.joins.com/data/photo/originals/202004/17/fb672cd3-754b-43b5-8afe-a795f130df78.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "이제훈",
-  "url": "https://file2.nocutnews.co.kr/newsroom/image/2021/06/12/202106122335296993_2.jpg"
+  "url": "https://file2.nocutnews.co.kr/newsroom/image/2021/06/12/202106122335296993_2.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "조진웅",
-  "url": "https://spnimage.edaily.co.kr/images/Photo/files/NP/S/2015/01/PS15012100044.jpg"
+  "url": "https://spnimage.edaily.co.kr/images/Photo/files/NP/S/2015/01/PS15012100044.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "크러쉬",
-  "url": "https://file.mk.co.kr/meet/neds/2019/11/image_readtop_2019_981902_15746675303989268.jpg"
+  "url": "https://file.mk.co.kr/meet/neds/2019/11/image_readtop_2019_981902_15746675303989268.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "송은이",
-  "url": "https://img.gqkorea.co.kr/gq/2018/03/style_5ad9516470a0b.jpg"
+  "url": "https://img.gqkorea.co.kr/gq/2018/03/style_5ad9516470a0b.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "김숙",
-  "url": "http://img.theqoo.net/img/dCEBe.png"
+  "url": "https://img.theqoo.net/img/dCEBe.png",
+  "imageStatus": "ok"
  },
  {
   "value": "지드래곤",
-  "url": "https://blog.kakaocdn.net/dn/6bBan/btqFv1S7DeR/VJFIGyKXFKW5bvmamecyvk/img.png"
+  "url": "https://blog.kakaocdn.net/dn/6bBan/btqFv1S7DeR/VJFIGyKXFKW5bvmamecyvk/img.png",
+  "imageStatus": "ok"
  },
  {
   "value": "소연",
-  "url": "https://yt3.ggpht.com/tcrR-W6LL2zW7HkssfgWRTywjGXV0Jp6mkz_cBysKCERxcTPgka2qdBKed9HqbjSDLzWs9m6PQ=s900-c-k-c0x00ffffff-no-rj"
+  "url": "https://yt3.ggpht.com/tcrR-W6LL2zW7HkssfgWRTywjGXV0Jp6mkz_cBysKCERxcTPgka2qdBKed9HqbjSDLzWs9m6PQ=s900-c-k-c0x00ffffff-no-rj",
+  "imageStatus": "dead"
  },
  {
   "value": "박재범",
-  "url": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/XVMIKE3E4FFHKBAMX4HWGD6DCU.jpg"
+  "url": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/XVMIKE3E4FFHKBAMX4HWGD6DCU.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "태연",
-  "url": "http://www.newsinside.kr/news/photo/202111/1121088_798898_4312.png"
+  "url": "http://www.newsinside.kr/news/photo/202111/1121088_798898_4312.png",
+  "imageStatus": "unknown"
  },
  {
   "value": "임영웅",
-  "url": "https://file.mk.co.kr/meet/neds/2022/04/image_readtop_2022_295710_16487952884994702.jpg"
+  "url": "https://file.mk.co.kr/meet/neds/2022/04/image_readtop_2022_295710_16487952884994702.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "승희",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/171028_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EB%82%98%EB%88%94%EB%8C%80%EC%B6%95%EC%A0%9C_%EC%8A%B9%ED%9D%AC.jpg"
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/171028_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EB%82%98%EB%88%94%EB%8C%80%EC%B6%95%EC%A0%9C_%EC%8A%B9%ED%9D%AC.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "보아",
-  "url": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosunbiz/TES5FO3ANVCVJRLLH42PPPJNHM.jpg"
+  "url": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosunbiz/TES5FO3ANVCVJRLLH42PPPJNHM.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "카리나",
-  "url": "https://file.mk.co.kr/meet/neds/2022/03/image_readmed_2022_233456_16472225874973831.jpg"
+  "url": "https://file.mk.co.kr/meet/neds/2022/03/image_readmed_2022_233456_16472225874973831.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "아린",
-  "url": "https://file.mk.co.kr/meet/neds/2021/12/image_readtop_2021_1139184_16396132784885346.jpg"
+  "url": "https://file.mk.co.kr/meet/neds/2021/12/image_readtop_2021_1139184_16396132784885346.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "윈터",
-  "url": "https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2022/01/22/j0CUgPfqy6Fn637784817551514147.jpg"
+  "url": "https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2022/01/22/j0CUgPfqy6Fn637784817551514147.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "제시",
-  "url": "https://news.imaeil.com/photos/2020/03/16/2020031611155054404_l.jpg"
+  "url": "https://news.imaeil.com/photos/2020/03/16/2020031611155054404_l.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "지코",
-  "url": "http://image.yes24.com/images/chyes24/3/8/5/2/38521b4a4d19c90c240f7fd92e01b0a8.jpeg"
+  "url": "https://image.yes24.com/images/chyes24/3/8/5/2/38521b4a4d19c90c240f7fd92e01b0a8.jpeg",
+  "imageStatus": "ok"
  },
  {
   "value": "전현무",
-  "url": "https://img7.yna.co.kr/etc/inner/KR/2018/03/07/AKR20180307137700005_01_i_P4.jpg"
+  "url": "https://img7.yna.co.kr/etc/inner/KR/2018/03/07/AKR20180307137700005_01_i_P4.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "기안84",
-  "url": "https://img.sbs.co.kr/newsnet/etv/upload/2021/11/30/30000727509_700.jpg"
+  "url": "https://img.sbs.co.kr/newsnet/etv/upload/2021/11/30/30000727509_700.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "노주현",
-  "url": "https://www.ddengle.com/files/attach/images/11334861/189/465/015/4b9097d5699b7fa4b153b1dd8d97814c.jpeg"
+  "url": "https://www.ddengle.com/files/attach/images/11334861/189/465/015/4b9097d5699b7fa4b153b1dd8d97814c.jpeg",
+  "imageStatus": "dead"
  },
  {
   "value": "박영규",
-  "url": "https://w.namu.la/s/a526a0607dca879e2a9036ea8fe250177040e592e382320f981de7ece7c5cd044130b0efbec08d06b19f0345063f3858703576257d7871c6f73cbf2d3613c48400685a6f141df642757451c632ad311d6a67bbcfba82256b08837a4e8a9c6701"
+  "url": "https://w.namu.la/s/a526a0607dca879e2a9036ea8fe250177040e592e382320f981de7ece7c5cd044130b0efbec08d06b19f0345063f3858703576257d7871c6f73cbf2d3613c48400685a6f141df642757451c632ad311d6a67bbcfba82256b08837a4e8a9c6701",
+  "imageStatus": "unknown"
  },
  {
   "value": "올라프",
-  "url": "https://i.ytimg.com/vi/QOZfxE2u-pI/maxresdefault.jpg"
+  "url": "https://i.ytimg.com/vi/QOZfxE2u-pI/maxresdefault.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "보노보노",
-  "url": "https://cdn.fanzeel.com/images/2018/5addacb24cfab.jpg"
+  "url": "https://cdn.fanzeel.com/images/2018/5addacb24cfab.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "짱구",
-  "url": "https://mblogthumb-phinf.pstatic.net/MjAyMDAzMTNfMjA2/MDAxNTg0MDI3MzA1MTM1.ziQdHXjoSVpswgl7MkBXPOamMHIiKQKPpqjtQNkw6IMg.rkebY82ViYlYz83X1y5B7Fm6qyQkC2ZZlmHgRyJw1vAg.JPEG.d_hye97/1.jpg?type=w800"
+  "url": "https://mblogthumb-phinf.pstatic.net/MjAyMDAzMTNfMjA2/MDAxNTg0MDI3MzA1MTM1.ziQdHXjoSVpswgl7MkBXPOamMHIiKQKPpqjtQNkw6IMg.rkebY82ViYlYz83X1y5B7Fm6qyQkC2ZZlmHgRyJw1vAg.JPEG.d_hye97/1.jpg?type=w800",
+  "imageStatus": "ok"
  },
  {
   "value": "도라에몽",
-  "url": "https://w.namu.la/s/5172a67e3702bf33b32f512c1cdf0cd6308eaf75937ff6ff2ae4ed338c8ee2fdfe2fc8ac13127fc0a70de4aa3bc83660fc9368fdf89a7d84c66625f8f76ba45a3f3c67eaee2e2ab3f175c9cc886a45a91a746a99d5ad38592bff55d3d7f2d4f7"
+  "url": "https://w.namu.la/s/5172a67e3702bf33b32f512c1cdf0cd6308eaf75937ff6ff2ae4ed338c8ee2fdfe2fc8ac13127fc0a70de4aa3bc83660fc9368fdf89a7d84c66625f8f76ba45a3f3c67eaee2e2ab3f175c9cc886a45a91a746a99d5ad38592bff55d3d7f2d4f7",
+  "imageStatus": "unknown"
  },
  {
   "value": "뽀로로",
-  "url": "http://img.khan.co.kr/news/2011/05/07/lee17.jpg"
+  "url": "https://img.khan.co.kr/news/2011/05/07/lee17.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "둘리",
-  "url": "https://doolymuseum.or.kr/html/images/sub0104_01.png"
+  "url": "https://doolymuseum.or.kr/html/images/sub0104_01.png",
+  "imageStatus": "ok"
  },
  {
   "value": "고길동",
-  "url": "https://w.namu.la/s/60786f38038874fe1090c7af05272112ca23c82971367b93fa8cfda537b715f8d93ada92f8fb86960533fbfba16d4e00f6916d92b00ffc69dea58d3c83155eea3d4935ee9c51521c1b12be5eb6bb8563"
+  "url": "https://w.namu.la/s/60786f38038874fe1090c7af05272112ca23c82971367b93fa8cfda537b715f8d93ada92f8fb86960533fbfba16d4e00f6916d92b00ffc69dea58d3c83155eea3d4935ee9c51521c1b12be5eb6bb8563",
+  "imageStatus": "unknown"
  },
  {
   "value": "신데렐라",
-  "url": "https://images.velog.io/images/younara/post/b7fafef4-9ba7-4ce4-b2cf-66da711448bf/maxresdefault%E1%84%89%E1%85%B5%E1%86%AB%E1%84%83%E1%85%A6%E1%84%85%E1%85%A6%E1%86%AF%E1%84%85%E1%85%A1.jpeg"
+  "url": "https://images.velog.io/images/younara/post/b7fafef4-9ba7-4ce4-b2cf-66da711448bf/maxresdefault%E1%84%89%E1%85%B5%E1%86%AB%E1%84%83%E1%85%A6%E1%84%85%E1%85%A6%E1%86%AF%E1%84%85%E1%85%A1.jpeg",
+  "imageStatus": "ok"
  },
  {
   "value": "푸우",
-  "url": "https://w7.pngwing.com/pngs/189/731/png-transparent-winnie-the-pooh-piglet-logo-winnie-pooh-cdr-mammal-heroes.png"
+  "url": "https://w7.pngwing.com/pngs/189/731/png-transparent-winnie-the-pooh-piglet-logo-winnie-pooh-cdr-mammal-heroes.png",
+  "imageStatus": "ok"
  },
  {
   "value": "엘사 겨울왕국",
-  "url": "https://pds.joins.com/news/component/htmlphoto_mmdata/201402/13/htm_20140213100749571.jpg"
+  "url": "https://pds.joins.com/news/component/htmlphoto_mmdata/201402/13/htm_20140213100749571.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "안나 겨울왕국",
-  "url": "https://intothefrozen.space/posts/2020-09-11-anna-characterarc/01.jpg"
+  "url": "https://intothefrozen.space/posts/2020-09-11-anna-characterarc/01.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "뷔 bts",
-  "url": "http://img.segye.com/content/image/2019/04/26/20190426503640.jpg"
+  "url": "http://img.segye.com/content/image/2019/04/26/20190426503640.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "이영자",
-  "url": "https://pbs.twimg.com/media/D16xbe_UwAAdcpu.jpg"
+  "url": "https://pbs.twimg.com/media/D16xbe_UwAAdcpu.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "최화정",
-  "url": "https://t1.daumcdn.net/cfile/tistory/213A6A3459367C0F0E"
+  "url": "https://t1.daumcdn.net/cfile/tistory/213A6A3459367C0F0E",
+  "imageStatus": "dead"
  },
  {
   "value": "최여진",
-  "url": "https://blog.kakaocdn.net/dn/cZyeZS/btqE1uBJl0S/KKKUMSpobHYc5cUqfoPs1k/img.jpg"
+  "url": "https://blog.kakaocdn.net/dn/cZyeZS/btqE1uBJl0S/KKKUMSpobHYc5cUqfoPs1k/img.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "이현이",
-  "url": "http://www.sisamagazine.co.kr/news/photo/202201/425518_428195_1441.jpeg"
+  "url": "http://www.sisamagazine.co.kr/news/photo/202201/425518_428195_1441.jpeg",
+  "imageStatus": "unknown"
  },
  {
   "value": "마시마로",
-  "url": "https://mblogthumb-phinf.pstatic.net/MjAxNjEyMDJfMTgx/MDAxNDgwNjcxOTgwNTQz.2MlISCki4rVuwTixXfINn-sez81cBCuNF4x5H37HTLQg.paMy0NYHgTZ1lN0knOKrhNOr79vUuUzaLX6XEuy8M0Ag.JPEG.dbsruddk44/%EC%BA%A1%EC%B2%98.JPG?type=w2"
+  "url": "https://mblogthumb-phinf.pstatic.net/MjAxNjEyMDJfMTgx/MDAxNDgwNjcxOTgwNTQz.2MlISCki4rVuwTixXfINn-sez81cBCuNF4x5H37HTLQg.paMy0NYHgTZ1lN0knOKrhNOr79vUuUzaLX6XEuy8M0Ag.JPEG.dbsruddk44/%EC%BA%A1%EC%B2%98.JPG?type=w2",
+  "imageStatus": "ok"
  },
  {
   "value": "키티",
-  "url": "https://image.ajunews.com/content/image/2014/08/29/20140829165234761245.jpg"
+  "url": "https://image.ajunews.com/content/image/2014/08/29/20140829165234761245.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "미키마우스",
-  "url": "https://cdn.wip-news.com/news/photo/202104/6213_6566_113.jpg"
+  "url": "https://cdn.wip-news.com/news/photo/202104/6213_6566_113.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "주먹왕 랄프",
-  "url": "http://image.auction.co.kr/itemimage/17/5f/5d/175f5d5d61.jpg"
+  "url": "http://image.auction.co.kr/itemimage/17/5f/5d/175f5d5d61.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "아기유령 캐스퍼",
-  "url": "https://d2kpc3b1mv1660.cloudfront.net/channel/0/400x400/5295_ifurghf4.jpg"
+  "url": "https://d2kpc3b1mv1660.cloudfront.net/channel/0/400x400/5295_ifurghf4.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "휴잭맨",
-  "url": "https://mblogthumb-phinf.pstatic.net/20160222_186/andra12_1456121087276848IX_JPEG/1870_1_HJ-galeri.jpg?type=w2"
+  "url": "https://mblogthumb-phinf.pstatic.net/20160222_186/andra12_1456121087276848IX_JPEG/1870_1_HJ-galeri.jpg?type=w2",
+  "imageStatus": "ok"
  },
  {
   "value": "탕웨이",
-  "url": "https://cdn.ikoreadaily.co.kr/news/photo/201502/194192_88577_726.jpg"
+  "url": "https://cdn.ikoreadaily.co.kr/news/photo/201502/194192_88577_726.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "박찬욱",
-  "url": "https://img.huffingtonpost.com/asset/5e4137682100002d008382a7.jpeg?ops=scalefit_630_noupscale"
+  "url": "https://img.huffingtonpost.com/asset/5e4137682100002d008382a7.jpeg?ops=scalefit_630_noupscale",
+  "imageStatus": "ok"
  },
  {
   "value": "봉준호",
-  "url": "https://image.edaily.co.kr/images/Photo/files/NP/S/2020/02/PS20021100597.jpg"
+  "url": "https://image.edaily.co.kr/images/Photo/files/NP/S/2020/02/PS20021100597.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "송강호",
-  "url": "https://w.namu.la/s/4bf56f06bd4adfe0b5ffe1ff3318774588bcbd2524c28fc89c642824f5c756668196de7c3f273b1ca720d4b6b5d261c2d206373ae998f745b6ce46dcb795597bf7740387ce5e1aa9a0e1a74afdfa004f8526dc1d52e9516865bf37de1d0d4441"
+  "url": "https://w.namu.la/s/4bf56f06bd4adfe0b5ffe1ff3318774588bcbd2524c28fc89c642824f5c756668196de7c3f273b1ca720d4b6b5d261c2d206373ae998f745b6ce46dcb795597bf7740387ce5e1aa9a0e1a74afdfa004f8526dc1d52e9516865bf37de1d0d4441",
+  "imageStatus": "unknown"
  },
  {
   "value": "틸다 스윈튼",
-  "url": "https://cdn.indiepost.co.kr/uploads/images/2018/10/31/tk9dLn-700x871.jpeg"
+  "url": "https://cdn.indiepost.co.kr/uploads/images/2018/10/31/tk9dLn-700x871.jpeg",
+  "imageStatus": "unknown"
  },
  {
   "value": "박해일",
-  "url": "https://www.nemopan.com/files/attach/images/6294/108/300/010/3d53ee6c8af418568838087358489c3c.jpg"
+  "url": "https://www.nemopan.com/files/attach/images/6294/108/300/010/3d53ee6c8af418568838087358489c3c.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "고아성",
-  "url": "https://w.namu.la/s/6fd0517849f8c9c51ba47d937bf2716b47941d4e3a2281c27221e2050796bb030c7fc16c401dcadb11ab0904e843a3d88f17437d53b6a3502393e57e980c59e2658abc0857be4b61237c821816835e54"
+  "url": "https://w.namu.la/s/6fd0517849f8c9c51ba47d937bf2716b47941d4e3a2281c27221e2050796bb030c7fc16c401dcadb11ab0904e843a3d88f17437d53b6a3502393e57e980c59e2658abc0857be4b61237c821816835e54",
+  "imageStatus": "unknown"
  },
  {
   "value": "오달수",
-  "url": "http://newsimg.hankookilbo.com/2018/02/26/201802262190059269_1.jpg"
+  "url": "https://newsimg.hankookilbo.com/2018/02/26/201802262190059269_1.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "김명민",
-  "url": "https://image.ajunews.com/content/image/2018/09/12/20180912190457579711.jpg"
+  "url": "https://image.ajunews.com/content/image/2018/09/12/20180912190457579711.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "신하균",
-  "url": "https://blog.kakaocdn.net/dn/bfaxAc/btqYve779Yv/Md4RmLhBXkoJkiKXclcsWk/img.jpg"
+  "url": "https://blog.kakaocdn.net/dn/bfaxAc/btqYve779Yv/Md4RmLhBXkoJkiKXclcsWk/img.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "김희선",
-  "url": "https://cdn.topstarnews.net/news/photo/201910/678536_386754_141.jpg"
+  "url": "https://cdn.topstarnews.net/news/photo/201910/678536_386754_141.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "차태현",
-  "url": "https://file2.nocutnews.co.kr/newsroom/image/2021/11/28/202111280135387796_0.jpg"
+  "url": "https://file2.nocutnews.co.kr/newsroom/image/2021/11/28/202111280135387796_0.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "하정우",
-  "url": "https://i.ytimg.com/vi/xjtaFt94h3c/maxresdefault.jpg"
+  "url": "https://i.ytimg.com/vi/xjtaFt94h3c/maxresdefault.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "주지훈",
-  "url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202003/24/e7856e7d-11f0-4611-a684-ae857576be75.jpg"
+  "url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202003/24/e7856e7d-11f0-4611-a684-ae857576be75.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "마동석",
-  "url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/201912/17/07712b9e-e451-49c7-a65c-fb94b6dcda0b.jpg"
+  "url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/201912/17/07712b9e-e451-49c7-a65c-fb94b6dcda0b.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "찬열",
-  "url": "https://cdn.dailyimpact.co.kr/news/photo/201906/53194_14692_118.jpg"
+  "url": "https://cdn.dailyimpact.co.kr/news/photo/201906/53194_14692_118.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "카이",
-  "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2018/04/25/89797144.3.jpg"
+  "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2018/04/25/89797144.3.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "백지영",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/190328_%EB%B0%B1%EC%A7%80%EC%98%81.jpg"
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/190328_%EB%B0%B1%EC%A7%80%EC%98%81.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "성동일",
-  "url": "https://jjalbang.today/files/jjalbox/2015/04/20150402_551d41126e471.jpg"
+  "url": "https://jjalbang.today/files/jjalbox/2015/04/20150402_551d41126e471.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "정은지",
-  "url": "https://file.mk.co.kr/meet/neds/2022/02/image_readtop_2022_146280_16449771844948218.jpeg"
+  "url": "https://file.mk.co.kr/meet/neds/2022/02/image_readtop_2022_146280_16449771844948218.jpeg",
+  "imageStatus": "ok"
  },
  {
   "value": "엠마왓슨",
-  "url": "https://imgnn.seoul.co.kr/img/upload/2008/07/28/SSI_20080728165652_V.jpg"
+  "url": "https://imgnn.seoul.co.kr/img/upload/2008/07/28/SSI_20080728165652_V.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "최민식",
-  "url": "https://mblogthumb-phinf.pstatic.net/MjAxNzA4MDJfMTY2/MDAxNTAxNjE5MDM0MTI0.D6gaQKhb3UHzIZ8faSwVx5ogZPjtpIAcHWF3N5qL7Zgg.Y8e1SA-LID1s3QLr1rReIbFbuBebK3O_v3JUAu6JqjMg.PNG.yubin8200/image_2848616201501618795101.png?type=w800"
+  "url": "https://mblogthumb-phinf.pstatic.net/MjAxNzA4MDJfMTY2/MDAxNTAxNjE5MDM0MTI0.D6gaQKhb3UHzIZ8faSwVx5ogZPjtpIAcHWF3N5qL7Zgg.Y8e1SA-LID1s3QLr1rReIbFbuBebK3O_v3JUAu6JqjMg.PNG.yubin8200/image_2848616201501618795101.png?type=w800",
+  "imageStatus": "dead"
  },
  {
   "value": "곽도원",
-  "url": "https://news.nateimg.co.kr/orgImg/sh/2020/08/15/dyhero21320200815093633_O_01_C_1.jpg"
+  "url": "https://news.nateimg.co.kr/orgImg/sh/2020/08/15/dyhero21320200815093633_O_01_C_1.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "안성기",
-  "url": "http://www.artistcompany.co.kr/wp-content/uploads/2021/08/01-2.jpg"
+  "url": "http://www.artistcompany.co.kr/wp-content/uploads/2021/08/01-2.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "고아라",
-  "url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202008/20/7f709c37-f1e2-4c9b-bb44-4246e42323a0.jpg"
+  "url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202008/20/7f709c37-f1e2-4c9b-bb44-4246e42323a0.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "박소담",
-  "url": "https://img.hankyung.com/photo/201905/2019053119271113689-540x810.jpg"
+  "url": "https://img.hankyung.com/photo/201905/2019053119271113689-540x810.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "이솜",
-  "url": "https://img.hankyung.com/photo/202010/BF.24088243.1.jpg"
+  "url": "https://img.hankyung.com/photo/202010/BF.24088243.1.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "유노윤호",
-  "url": "https://img8.yna.co.kr/mpic/YH/2021/09/03/MYH20210903021800038_P4.jpg"
+  "url": "https://img8.yna.co.kr/mpic/YH/2021/09/03/MYH20210903021800038_P4.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "규현",
-  "url": "https://img1.daumcdn.net/thumb/S1200x630/?fname=https://t1.daumcdn.net/news/201911/09/SPORTSSEOUL/20191109065010083mkya.jpg"
+  "url": "https://img1.daumcdn.net/thumb/S1200x630/?fname=https://t1.daumcdn.net/news/201911/09/SPORTSSEOUL/20191109065010083mkya.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "태민",
-  "url": "https://img.hankyung.com/photo/202104/03.20641805.1.jpg"
+  "url": "https://img.hankyung.com/photo/202104/03.20641805.1.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "신동",
-  "url": "https://cdn.topstarnews.net/news/photo/201809/478732_135622_138.jpg"
+  "url": "https://cdn.topstarnews.net/news/photo/201809/478732_135622_138.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "화사",
-  "url": "http://img.insight.co.kr/static/2018/08/18/700/itd6731dy021v6c54049.jpg"
+  "url": "https://img.insight.co.kr/static/2018/08/18/700/itd6731dy021v6c54049.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "한혜진",
-  "url": "https://spnimage.edaily.co.kr/images/Photo/files/NP/S/2022/02/PS22022000023.jpg"
+  "url": "https://spnimage.edaily.co.kr/images/Photo/files/NP/S/2022/02/PS22022000023.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "강다니엘",
-  "url": "http://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2022/01/13/52n1moYy2DI8637776868664309854.jpg"
+  "url": "https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2022/01/13/52n1moYy2DI8637776868664309854.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "노홍철",
-  "url": "https://i.ytimg.com/vi/JNyL1UgQVR4/maxresdefault.jpg"
+  "url": "https://i.ytimg.com/vi/JNyL1UgQVR4/maxresdefault.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "개리",
-  "url": "https://mblogthumb-phinf.pstatic.net/20140604_99/apple_mouse__1401810700556FuoeX_JPEG/___-7.jpeg?type=w2"
+  "url": "https://mblogthumb-phinf.pstatic.net/20140604_99/apple_mouse__1401810700556FuoeX_JPEG/___-7.jpeg?type=w2",
+  "imageStatus": "ok"
  },
  {
   "value": "길",
-  "url": "https://bunny.jjalbot.com/2018/12/XE2q26_e7i/zzal.jpg"
+  "url": "https://bunny.jjalbot.com/2018/12/XE2q26_e7i/zzal.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "황정민",
-  "url": "https://mblogthumb-phinf.pstatic.net/MjAyMDA3MjhfMTg4/MDAxNTk1OTIwNzU2NzM1.c7CgwutIgCm5uG80MfgRO3uHCAi9Gp9sMEwZwJ-J2hkg.l2abdoK1hjERsLqGvmEYfLQMCCeJWlgkA8-3JeQhMkEg.JPEG.cine_play/SE-98d44cbd-f106-4636-aead-5db2dd9a4b56.jpg?type=w800"
+  "url": "https://mblogthumb-phinf.pstatic.net/MjAyMDA3MjhfMTg4/MDAxNTk1OTIwNzU2NzM1.c7CgwutIgCm5uG80MfgRO3uHCAi9Gp9sMEwZwJ-J2hkg.l2abdoK1hjERsLqGvmEYfLQMCCeJWlgkA8-3JeQhMkEg.JPEG.cine_play/SE-98d44cbd-f106-4636-aead-5db2dd9a4b56.jpg?type=w800",
+  "imageStatus": "ok"
  },
  {
   "value": "신봉선",
-  "url": "http://res.heraldm.com/content/image/2022/01/05/20220105000770_0.jpg"
+  "url": "https://res.heraldm.com/content/image/2022/01/05/20220105000770_0.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "케이트 윈슬렛",
-  "url": "http://upload.wikimedia.org/wikipedia/commons/7/7d/Kate_Winslet_at_the_2017_Toronto_International_Film_Festival_%28cropped%29.jpg"
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Kate_Winslet_at_the_2017_Toronto_International_Film_Festival_%28cropped%29.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "라이언 레이놀즈",
-  "url": "https://cbmpress.sfo2.digitaloceanspaces.com/vnews/3487044290_G47dhilP_4abe07885a52a083b7d4428222c6b6ae9679872d.jpg"
+  "url": "https://cbmpress.sfo2.digitaloceanspaces.com/vnews/3487044290_G47dhilP_4abe07885a52a083b7d4428222c6b6ae9679872d.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "조셉 고든 레빗",
-  "url": "http://t3.gstatic.com/licensed-image?q=tbn:ANd9GcQplmVkvLALi0nl6DcOOeKfZxi0Rjn5_CEamgKImD0hD9ILICh1grGHVRvrBl4lNHcA"
+  "url": "https://t3.gstatic.com/licensed-image?q=tbn:ANd9GcQplmVkvLALi0nl6DcOOeKfZxi0Rjn5_CEamgKImD0hD9ILICh1grGHVRvrBl4lNHcA",
+  "imageStatus": "ok"
  },
  {
   "value": "레이첼 맥아담스",
-  "url": "http://rgo4.com/files/attach/images/2676751/829/802/010/a13cac4aa23c93249c8a37105f3507a3.jpg"
+  "url": "http://rgo4.com/files/attach/images/2676751/829/802/010/a13cac4aa23c93249c8a37105f3507a3.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "아이언맨",
-  "url": "https://d2qgx4jylglh9c.cloudfront.net/kr/wp-content/uploads/2019/09/ironman-e1569489910569.jpg"
+  "url": "https://d2qgx4jylglh9c.cloudfront.net/kr/wp-content/uploads/2019/09/ironman-e1569489910569.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "타노스",
-  "url": "http://butterpopcorn.kr/wp-content/uploads/2020/05/1-10.jpg"
+  "url": "http://butterpopcorn.kr/wp-content/uploads/2020/05/1-10.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "이민호",
-  "url": "https://post-phinf.pstatic.net/MjAyMDEwMTlfNTIg/MDAxNjAzMDgzMTA5OTI1.Ubgk2m_EGsqwfVY9dTKKJm2viKNhlChKzOLPV1G5SVgg.RC8HetPBXO-J6o00l614SSxkZVIkmvcf8UK8FC-mP6Mg.JPEG/Lee-Min-Ho-01.jpg?type=w1200"
+  "url": "https://post-phinf.pstatic.net/MjAyMDEwMTlfNTIg/MDAxNjAzMDgzMTA5OTI1.Ubgk2m_EGsqwfVY9dTKKJm2viKNhlChKzOLPV1G5SVgg.RC8HetPBXO-J6o00l614SSxkZVIkmvcf8UK8FC-mP6Mg.JPEG/Lee-Min-Ho-01.jpg?type=w1200",
+  "imageStatus": "unknown"
  },
  {
   "value": "임시완",
-  "url": "https://img.hankyung.com/photo/202102/01.25254902.1.jpg"
+  "url": "https://img.hankyung.com/photo/202102/01.25254902.1.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "강소라",
-  "url": "https://file.mk.co.kr/meet/neds/2022/02/image_readmed_2022_151821_16450662394949558.jpg"
+  "url": "https://file.mk.co.kr/meet/neds/2022/02/image_readmed_2022_151821_16450662394949558.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "이성민",
-  "url": "https://t1.daumcdn.net/news/201808/12/nocut/20180812060303310pkly.jpg"
+  "url": "https://t1.daumcdn.net/news/201808/12/nocut/20180812060303310pkly.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "마크 러팔로",
-  "url": "https://w.namu.la/s/196f9342a18a742132d9de57c1c826f38758384f1753f107b52b0e5ea573e6cdc9ba93de81d8bd590ab1a0a2fe0fd171d0a340c80e3748e57d353586fa4439cdbbab9cf7698ac899b35503d2cd322316206988f21a88d7948ed8f502650c9200"
+  "url": "https://w.namu.la/s/196f9342a18a742132d9de57c1c826f38758384f1753f107b52b0e5ea573e6cdc9ba93de81d8bd590ab1a0a2fe0fd171d0a340c80e3748e57d353586fa4439cdbbab9cf7698ac899b35503d2cd322316206988f21a88d7948ed8f502650c9200",
+  "imageStatus": "unknown"
  },
  {
   "value": "헐크",
-  "url": "https://img.seoul.co.kr/img/upload/2021/12/15/SSI_20211215204539.jpg"
+  "url": "https://img.seoul.co.kr/img/upload/2021/12/15/SSI_20211215204539.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "처키",
-  "url": "https://i.ytimg.com/vi/XEWkZ7qC7jg/maxresdefault.jpg"
+  "url": "https://i.ytimg.com/vi/XEWkZ7qC7jg/maxresdefault.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "유아인",
-  "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2020/06/21/101618751.4.jpg"
+  "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2020/06/21/101618751.4.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "김고은",
-  "url": "https://t1.daumcdn.net/cfile/tistory/99530A3B5BE7C18033"
+  "url": "https://t1.daumcdn.net/cfile/tistory/99530A3B5BE7C18033",
+  "imageStatus": "dead"
  },
  {
   "value": "김희애",
-  "url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202004/01/ccf3b6a2-943b-4e4f-a6f1-caab2f964aa4.jpg"
+  "url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202004/01/ccf3b6a2-943b-4e4f-a6f1-caab2f964aa4.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "이동욱",
-  "url": "https://cdn.artkoreatv.com/news/photo/201905/58461_158269_473.jpg"
+  "url": "https://cdn.artkoreatv.com/news/photo/201905/58461_158269_473.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "김세정",
-  "url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202204/07/32fc12d1-c0bf-4d2c-a49b-d73a7b016b3d.jpg"
+  "url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202204/07/32fc12d1-c0bf-4d2c-a49b-d73a7b016b3d.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "한가인",
-  "url": "https://issuya.com/data/editor/2004/988422195_bDN0R2Hl_3fd7f225465b1cefe53dfb690d79b0c41484f109.webp"
+  "url": "https://issuya.com/data/editor/2004/988422195_bDN0R2Hl_3fd7f225465b1cefe53dfb690d79b0c41484f109.webp",
+  "imageStatus": "ok"
  },
  {
   "value": "딘딘",
-  "url": "https://issuya.com/data/editor/2004/988422195_bDN0R2Hl_3fd7f225465b1cefe53dfb690d79b0c41484f109.webp"
+  "url": "https://issuya.com/data/editor/2004/988422195_bDN0R2Hl_3fd7f225465b1cefe53dfb690d79b0c41484f109.webp",
+  "imageStatus": "ok"
  },
  {
   "value": "류준열",
-  "url": "https://post-phinf.pstatic.net/MjAyMDEwMjlfMjg0/MDAxNjAzOTU2MDMyMzI3.5e_HqD20eh_C4s3h6e0Uo6QqyPWeAYUyo7gOZIYpc7Ig.hIkWSM76divhXuaiAqaumXeOQqrfZqf5G4nGSDu9X9Ig.JPEG/6136d329fa674be997aa45e436abb68c.jpg?type=w1200"
+  "url": "https://post-phinf.pstatic.net/MjAyMDEwMjlfMjg0/MDAxNjAzOTU2MDMyMzI3.5e_HqD20eh_C4s3h6e0Uo6QqyPWeAYUyo7gOZIYpc7Ig.hIkWSM76divhXuaiAqaumXeOQqrfZqf5G4nGSDu9X9Ig.JPEG/6136d329fa674be997aa45e436abb68c.jpg?type=w1200",
+  "imageStatus": "unknown"
  },
  {
   "value": "김윤아",
-  "url": "https://post-phinf.pstatic.net/MjAyMTA5MjlfMzkg/MDAxNjMyODc0NDYxMzA3.AjXI1CRwbFfsySxtiNGtbTdR7ja1CcVVd_EAR4zxb5Ag.eCTtl6VNnjb8JksqCopKkIYmdWziFbXuscDH3GJbmXsg.PNG/100-11.png?type=w1200"
+  "url": "https://post-phinf.pstatic.net/MjAyMTA5MjlfMzkg/MDAxNjMyODc0NDYxMzA3.AjXI1CRwbFfsySxtiNGtbTdR7ja1CcVVd_EAR4zxb5Ag.eCTtl6VNnjb8JksqCopKkIYmdWziFbXuscDH3GJbmXsg.PNG/100-11.png?type=w1200",
+  "imageStatus": "unknown"
  },
  {
   "value": "라미란",
-  "url": "http://ojsfile.ohmynews.com/STD_IMG_FILE/2017/0927/IE002224263_STD.jpg"
+  "url": "https://ojsfile.ohmynews.com/STD_IMG_FILE/2017/0927/IE002224263_STD.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "박보검",
-  "url": "http://res.heraldm.com/content/image/2020/06/02/20200602000211_0.jpg"
+  "url": "https://res.heraldm.com/content/image/2020/06/02/20200602000211_0.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "송중기",
-  "url": "https://file.mk.co.kr/meet/neds/2021/11/image_readtop_2021_1104241_16382322844866928.jpeg"
+  "url": "https://file.mk.co.kr/meet/neds/2021/11/image_readtop_2021_1104241_16382322844866928.jpeg",
+  "imageStatus": "ok"
  },
  {
   "value": "고경표",
-  "url": "https://i.ytimg.com/vi/2pO7TlMnuRQ/maxresdefault.jpg"
+  "url": "https://i.ytimg.com/vi/2pO7TlMnuRQ/maxresdefault.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "차승원",
-  "url": "https://news.nateimg.co.kr/orgImg/ts/2021/11/25/14652572_730003_5043_org.jpg"
+  "url": "https://news.nateimg.co.kr/orgImg/ts/2021/11/25/14652572_730003_5043_org.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "손호준",
-  "url": "https://img.wkorea.com/w/2018/05/style_5afd84441ad80.jpg"
+  "url": "https://img.wkorea.com/w/2018/05/style_5afd84441ad80.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "유해진",
-  "url": "https://blog.kakaocdn.net/dn/dYTf8J/btqYKaj6KjX/T6HFuS59XimKWfn9FkeR6K/img.jpg"
+  "url": "https://blog.kakaocdn.net/dn/dYTf8J/btqYKaj6KjX/T6HFuS59XimKWfn9FkeR6K/img.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "배정남",
-  "url": "https://t1.daumcdn.net/cfile/tistory/996094505CB5A6BE27"
+  "url": "https://t1.daumcdn.net/cfile/tistory/996094505CB5A6BE27",
+  "imageStatus": "dead"
  },
  {
   "value": "이선균",
-  "url": "https://file2.nocutnews.co.kr/newsroom/image/2019/03/26/20190326144645177589_0_777_1165.jpg"
+  "url": "https://file2.nocutnews.co.kr/newsroom/image/2019/03/26/20190326144645177589_0_777_1165.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "고두심",
-  "url": "https://img.seoul.co.kr/img/upload/2021/06/24/SSI_20210624210354_O2.jpg"
+  "url": "https://img.seoul.co.kr/img/upload/2021/06/24/SSI_20210624210354_O2.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "이지아",
-  "url": "https://blog.kakaocdn.net/dn/MTbhH/btqRt53wELh/oqgCn5ZpPN6sSW1yGfEKmk/img.jpg"
+  "url": "https://blog.kakaocdn.net/dn/MTbhH/btqRt53wELh/oqgCn5ZpPN6sSW1yGfEKmk/img.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "장기용",
-  "url": "https://img.marieclairekorea.com/2021/04/mck_60794d791e579.jpg"
+  "url": "https://img.marieclairekorea.com/2021/04/mck_60794d791e579.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "임수정",
-  "url": "https://img.vogue.co.kr/vogue/2021/11/style_61935c277dd8f.jpeg"
+  "url": "https://img.vogue.co.kr/vogue/2021/11/style_61935c277dd8f.jpeg",
+  "imageStatus": "ok"
  },
  {
   "value": "소피 마르소",
-  "url": "https://cdn.topstarnews.net/news/photo/201808/463336_117032_623.gif"
+  "url": "https://cdn.topstarnews.net/news/photo/201808/463336_117032_623.gif",
+  "imageStatus": "dead"
  },
  {
   "value": "오드리 햅번",
-  "url": "https://t1.daumcdn.net/cfile/tistory/214E814753D883E82C"
+  "url": "https://t1.daumcdn.net/cfile/tistory/214E814753D883E82C",
+  "imageStatus": "dead"
  },
  {
   "value": "케이윌",
-  "url": "https://t1.daumcdn.net/cfile/tistory/990921495F0E652621"
+  "url": "https://t1.daumcdn.net/cfile/tistory/990921495F0E652621",
+  "imageStatus": "dead"
  },
  {
   "value": "박효신",
-  "url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202204/16/1eec2ea3-391b-4cd3-8465-1dfaa48d3bd3.jpg"
+  "url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202204/16/1eec2ea3-391b-4cd3-8465-1dfaa48d3bd3.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "문재인",
-  "url": "http://www.ntoday.co.kr/news/photo/202204/91727_61602_4354.jpg"
+  "url": "http://www.ntoday.co.kr/news/photo/202204/91727_61602_4354.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "윤석열",
-  "url": "https://image.imnews.imbc.com/news/2022/politics/article/__icsFiles/afieldfile/2022/05/08/h2022050814.jpg"
+  "url": "https://image.imnews.imbc.com/news/2022/politics/article/__icsFiles/afieldfile/2022/05/08/h2022050814.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "도널드 트럼프",
-  "url": "https://t1.daumcdn.net/thumb/R720x0/?fname=http://t1.daumcdn.net/brunch/service/user/2B1N/image/DyrMt3lhvhnF9zBTCc0-un5IOJo.jpg"
+  "url": "https://t1.daumcdn.net/thumb/R720x0/?fname=http://t1.daumcdn.net/brunch/service/user/2B1N/image/DyrMt3lhvhnF9zBTCc0-un5IOJo.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "버락 오바마",
-  "url": "https://img.khan.co.kr/news/2021/08/09/l_2021081001001153800099601.jpg"
+  "url": "https://img.khan.co.kr/news/2021/08/09/l_2021081001001153800099601.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "김수환 추기경",
-  "url": "https://img.sbs.co.kr/newimg/news/20190216/201282965_1280.jpg"
+  "url": "https://img.sbs.co.kr/newimg/news/20190216/201282965_1280.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "권정열",
-  "url": "https://pbs.twimg.com/profile_images/1341172754469425153/d5nbYcNi_400x400.jpg"
+  "url": "https://pbs.twimg.com/profile_images/1341172754469425153/d5nbYcNi_400x400.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "김용명",
-  "url": "https://i.ytimg.com/vi/JpKkBjj5pXo/maxresdefault.jpg"
+  "url": "https://i.ytimg.com/vi/JpKkBjj5pXo/maxresdefault.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "헤이즈",
-  "url": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/imgUrl20210526050837600.jpg/melon/optimize/90"
+  "url": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/imgUrl20210526050837600.jpg/melon/optimize/90",
+  "imageStatus": "ok"
  },
  {
   "value": "비",
-  "url": "https://img.seoul.co.kr/img/upload/2021/07/08/SSI_20210708180543_V.jpg"
+  "url": "https://img.seoul.co.kr/img/upload/2021/07/08/SSI_20210708180543_V.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "허니제이",
-  "url": "https://dimg.donga.com/wps/SPORTS/IMAGE/2021/12/16/110824070.1.jpg"
+  "url": "https://dimg.donga.com/wps/SPORTS/IMAGE/2021/12/16/110824070.1.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "가비",
-  "url": "https://blog.kakaocdn.net/dn/b6uuId/btrs7BedACI/1Mkr0O9j6znjavKiOJRNb0/img.jpg"
+  "url": "https://blog.kakaocdn.net/dn/b6uuId/btrs7BedACI/1Mkr0O9j6znjavKiOJRNb0/img.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "김종민",
-  "url": "https://scsgozneamae10236445.cdn.ntruss.com/data2/content/image/2019/12/18/.cache/512/201912181003110.jpg"
+  "url": "https://scsgozneamae10236445.cdn.ntruss.com/data2/content/image/2019/12/18/.cache/512/201912181003110.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "줄리아 로버츠",
-  "url": "https://pbs.twimg.com/media/Ebvzqo2UMAA-qkb.jpg:large"
+  "url": "https://pbs.twimg.com/media/Ebvzqo2UMAA-qkb.jpg:large",
+  "imageStatus": "ok"
  },
  {
   "value": "휴 그랜트",
-  "url": "http://www.mediatoday.co.kr/news/photo/201303/108274_109273_5039.jpg"
+  "url": "http://www.mediatoday.co.kr/news/photo/201303/108274_109273_5039.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "키이라 나이틀리",
-  "url": "https://mblogthumb-phinf.pstatic.net/20150114_82/nalbang23_1421223919381Ugkxo_PNG/Keira_Knightley-8.png?type=w2"
+  "url": "https://mblogthumb-phinf.pstatic.net/20150114_82/nalbang23_1421223919381Ugkxo_PNG/Keira_Knightley-8.png?type=w2",
+  "imageStatus": "ok"
  },
  {
   "value": "차은우",
-  "url": "https://images.chosun.com/resizer/kUnX8CwWcbCW0fRzwC9mUfRFhUM=/616x0/smart/cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/4ILI6TN5HJAHJJZAZZBAPZ64WU.jpg"
+  "url": "https://images.chosun.com/resizer/kUnX8CwWcbCW0fRzwC9mUfRFhUM=/616x0/smart/cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/4ILI6TN5HJAHJJZAZZBAPZ64WU.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "한소희",
-  "url": "https://images.chosun.com/resizer/GSduKjp5wJEx_pnRbt-naAEzxYg=/530x794/smart/cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/AV2UBAAIWQT7RKLDQTKDL2X7WI.jpg"
+  "url": "https://images.chosun.com/resizer/GSduKjp5wJEx_pnRbt-naAEzxYg=/530x794/smart/cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/AV2UBAAIWQT7RKLDQTKDL2X7WI.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "구교환",
-  "url": "https://file.mk.co.kr/meet/neds/2021/10/image_readtop_2021_999368_16348027374823025.jpg"
+  "url": "https://file.mk.co.kr/meet/neds/2021/10/image_readtop_2021_999368_16348027374823025.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "전지현",
-  "url": "https://spnimage.edaily.co.kr/images/Photo/files/NP/S/2020/05/PS20052500028.jpg"
+  "url": "https://spnimage.edaily.co.kr/images/Photo/files/NP/S/2020/05/PS20052500028.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "고든램지",
-  "url": "https://img.insight.co.kr/static/2017/12/04/2000/41j9l56dnnu7rgrx4wzf.jpg"
+  "url": "https://img.insight.co.kr/static/2017/12/04/2000/41j9l56dnnu7rgrx4wzf.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "박보영",
-  "url": "https://isplus.joins.com/data/photo/originals/202203/07/af56a1fd-b43b-4a8a-9c73-22ee7b869347.jpg"
+  "url": "https://isplus.joins.com/data/photo/originals/202203/07/af56a1fd-b43b-4a8a-9c73-22ee7b869347.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "정해인",
-  "url": "https://t1.daumcdn.net/news/201912/12/tvdaily/20191212152402310ondt.jpg"
+  "url": "https://t1.daumcdn.net/news/201912/12/tvdaily/20191212152402310ondt.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "안영미",
-  "url": "http://res.heraldm.com/content/image/2012/03/17/20120317000102_1.jpg"
+  "url": "https://res.heraldm.com/content/image/2012/03/17/20120317000102_1.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "한효주",
-  "url": "https://t1.daumcdn.net/cfile/tistory/996CD83B5F311EB413"
+  "url": "https://t1.daumcdn.net/cfile/tistory/996CD83B5F311EB413",
+  "imageStatus": "dead"
  },
  {
   "value": "박정민",
-  "url": "https://mblogthumb-phinf.pstatic.net/MjAxODA5MDRfMzkg/MDAxNTM2MDQzNTU0MTk0.om2a-BhivqqHi4iY9jIMuT1_Dz0xbOwBiQTg0R8v_Rgg.oimynKsyhoRH4DdqJ-xT1Zuz_w3g7PzQvRIdjbmNrXEg.JPEG.cine_play/%EB%B0%95%EC%A0%95%EB%AF%BC.jpg?type=w800"
+  "url": "https://mblogthumb-phinf.pstatic.net/MjAxODA5MDRfMzkg/MDAxNTM2MDQzNTU0MTk0.om2a-BhivqqHi4iY9jIMuT1_Dz0xbOwBiQTg0R8v_Rgg.oimynKsyhoRH4DdqJ-xT1Zuz_w3g7PzQvRIdjbmNrXEg.JPEG.cine_play/%EB%B0%95%EC%A0%95%EB%AF%BC.jpg?type=w800",
+  "imageStatus": "ok"
  },
  {
   "value": "공효진",
-  "url": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/F7UM3HIA5HW64WJKQUGTODKNQQ.jpg"
+  "url": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/F7UM3HIA5HW64WJKQUGTODKNQQ.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "강하늘",
-  "url": "https://thumbnews.nateimg.co.kr/view610///news.nateimg.co.kr/orgImg/pt/2021/04/21/202104211353778398_607fb268aa9c9.jpeg"
+  "url": "https://thumbnews.nateimg.co.kr/view610///news.nateimg.co.kr/orgImg/pt/2021/04/21/202104211353778398_607fb268aa9c9.jpeg",
+  "imageStatus": "ok"
  },
  {
   "value": "김지석",
-  "url": "https://post-phinf.pstatic.net/MjAxNzA5MTlfMTM2/MDAxNTA1ODAyNTMwNDQ4.NhgHXnRkjAF-gOEn7hL4tscI97SpmGh-8qyv3xJ8aEQg.cNbnuRJuQNyeedL92GgVTwdTybRBv59ryuNdHgBjtB0g.JPEG/IMG_8054.jpg?type=w1200"
+  "url": "https://post-phinf.pstatic.net/MjAxNzA5MTlfMTM2/MDAxNTA1ODAyNTMwNDQ4.NhgHXnRkjAF-gOEn7hL4tscI97SpmGh-8qyv3xJ8aEQg.cNbnuRJuQNyeedL92GgVTwdTybRBv59ryuNdHgBjtB0g.JPEG/IMG_8054.jpg?type=w1200",
+  "imageStatus": "unknown"
  },
  {
   "value": "이다희",
-  "url": "https://file2.nocutnews.co.kr/newsroom/image/2021/05/17/202105171639108620_0.jpg"
+  "url": "https://file2.nocutnews.co.kr/newsroom/image/2021/05/17/202105171639108620_0.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "김영철",
-  "url": "https://pds.joongang.co.kr/news/FbMetaImage/201904/50ad11fb-a365-424e-b365-077ab3030eb9.jpg"
+  "url": "https://pds.joongang.co.kr/news/FbMetaImage/201904/50ad11fb-a365-424e-b365-077ab3030eb9.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "김영철",
-  "url": "https://i.ytimg.com/vi/hmcK6_bxFrY/sddefault.jpg"
+  "url": "https://i.ytimg.com/vi/hmcK6_bxFrY/sddefault.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "민경훈",
-  "url": "https://mblogthumb-phinf.pstatic.net/MjAxNzAyMTJfMjg1/MDAxNDg2ODM3Mjc0MjM4.3JnyJDN0A79KKNCJ3qJI_vUKK90eH1j6lit8BLM4Ozcg.LG8EaZA-UHvDgDUPFnZ5u6fzr0roHJXiZQ-Wld83Lhog.JPEG.soon2008/KakaoTalk_20170211_222824163.jpg?type=w800"
+  "url": "https://mblogthumb-phinf.pstatic.net/MjAxNzAyMTJfMjg1/MDAxNDg2ODM3Mjc0MjM4.3JnyJDN0A79KKNCJ3qJI_vUKK90eH1j6lit8BLM4Ozcg.LG8EaZA-UHvDgDUPFnZ5u6fzr0roHJXiZQ-Wld83Lhog.JPEG.soon2008/KakaoTalk_20170211_222824163.jpg?type=w800",
+  "imageStatus": "ok"
  },
  {
   "value": "서장훈",
-  "url": "http://rgo4.com/files/attach/images/2676751/537/248/014/a9b150f46166f2e2b419c6fbc5e6ba73.jpg"
+  "url": "http://rgo4.com/files/attach/images/2676751/537/248/014/a9b150f46166f2e2b419c6fbc5e6ba73.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "오은영",
-  "url": "https://img.hankyung.com/photo/202103/AKR20210311181600005_01_i_P4.jpg"
+  "url": "https://img.hankyung.com/photo/202103/AKR20210311181600005_01_i_P4.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "이승기",
-  "url": "https://w.namu.la/s/6fb579ad15881fe0e4a45a158e13ed903e70a07dfe41c875af5fb4184c042f6a58238e29b5e9afc81b8f313a3c826c8174eb2a2dc753f45afca2ed3fdc204ddb1df708865662221eaca3a96526ab7deafdd650797dc7ee083be7246c7143d38e"
+  "url": "https://w.namu.la/s/6fb579ad15881fe0e4a45a158e13ed903e70a07dfe41c875af5fb4184c042f6a58238e29b5e9afc81b8f313a3c826c8174eb2a2dc753f45afca2ed3fdc204ddb1df708865662221eaca3a96526ab7deafdd650797dc7ee083be7246c7143d38e",
+  "imageStatus": "unknown"
  },
  {
   "value": "김무열",
-  "url": "https://newsimg.sedaily.com/2020/02/12/1YYW86RKJ2_1.jpg"
+  "url": "https://newsimg.sedaily.com/2020/02/12/1YYW86RKJ2_1.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "윤승아",
-  "url": "https://w.namu.la/s/adfbeeee06b05fc77233b84973b1112efe75cc3a491262307c666834377b209cdb8b62fa0544a6fb4068d5a0b7a74a48c199a867ec0ac1fc5f8b41eff19695c3fd72e590fee845861135ea71b45a3c4abb7ba6c03f61d944a7aa7467461009a5"
+  "url": "https://w.namu.la/s/adfbeeee06b05fc77233b84973b1112efe75cc3a491262307c666834377b209cdb8b62fa0544a6fb4068d5a0b7a74a48c199a867ec0ac1fc5f8b41eff19695c3fd72e590fee845861135ea71b45a3c4abb7ba6c03f61d944a7aa7467461009a5",
+  "imageStatus": "unknown"
  },
  {
   "value": "정경호",
-  "url": "https://img.insight.co.kr/static/2020/04/17/700/zsxxna900o6m87ji4361.jpg"
+  "url": "https://img.insight.co.kr/static/2020/04/17/700/zsxxna900o6m87ji4361.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "박미선",
-  "url": "https://mblogthumb-phinf.pstatic.net/MjAxODA3MTZfMTYz/MDAxNTMxNjk0MTc3NzA1.S3nfkquvEZKUqMxrwOIOhIBeJrPPuOQtkLiungb4XkYg.Ge0vdh9-d_EQrxyufOdVuLK-_0AVss3EA4gGcaUrfRYg.JPEG.yejin6677/IMG_3194.jpg?type=w800"
+  "url": "https://mblogthumb-phinf.pstatic.net/MjAxODA3MTZfMTYz/MDAxNTMxNjk0MTc3NzA1.S3nfkquvEZKUqMxrwOIOhIBeJrPPuOQtkLiungb4XkYg.Ge0vdh9-d_EQrxyufOdVuLK-_0AVss3EA4gGcaUrfRYg.JPEG.yejin6677/IMG_3194.jpg?type=w800",
+  "imageStatus": "ok"
  },
  {
   "value": "이정은",
-  "url": "https://file2.nocutnews.co.kr/newsroom/image/2019/06/16/20190616185919429339_0_777_518.jpg"
+  "url": "https://file2.nocutnews.co.kr/newsroom/image/2019/06/16/20190616185919429339_0_777_518.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "이시영",
-  "url": "https://cphoto.asiae.co.kr/listimglink/6/2022030814570871041_1646719028.jpg"
+  "url": "https://cphoto.asiae.co.kr/listimglink/6/2022030814570871041_1646719028.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "강혜정",
-  "url": "https://image.news1.kr/system/ap/2014/12/25/1161798/dims/optimize"
+  "url": "https://image.news1.kr/system/ap/2014/12/25/1161798/dims/optimize",
+  "imageStatus": "ok"
  },
  {
   "value": "타블로",
-  "url": "https://file.mk.co.kr/meet/neds/2022/02/image_readtop_2022_118956_16443798234941294.jpg"
+  "url": "https://file.mk.co.kr/meet/neds/2022/02/image_readtop_2022_118956_16443798234941294.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "KCM",
-  "url": "http://file.instiz.net/data/file/20130515/5/c/d/5cdfd669a00e5369183413efbf55cbb7"
+  "url": "http://file.instiz.net/data/file/20130515/5/c/d/5cdfd669a00e5369183413efbf55cbb7",
+  "imageStatus": "dead"
  },
  {
   "value": "원슈타인",
-  "url": "https://blog.kakaocdn.net/dn/HnBFk/btqS29KkJ4U/RXmzFcoEUu5zlQi88LeFm1/img.png"
+  "url": "https://blog.kakaocdn.net/dn/HnBFk/btqS29KkJ4U/RXmzFcoEUu5zlQi88LeFm1/img.png",
+  "imageStatus": "ok"
  },
  {
   "value": "노제",
-  "url": "https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2022/03/01/azyVfUqGbR7v637817355182992396.jpg"
+  "url": "https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2022/03/01/azyVfUqGbR7v637817355182992396.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "셀레나 고메즈",
-  "url": "https://www.sputnik.kr/article_img/202010/article_1603967734.jpg"
+  "url": "https://www.sputnik.kr/article_img/202010/article_1603967734.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "저스틴 비버",
-  "url": "http://image.genie.co.kr/Y/IMAGE/IMG_MUZICAT/IV2/Genie_Magazine/8081/Mgz_Main_List_20200224183611.jpg"
+  "url": "https://image.genie.co.kr/Y/IMAGE/IMG_MUZICAT/IV2/Genie_Magazine/8081/Mgz_Main_List_20200224183611.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "아리아나 그란데",
-  "url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/201706/20/881a46c0-b57d-4d1f-b633-4b12bc44dacc.jpg"
+  "url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/201706/20/881a46c0-b57d-4d1f-b633-4b12bc44dacc.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "이찬혁",
-  "url": "https://blog.kakaocdn.net/dn/dQNlIf/btrbbTjF4Dh/011ZX1PB0vQ0pk6IFWuzIk/img.png"
+  "url": "https://blog.kakaocdn.net/dn/dQNlIf/btrbbTjF4Dh/011ZX1PB0vQ0pk6IFWuzIk/img.png",
+  "imageStatus": "ok"
  },
  {
   "value": "이수현",
-  "url": "https://photo.jtbc.joins.com/news/2020/11/16/20201116141804043.jpg"
+  "url": "https://photo.jtbc.joins.com/news/2020/11/16/20201116141804043.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "홍현희",
-  "url": "https://i.ytimg.com/vi/RW_l8HrnkAQ/maxresdefault.jpg"
+  "url": "https://i.ytimg.com/vi/RW_l8HrnkAQ/maxresdefault.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "김남길",
-  "url": "https://img.sbs.co.kr/newsnet/etv/upload/2019/03/26/30000625135_1280.jpg"
+  "url": "https://img.sbs.co.kr/newsnet/etv/upload/2019/03/26/30000625135_1280.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "엄정화",
-  "url": "https://image.news1.kr/system/ap/2017/2/28/2407464/dims/optimize"
+  "url": "https://image.news1.kr/system/ap/2017/2/28/2407464/dims/optimize",
+  "imageStatus": "ok"
  },
  {
   "value": "정형돈",
-  "url": "https://pbs.twimg.com/media/CXuk5O1UEAA4QrK.jpg"
+  "url": "https://pbs.twimg.com/media/CXuk5O1UEAA4QrK.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "로꼬",
-  "url": "https://video-images.vice.com/articles/5fa9116510505c0096cb5514/lede/1604920917361-loco2.jpeg?crop=1xw:0.3744xh;0xw,0.2222xh"
+  "url": "https://video-images.vice.com/articles/5fa9116510505c0096cb5514/lede/1604920917361-loco2.jpeg?crop=1xw:0.3744xh;0xw,0.2222xh",
+  "imageStatus": "ok"
  },
  {
   "value": "코드쿤스트",
-  "url": "https://dimg.donga.com/wps/SPORTS/IMAGE/2021/10/01/109511649.1.jpg"
+  "url": "https://dimg.donga.com/wps/SPORTS/IMAGE/2021/10/01/109511649.1.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "주우재",
-  "url": "https://img2.daumcdn.net/thumb/R430x0.fwebp.q80/?fname=https://t1.daumcdn.net/news/202101/08/newsen/20210108193222930tbba.jpg"
+  "url": "https://img2.daumcdn.net/thumb/R430x0.fwebp.q80/?fname=https://t1.daumcdn.net/news/202101/08/newsen/20210108193222930tbba.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "미노이",
-  "url": "https://image.genie.co.kr/Y/IMAGE/IMG_MUZICAT/IV2/Genie_Magazine/7125/Mgz_Main_Top_20190731174541.jpg/dims/resize/Q_80,0"
+  "url": "https://image.genie.co.kr/Y/IMAGE/IMG_MUZICAT/IV2/Genie_Magazine/7125/Mgz_Main_Top_20190731174541.jpg/dims/resize/Q_80,0",
+  "imageStatus": "ok"
  },
  {
   "value": "장윤정",
-  "url": "http://woman.chosun.com/news/photo/202105/20210516_1_bodyfimg_76598.JPG"
+  "url": "http://woman.chosun.com/news/photo/202105/20210516_1_bodyfimg_76598.JPG",
+  "imageStatus": "dead"
  },
  {
   "value": "장윤주",
-  "url": "https://spnimage.edaily.co.kr/images/Photo/files/NP/S/2019/12/PS19120200057.jpg"
+  "url": "https://spnimage.edaily.co.kr/images/Photo/files/NP/S/2019/12/PS19120200057.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "한해",
-  "url": "https://mblogthumb-phinf.pstatic.net/MjAxODA4MTNfMjIx/MDAxNTM0MTI2NDk0MzE1.D_UNijSRFn1biRzFKf4xWmHJyPuv6Po1VQyZYUwjV94g.jGjEcjmtaYAjWfmxUF0VoAMobihZeN__iOxDBH3E7oQg.JPEG.dpsxlr0113/gksgoWkfqorudrkdwnl44.jpg?type=w800"
+  "url": "https://mblogthumb-phinf.pstatic.net/MjAxODA4MTNfMjIx/MDAxNTM0MTI2NDk0MzE1.D_UNijSRFn1biRzFKf4xWmHJyPuv6Po1VQyZYUwjV94g.jGjEcjmtaYAjWfmxUF0VoAMobihZeN__iOxDBH3E7oQg.JPEG.dpsxlr0113/gksgoWkfqorudrkdwnl44.jpg?type=w800",
+  "imageStatus": "ok"
  },
  {
   "value": "넉살",
-  "url": "https://img3.yna.co.kr/etc/inner/KR/2017/09/19/AKR20170919181800005_01_i_P4.jpg"
+  "url": "https://img3.yna.co.kr/etc/inner/KR/2017/09/19/AKR20170919181800005_01_i_P4.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "이종혁",
-  "url": "https://image.news1.kr/system/ap/2016/6/24/1998423/dims/optimize"
+  "url": "https://image.news1.kr/system/ap/2016/6/24/1998423/dims/optimize",
+  "imageStatus": "ok"
  },
  {
   "value": "송일국",
-  "url": "http://ojsfile.ohmynews.com/STD_IMG_FILE/2016/0331/IE001942653_STD.jpg"
+  "url": "https://ojsfile.ohmynews.com/STD_IMG_FILE/2016/0331/IE001942653_STD.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "양준혁",
-  "url": "https://images.chosun.com/resizer/VTAeeoJbeS_DJ-d0VmCr6BrKQMk=/616x0/smart/cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/XUU4WBY3ZVFCXOPCS4EIL2JIAU.JPG"
+  "url": "https://images.chosun.com/resizer/VTAeeoJbeS_DJ-d0VmCr6BrKQMk=/616x0/smart/cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/XUU4WBY3ZVFCXOPCS4EIL2JIAU.JPG",
+  "imageStatus": "ok"
  },
  {
   "value": "현주엽",
-  "url": "https://img.etoday.co.kr/pto_db/2020/12/600/20201204113613_1549894_594_391.jpg"
+  "url": "https://img.etoday.co.kr/pto_db/2020/12/600/20201204113613_1549894_594_391.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "이덕화",
-  "url": "https://img.etoday.co.kr/pto_db/2019/08/600/20190820220003_1357621_513_387.jpg"
+  "url": "https://img.etoday.co.kr/pto_db/2019/08/600/20190820220003_1357621_513_387.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "박세리",
-  "url": "https://images.chosun.com/resizer/ywU8XgPXRaKIE94Qjomml3gmkwU=/600x399/smart/cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MLZEI7VT6BK66OKJRZBZXSOTVQ.jpg"
+  "url": "https://images.chosun.com/resizer/ywU8XgPXRaKIE94Qjomml3gmkwU=/600x399/smart/cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MLZEI7VT6BK66OKJRZBZXSOTVQ.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "모태범",
-  "url": "https://blog.kakaocdn.net/dn/dgIJt7/btq30GrEctn/OtjdHlVOmsXvNTRFGwOPg1/img.jpg"
+  "url": "https://blog.kakaocdn.net/dn/dgIJt7/btq30GrEctn/OtjdHlVOmsXvNTRFGwOPg1/img.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "김연아",
-  "url": "https://www.ftimes.kr/news/photo/202112/14985_17019_5331.jpg"
+  "url": "https://www.ftimes.kr/news/photo/202112/14985_17019_5331.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "박태환",
-  "url": "https://cdn.news.bbsi.co.kr/news/photo/201612/793429_54987_2218.jpg"
+  "url": "https://cdn.news.bbsi.co.kr/news/photo/201612/793429_54987_2218.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "김요한",
-  "url": "https://mblogthumb-phinf.pstatic.net/MjAxOTEyMDVfMTcy/MDAxNTc1NTI2MzU3OTky.d69-SKxFXYDAkT4TenHF2Tf_IfZBPhIyuMZ6T5nJ4UYg.olK4e3TTDWqd6CaP--XQQR7IBqEypGFtMvsAiW3Od5Ug.PNG.caleb0901/SE-86375bb7-a52e-4ec2-8275-718ff27f1c67.png?type=w800"
+  "url": "https://mblogthumb-phinf.pstatic.net/MjAxOTEyMDVfMTcy/MDAxNTc1NTI2MzU3OTky.d69-SKxFXYDAkT4TenHF2Tf_IfZBPhIyuMZ6T5nJ4UYg.olK4e3TTDWqd6CaP--XQQR7IBqEypGFtMvsAiW3Od5Ug.PNG.caleb0901/SE-86375bb7-a52e-4ec2-8275-718ff27f1c67.png?type=w800",
+  "imageStatus": "ok"
  },
  {
   "value": "김동현",
-  "url": "https://img.jjang0u.com/data3/chalkadak/160/201806/22/152962293716501.jpg"
+  "url": "https://img.jjang0u.com/data3/chalkadak/160/201806/22/152962293716501.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "유희열",
-  "url": "https://bunny.jjalbot.com/2021/12/q7aNB_pND/q7aNB_pND.jpeg"
+  "url": "https://bunny.jjalbot.com/2021/12/q7aNB_pND/q7aNB_pND.jpeg",
+  "imageStatus": "unknown"
  },
  {
   "value": "이적",
-  "url": "https://pbs.twimg.com/profile_images/1320900176207171585/IyNHFtD2_400x400.jpg"
+  "url": "https://pbs.twimg.com/profile_images/1320900176207171585/IyNHFtD2_400x400.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "주현영",
-  "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2F8astd%2Fbtrpjvn0QH8%2FcBXMBzyDx7Iu7YtrP117b0%2Fimg.png"
+  "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2F8astd%2Fbtrpjvn0QH8%2FcBXMBzyDx7Iu7YtrP117b0%2Fimg.png",
+  "imageStatus": "ok"
  },
  {
   "value": "김민교",
-  "url": "https://bunny.jjalbot.com/2018/12/rJ9sT4GeE/20180101_5a49cbbc69c0b.jpg"
+  "url": "https://bunny.jjalbot.com/2018/12/rJ9sT4GeE/20180101_5a49cbbc69c0b.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "정상훈",
-  "url": "https://img.danawa.com/images/descFiles/4/712/3711933_1535355963863.jpeg"
+  "url": "https://img.danawa.com/images/descFiles/4/712/3711933_1535355963863.jpeg",
+  "imageStatus": "ok"
  },
  {
   "value": "강유미",
-  "url": "https://image.gamechosun.co.kr/wlwl_upload/dataroom/df/2020/11/19/316695_1605773316.jpg"
+  "url": "https://image.gamechosun.co.kr/wlwl_upload/dataroom/df/2020/11/19/316695_1605773316.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "죠지",
-  "url": "https://t1.daumcdn.net/cfile/tistory/99263C425EAFE06C17"
+  "url": "https://t1.daumcdn.net/cfile/tistory/99263C425EAFE06C17",
+  "imageStatus": "dead"
  },
  {
   "value": "변요한",
-  "url": "http://img.marieclairekorea.com/2017/01/mck_58743a981967b.jpg"
+  "url": "https://img.marieclairekorea.com/2017/01/mck_58743a981967b.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "설경구",
-  "url": "http://image.cine21.com/resize/cine21/person/2019/0325/12_04_58__5c98455a8e3d2[W578-].jpg"
+  "url": "https://image.cine21.com/resize/cine21/person/2019/0325/12_04_58__5c98455a8e3d2[W578-].jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "양동근",
-  "url": "https://newsimg.hankookilbo.com/cms/articlerelease/2020/09/29/59d870a1-82ba-43cd-a99b-f8fd51bb345b.jpg"
+  "url": "https://newsimg.hankookilbo.com/cms/articlerelease/2020/09/29/59d870a1-82ba-43cd-a99b-f8fd51bb345b.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "조인성",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/ZOINSUNG_PR.jpg/640px-ZOINSUNG_PR.jpg"
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/ZOINSUNG_PR.jpg/640px-ZOINSUNG_PR.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "이영애",
-  "url": "https://img5.yna.co.kr/photo/cms/2019/11/27/42/PCM20191127000042005_P2.jpg"
+  "url": "https://img5.yna.co.kr/photo/cms/2019/11/27/42/PCM20191127000042005_P2.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "하비에르 바르뎀",
-  "url": "http://cdn.ggilbo.com/news/photo/202106/852349_681553_3519.jpeg"
+  "url": "http://cdn.ggilbo.com/news/photo/202106/852349_681553_3519.jpeg",
+  "imageStatus": "dead"
  },
  {
   "value": "히스 레저",
-  "url": "https://cdn.fanzeel.com/images/201910/5d94665b08903.jpg"
+  "url": "https://cdn.fanzeel.com/images/201910/5d94665b08903.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "권오중",
-  "url": "https://w.namu.la/s/65effd30d52ae5867611a70466c79ae3a3a0b9a9920997560f86d28517f31751d650a8e9b31d57ddc371371610dec9ff6477d10409399bfde30449ebdc1ef3dc11b5456ddaeda985a2d237929c98b1e1cdc7411c2b88fb67b167275ff4545813"
+  "url": "https://w.namu.la/s/65effd30d52ae5867611a70466c79ae3a3a0b9a9920997560f86d28517f31751d650a8e9b31d57ddc371371610dec9ff6477d10409399bfde30449ebdc1ef3dc11b5456ddaeda985a2d237929c98b1e1cdc7411c2b88fb67b167275ff4545813",
+  "imageStatus": "unknown"
  },
  {
   "value": "김래원",
-  "url": "https://i.ytimg.com/vi/S0_18nCXlYE/maxresdefault.jpg"
+  "url": "https://i.ytimg.com/vi/S0_18nCXlYE/maxresdefault.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "진구",
-  "url": "https://images.chosun.com/resizer/f6S9DA6mkx00ABXuqIU1tBVqUSg=/530x706/smart/cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/KWZFLYPKTYZP2LHEZMHBKW5ZRE.jpg"
+  "url": "https://images.chosun.com/resizer/f6S9DA6mkx00ABXuqIU1tBVqUSg=/530x706/smart/cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/KWZFLYPKTYZP2LHEZMHBKW5ZRE.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "탁재훈",
-  "url": "https://i.ytimg.com/vi/GPI9elu74DE/maxresdefault.jpg"
+  "url": "https://i.ytimg.com/vi/GPI9elu74DE/maxresdefault.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "김수미",
-  "url": "https://image.ajunews.com/content/image/2020/05/20/20200520170831106330.jpg"
+  "url": "https://image.ajunews.com/content/image/2020/05/20/20200520170831106330.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "이호철",
-  "url": "https://images.chosun.com/resizer/2WehKGSMLqDc5sg6PFUM-j150e0=/616x0/smart/cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/Y2U7KXGKQGAHLRINMSSUQVDYUI.jpg"
+  "url": "https://images.chosun.com/resizer/2WehKGSMLqDc5sg6PFUM-j150e0=/616x0/smart/cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/Y2U7KXGKQGAHLRINMSSUQVDYUI.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "이경영",
-  "url": "https://t1.daumcdn.net/cfile/tistory/99FB52425E2DB41C34"
+  "url": "https://t1.daumcdn.net/cfile/tistory/99FB52425E2DB41C34",
+  "imageStatus": "dead"
  },
  {
   "value": "류승범",
-  "url": "https://img.hankyung.com/photo/202005/01.22551651.1.jpg"
+  "url": "https://img.hankyung.com/photo/202005/01.22551651.1.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "염정아",
-  "url": "https://img7.yna.co.kr/photo/yna/YH/2019/04/01/PYH2019040117800001300_P4.jpg"
+  "url": "https://img7.yna.co.kr/photo/yna/YH/2019/04/01/PYH2019040117800001300_P4.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "윤세아",
-  "url": "https://img.marieclairekorea.com/2019/01/mck_5c4024cc46af8.jpg"
+  "url": "https://img.marieclairekorea.com/2019/01/mck_5c4024cc46af8.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "김우빈",
-  "url": "https://spnimage.edaily.co.kr/images/Photo/files/NP/S/2020/03/PS20033100066.jpg"
+  "url": "https://spnimage.edaily.co.kr/images/Photo/files/NP/S/2020/03/PS20033100066.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "이수혁",
-  "url": "https://www.sisaweek.com/news/photo/202106/144589_139182_1035.jpg"
+  "url": "https://www.sisaweek.com/news/photo/202106/144589_139182_1035.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "서인국",
-  "url": "http://ojsfile.ohmynews.com/AT_T_IMG/2021/0527/A0002746737_T.jpg"
+  "url": "https://ojsfile.ohmynews.com/AT_T_IMG/2021/0527/A0002746737_T.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "최지우",
-  "url": "https://img.hankyung.com/photo/202005/03.16683824.1.jpg"
+  "url": "https://img.hankyung.com/photo/202005/03.16683824.1.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "권상우",
-  "url": "https://menu.mt.co.kr/theleader/thumb/2020/01/06/2020011523297892621_1.jpg"
+  "url": "https://menu.mt.co.kr/theleader/thumb/2020/01/06/2020011523297892621_1.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "장근석",
-  "url": "https://newsimg.hankookilbo.com/cms/articlerelease/2020/06/27/5fa1aabb-f6d3-470a-9013-eb497f73e9d5.jpg"
+  "url": "https://newsimg.hankookilbo.com/cms/articlerelease/2020/06/27/5fa1aabb-f6d3-470a-9013-eb497f73e9d5.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "유승호",
-  "url": "https://isplus.joins.com/data/photo/originals/202201/12/a722b3d2-58f1-492c-975a-0be8fa407067.jpg"
+  "url": "https://isplus.joins.com/data/photo/originals/202201/12/a722b3d2-58f1-492c-975a-0be8fa407067.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "유이",
-  "url": "https://t1.daumcdn.net/cfile/tistory/99C10C415C68CCF312"
+  "url": "https://t1.daumcdn.net/cfile/tistory/99C10C415C68CCF312",
+  "imageStatus": "dead"
  },
  {
   "value": "박신혜",
-  "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2020/06/25/101693614.4.jpg"
+  "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2020/06/25/101693614.4.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "이종석",
-  "url": "https://img.marieclairekorea.com/2022/04/mck_62678aa162ed6.jpg"
+  "url": "https://img.marieclairekorea.com/2022/04/mck_62678aa162ed6.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "김영광",
-  "url": "https://newsimg.sedaily.com/2019/01/16/1VE257QOHX_1.jpg"
+  "url": "https://newsimg.sedaily.com/2019/01/16/1VE257QOHX_1.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "전도연",
-  "url": "https://img.khan.co.kr/news/2019/03/26/l_2019032601003768900023291.jpg"
+  "url": "https://img.khan.co.kr/news/2019/03/26/l_2019032601003768900023291.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "김주혁",
-  "url": "https://img2.yna.co.kr/photo/yna/YH/2017/10/30/PYH2017103038950001300_P2.jpg"
+  "url": "https://img2.yna.co.kr/photo/yna/YH/2017/10/30/PYH2017103038950001300_P2.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "진서연",
-  "url": "https://images.chosun.com/resizer/YPR2FUz5QEawo8v_83W1zwEyjKc=/560x375/smart/cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/I473UYEVNFCZHB7Z5SMMVKCPDY.JPG"
+  "url": "https://images.chosun.com/resizer/YPR2FUz5QEawo8v_83W1zwEyjKc=/560x375/smart/cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/I473UYEVNFCZHB7Z5SMMVKCPDY.JPG",
+  "imageStatus": "ok"
  },
  {
   "value": "한석규",
-  "url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/201903/17/bdaef692-b672-4c8d-80f6-e10833e92c2a.jpg"
+  "url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/201903/17/bdaef692-b672-4c8d-80f6-e10833e92c2a.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "박신양",
-  "url": "https://w.namu.la/s/9f14b4041bd81bd9a9b3f8b9e6f12e1a5bacc4ace64f3cfaf8adfa0438f5cd1af3a1d8849219e0cfb6c1ea780e9f6f68ecb6b1e9d266c5b51076e904dfc6e3e35fd06ca597b6c45c727b87f14ccca6fb1429f0b6d956f4d619a8017df775cc2bc2609b5c7d59604e175bc5c889043c05"
+  "url": "https://w.namu.la/s/9f14b4041bd81bd9a9b3f8b9e6f12e1a5bacc4ace64f3cfaf8adfa0438f5cd1af3a1d8849219e0cfb6c1ea780e9f6f68ecb6b1e9d266c5b51076e904dfc6e3e35fd06ca597b6c45c727b87f14ccca6fb1429f0b6d956f4d619a8017df775cc2bc2609b5c7d59604e175bc5c889043c05",
+  "imageStatus": "unknown"
  },
  {
   "value": "김정은",
-  "url": "https://www.dailynk.com/wp-content/uploads/2020/04/%EC%A0%95%EC%B9%98%EA%B5%AD%ED%9A%8C%EC%9D%98-%EA%B9%80%EC%A0%95%EC%9D%80.jpg"
+  "url": "https://www.dailynk.com/wp-content/uploads/2020/04/%EC%A0%95%EC%B9%98%EA%B5%AD%ED%9A%8C%EC%9D%98-%EA%B9%80%EC%A0%95%EC%9D%80.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "김정은",
-  "url": "https://img.asiatoday.co.kr/file/2015y/04m/14d/2015041401001240600090281.jpg"
+  "url": "https://img.asiatoday.co.kr/file/2015y/04m/14d/2015041401001240600090281.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "박근혜",
-  "url": "https://cdn.spnews.co.kr/news/photo/202112/47448_46923_5954.jpg"
+  "url": "https://cdn.spnews.co.kr/news/photo/202112/47448_46923_5954.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "이명박",
-  "url": "https://ichef.bbci.co.uk/news/640/cpsprodpb/17822/production/_115109269_origin_.jpg"
+  "url": "https://ichef.bbci.co.uk/news/640/cpsprodpb/17822/production/_115109269_origin_.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "푸틴",
-  "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2022/02/23/112006565.1.edit.jpg"
+  "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2022/02/23/112006565.1.edit.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "마윈",
-  "url": "https://img1.yna.co.kr/etc/inner/KR/2020/11/04/AKR20201104078700089_01_i_P2.jpg"
+  "url": "https://img1.yna.co.kr/etc/inner/KR/2020/11/04/AKR20201104078700089_01_i_P2.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "워렌버핏",
-  "url": "https://www.blockmedia.co.kr/wp-content/uploads/2022/03/%EB%B2%84%ED%95%8F.jpg"
+  "url": "https://www.blockmedia.co.kr/wp-content/uploads/2022/03/%EB%B2%84%ED%95%8F.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "빌게이츠",
-  "url": "http://img.etoday.co.kr/pto_db/2017/11/20171114092528_1150866_700_526.PNG"
+  "url": "https://img.etoday.co.kr/pto_db/2017/11/20171114092528_1150866_700_526.PNG",
+  "imageStatus": "ok"
  },
  {
   "value": "스티브잡스",
-  "url": "https://w.namu.la/s/ec318a139d61da958a87188674e99d630ef9f6c1d462a5e5bf0cb54e44a4f62b2f0543366c692327d21d216959029c1cb69b77907d85e62af009930381d15d2281695c48c33b28032d0f4cfd0f20a090"
+  "url": "https://w.namu.la/s/ec318a139d61da958a87188674e99d630ef9f6c1d462a5e5bf0cb54e44a4f62b2f0543366c692327d21d216959029c1cb69b77907d85e62af009930381d15d2281695c48c33b28032d0f4cfd0f20a090",
+  "imageStatus": "unknown"
  },
  {
   "value": "이건희",
-  "url": "https://www.pennmike.com/news/photo/202201/51058_69740_3542.jpg"
+  "url": "https://www.pennmike.com/news/photo/202201/51058_69740_3542.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "정주영",
-  "url": "https://images.chosun.com/resizer/V6bdcIuNb7v-lNqBpPLsfE7ORE4=/464x0/smart/cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/DL2OV7U5SZBP5OD57KOHVNPMZE.jpg"
+  "url": "https://images.chosun.com/resizer/V6bdcIuNb7v-lNqBpPLsfE7ORE4=/464x0/smart/cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/DL2OV7U5SZBP5OD57KOHVNPMZE.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "세종대왕",
-  "url": "https://post-phinf.pstatic.net/MjAxODEwMzFfMjk1/MDAxNTQwOTk3MDQ0MDQw.NczfOsj-liQ205T-RV7DSjUwZoHvYMve0iIDOtdxRjsg.TEnoUspbYtm9dUYUVPFrKBGD0KfzlhYOSPngTKBstTsg.JPEG/%EC%84%B8%EC%A2%85.jpg?type=w1200"
+  "url": "https://post-phinf.pstatic.net/MjAxODEwMzFfMjk1/MDAxNTQwOTk3MDQ0MDQw.NczfOsj-liQ205T-RV7DSjUwZoHvYMve0iIDOtdxRjsg.TEnoUspbYtm9dUYUVPFrKBGD0KfzlhYOSPngTKBstTsg.JPEG/%EC%84%B8%EC%A2%85.jpg?type=w1200",
+  "imageStatus": "unknown"
  },
  {
   "value": "이순신장군",
-  "url": "https://cphoto.asiae.co.kr/listimglink/6/2019100115493093127_1569912571.jpg"
+  "url": "https://cphoto.asiae.co.kr/listimglink/6/2019100115493093127_1569912571.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "유관순",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Ryu_Gwan-sun.jpg"
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Ryu_Gwan-sun.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "김구",
-  "url": "https://mblogthumb-phinf.pstatic.net/MjAyMDAyMjFfMTYw/MDAxNTgyMjg0MjMyMzgz.KUnpV4MAr7SfFBBf_pUSW67-scYS7zVSixfqjtnfiCAg.cksvzR4x5AgHB0XnOb6PPokTaoJZyY9wFOU2fsHph3Qg.JPEG.joonho1202/201812120028195655_t.jpg?type=w800"
+  "url": "https://mblogthumb-phinf.pstatic.net/MjAyMDAyMjFfMTYw/MDAxNTgyMjg0MjMyMzgz.KUnpV4MAr7SfFBBf_pUSW67-scYS7zVSixfqjtnfiCAg.cksvzR4x5AgHB0XnOb6PPokTaoJZyY9wFOU2fsHph3Qg.JPEG.joonho1202/201812120028195655_t.jpg?type=w800",
+  "imageStatus": "ok"
  },
  {
   "value": "윤봉길",
-  "url": "https://cdn.eroun.net/news/photo/201904/5418_20204_2153.jpg"
+  "url": "https://cdn.eroun.net/news/photo/201904/5418_20204_2153.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "안중근",
-  "url": "http://cdn.dynews.co.kr/news/photo/202102/617795_211873_490.jpg"
+  "url": "http://cdn.dynews.co.kr/news/photo/202102/617795_211873_490.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "아인슈타인",
-  "url": "https://w.namu.la/s/4f4d123f20794eae16b55ed1dd1b75c30e2df6915a5fdab7c5d36c95961f363867245a19d7fde8f0edfc1a03acbec60671547ee63d75c7c2128c9d3bccbed851251f3da7c7037c00a1a6cd22ba11c9127d6282bfa872fe6788e49eef442b8f3af6f2584d08a642518d0f35737f9c78d8"
+  "url": "https://w.namu.la/s/4f4d123f20794eae16b55ed1dd1b75c30e2df6915a5fdab7c5d36c95961f363867245a19d7fde8f0edfc1a03acbec60671547ee63d75c7c2128c9d3bccbed851251f3da7c7037c00a1a6cd22ba11c9127d6282bfa872fe6788e49eef442b8f3af6f2584d08a642518d0f35737f9c78d8",
+  "imageStatus": "unknown"
  },
  {
   "value": "베토벤",
-  "url": "https://img.khan.co.kr/news/2020/09/04/2020090401000619800044881.jpg"
+  "url": "https://img.khan.co.kr/news/2020/09/04/2020090401000619800044881.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "바흐",
-  "url": "https://blog.kakaocdn.net/dn/WPc00/btq6htviM3c/kzKAo5CSz2ApBnKx9hWkUK/img.png"
+  "url": "https://blog.kakaocdn.net/dn/WPc00/btq6htviM3c/kzKAo5CSz2ApBnKx9hWkUK/img.png",
+  "imageStatus": "dead"
  },
  {
   "value": "빈센트 반 고흐",
-  "url": "https://mblogthumb-phinf.pstatic.net/20150821_188/iamundine_1440125509107btCxr_JPEG/Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_%281%29.jpg?type=w2"
+  "url": "https://mblogthumb-phinf.pstatic.net/20150821_188/iamundine_1440125509107btCxr_JPEG/Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_%281%29.jpg?type=w2",
+  "imageStatus": "ok"
  },
  {
   "value": "모나리자",
-  "url": "https://www.junggi.co.kr/data/article/20201211/5fd2d17fe07ad.jpg"
+  "url": "https://www.junggi.co.kr/data/article/20201211/5fd2d17fe07ad.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "에단 호크",
-  "url": "http://image.cine21.com/resize/IMGDB/still/2001/0702/large/171047_45[W578-].jpg"
+  "url": "https://image.cine21.com/resize/IMGDB/still/2001/0702/large/171047_45[W578-].jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "쿠사마 야요이",
-  "url": "https://knun.net/data/photos/20131040/art_1380666180.jpg"
+  "url": "https://knun.net/data/photos/20131040/art_1380666180.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "엔디워홀",
-  "url": "https://d39q7aik4bbc0b.cloudfront.net/media/artist/image/web/%EC%95%A4%EB%94%94%EC%9B%8C%ED%99%80.jpg"
+  "url": "https://d39q7aik4bbc0b.cloudfront.net/media/artist/image/web/%EC%95%A4%EB%94%94%EC%9B%8C%ED%99%80.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "도자캣",
-  "url": "http://res.heraldm.com/content/image/2021/04/09/20210409000096_0.jpg"
+  "url": "https://res.heraldm.com/content/image/2021/04/09/20210409000096_0.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "핑크스웨츠",
-  "url": "https://img.mbn.co.kr/filewww/news/other/2022/02/10/200020202260.jpg"
+  "url": "https://img.mbn.co.kr/filewww/news/other/2022/02/10/200020202260.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "살바도르 달리",
-  "url": "https://file.mk.co.kr/mkde/N0/2020/04/20200429_4472242_1588138725.jpeg"
+  "url": "https://file.mk.co.kr/mkde/N0/2020/04/20200429_4472242_1588138725.jpeg",
+  "imageStatus": "ok"
  },
  {
   "value": "프리다 칼로",
-  "url": "https://file.mk.co.kr/meet/neds/2019/01/image_readtop_2019_4277_15464628633590223.jpeg"
+  "url": "https://file.mk.co.kr/meet/neds/2019/01/image_readtop_2019_4277_15464628633590223.jpeg",
+  "imageStatus": "ok"
  },
  {
   "value": "간디",
-  "url": "https://ichef.bbci.co.uk/news/640/cpsprodpb/16C0E/production/_109089139_928b0174-4b3f-48ff-8366-d118afa1ed56.jpg"
+  "url": "https://ichef.bbci.co.uk/news/640/cpsprodpb/16C0E/production/_109089139_928b0174-4b3f-48ff-8366-d118afa1ed56.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "마틴 루터 킹",
-  "url": "https://t1.daumcdn.net/cfile/tistory/1478B03F4F329F0429"
+  "url": "https://t1.daumcdn.net/cfile/tistory/1478B03F4F329F0429",
+  "imageStatus": "dead"
  },
  {
   "value": "체 게바라",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/CheHigh.jpg/800px-CheHigh.jpg"
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/CheHigh.jpg/800px-CheHigh.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "레오나르도 디카프리오",
-  "url": "http://file3.instiz.net/data/file3/2021/12/28/5/6/c/56cc2ccee8312a79c986c3af2385b423.jpg"
+  "url": "http://file3.instiz.net/data/file3/2021/12/28/5/6/c/56cc2ccee8312a79c986c3af2385b423.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "마돈나",
-  "url": "https://blog.kakaocdn.net/dn/dLf9dZ/btrvWGjVMrV/GVQ8AkDJm8nrArEyrbAf5K/img.jpg"
+  "url": "https://blog.kakaocdn.net/dn/dLf9dZ/btrvWGjVMrV/GVQ8AkDJm8nrArEyrbAf5K/img.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "마이클 잭슨",
-  "url": "https://image.kmib.co.kr/online_image/2019/0311/611315110013133168_1.jpg"
+  "url": "https://image.kmib.co.kr/online_image/2019/0311/611315110013133168_1.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "프레디 머큐리",
-  "url": "https://t1.daumcdn.net/cfile/tistory/994C0A365BE5604520"
+  "url": "https://t1.daumcdn.net/cfile/tistory/994C0A365BE5604520",
+  "imageStatus": "dead"
  },
  {
   "value": "마릴린 먼로",
-  "url": "http://mimg.segye.com/content/image/2015/04/17/20150417002357_0.jpg"
+  "url": "http://mimg.segye.com/content/image/2015/04/17/20150417002357_0.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "김희철",
-  "url": "https://www.sisajournal.com/news/photo/202008/203541_109325_1612.jpg"
+  "url": "https://www.sisajournal.com/news/photo/202008/203541_109325_1612.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "나훈이",
-  "url": "https://file.mk.co.kr/meet/neds/2021/07/image_readtop_2021_691570_16266547714721093.jpg"
+  "url": "https://file.mk.co.kr/meet/neds/2021/07/image_readtop_2021_691570_16266547714721093.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "태진아",
-  "url": "https://cdn.gukjenews.com/news/photo/202005/1285485_1069415_5025.jpg"
+  "url": "https://cdn.gukjenews.com/news/photo/202005/1285485_1069415_5025.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "설운도",
-  "url": "https://cdn.mhns.co.kr/news/photo/201911/334387_441427_558.jpg"
+  "url": "https://cdn.mhns.co.kr/news/photo/201911/334387_441427_558.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "김구라",
-  "url": "https://img4.yna.co.kr/etc/inner/KR/2020/04/02/AKR20200402161700005_01_i_P4.jpg"
+  "url": "https://img4.yna.co.kr/etc/inner/KR/2020/04/02/AKR20200402161700005_01_i_P4.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "윤종신",
-  "url": "https://img.insight.co.kr/static/2019/06/15/700/wv61i28vh4590peh5147.jpg"
+  "url": "https://img.insight.co.kr/static/2019/06/15/700/wv61i28vh4590peh5147.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "김국진",
-  "url": "https://spnimage.edaily.co.kr/images/Photo/files/NP/S/2018/02/PS18020600011.jpg"
+  "url": "https://spnimage.edaily.co.kr/images/Photo/files/NP/S/2018/02/PS18020600011.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "주호민",
-  "url": "https://ww.namu.la/s/5d135b845899618b2c8f425ec2cd41a9060c725174b18c100b473dbc0a45f6e35d5672d4fae20fb5765097b5a2e9ed674fd9cef6ccef294af6161a2b54f7e41e520f32013de1b6abb6d9010932da1c7c"
+  "url": "https://ww.namu.la/s/5d135b845899618b2c8f425ec2cd41a9060c725174b18c100b473dbc0a45f6e35d5672d4fae20fb5765097b5a2e9ed674fd9cef6ccef294af6161a2b54f7e41e520f32013de1b6abb6d9010932da1c7c",
+  "imageStatus": "unknown"
  },
  {
   "value": "이말년",
-  "url": "https://dimg.donga.com/wps/SPORTS/IMAGE/2021/08/02/108318533.1.jpg"
+  "url": "https://dimg.donga.com/wps/SPORTS/IMAGE/2021/08/02/108318533.1.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "법정스님",
-  "url": "http://newsprime.co.kr/data/photos/cdn/20200311/art_496622_1583850874.jpg"
+  "url": "https://newsprime.co.kr/data/photos/cdn/20200311/art_496622_1583850874.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "홍석천",
-  "url": "https://img.hankyung.com/photo/202111/01.28038530.1.jpg"
+  "url": "https://img.hankyung.com/photo/202111/01.28038530.1.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "김민경",
-  "url": "http://pds.joongang.co.kr/news/component/htmlphoto_mmdata/201908/09/dc654252-0a58-436b-83d5-71f313b8cc2c.jpg"
+  "url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/201908/09/dc654252-0a58-436b-83d5-71f313b8cc2c.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "강민경",
-  "url": "https://img.sbs.co.kr/newimg/news/20190227/201287118_1280.jpg"
+  "url": "https://img.sbs.co.kr/newimg/news/20190227/201287118_1280.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "준호",
-  "url": "https://www.smlounge.co.kr/upload/woman/article/202202/thumb/50159-479010-sampleM.jpg"
+  "url": "https://www.smlounge.co.kr/upload/woman/article/202202/thumb/50159-479010-sampleM.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "제니",
-  "url": "https://img.hankyung.com/photo/202112/BF.28203953.1.jpg"
+  "url": "https://img.hankyung.com/photo/202112/BF.28203953.1.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "한선화",
-  "url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202112/04/1712f130-5d11-44c0-b122-347369b0c869.jpg"
+  "url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202112/04/1712f130-5d11-44c0-b122-347369b0c869.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "박인환",
-  "url": "https://w.namu.la/s/67705ef0bc54e87170733547a550b98d663a16a524e52443965d9fed06c64d7f4af2dd03c28acfc06a17920d4e3df77eedd5e1edc418a9193875231febf97502032666bebbf06db9c79bf24ecad3ec05249ab3142e47955fcbb6b331aefaabbe"
+  "url": "https://w.namu.la/s/67705ef0bc54e87170733547a550b98d663a16a524e52443965d9fed06c64d7f4af2dd03c28acfc06a17920d4e3df77eedd5e1edc418a9193875231febf97502032666bebbf06db9c79bf24ecad3ec05249ab3142e47955fcbb6b331aefaabbe",
+  "imageStatus": "unknown"
  },
  {
   "value": "장사익",
-  "url": "https://cdn.imweb.me/upload/S20170706595ddc34073a1/5a7c0a6169791.jpg"
+  "url": "https://cdn.imweb.me/upload/S20170706595ddc34073a1/5a7c0a6169791.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "김덕수",
-  "url": "https://image.edaily.co.kr/images/Photo/files/NP/S/2018/09/PS18092700020.jpg"
+  "url": "https://image.edaily.co.kr/images/Photo/files/NP/S/2018/09/PS18092700020.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "엄홍길",
-  "url": "https://news.imaeil.com/photos/2014/04/11/2014041107304364777_l.jpg"
+  "url": "https://news.imaeil.com/photos/2014/04/11/2014041107304364777_l.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "가인",
-  "url": "https://img.hankyung.com/photo/202106/03.13351857.1.jpg"
+  "url": "https://img.hankyung.com/photo/202106/03.13351857.1.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "별",
-  "url": "https://photo.jtbc.joins.com/news/2018/11/16/20181116162213907.jpg"
+  "url": "https://photo.jtbc.joins.com/news/2018/11/16/20181116162213907.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "선우용녀",
-  "url": "http://cdnimage.dailian.co.kr/news/201510/news_1445598717_534684_m_1.jpg"
+  "url": "https://cdnimage.dailian.co.kr/news/201510/news_1445598717_534684_m_1.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "강부자",
-  "url": "https://t1.daumcdn.net/cfile/tistory/99CC07365EE7510A30"
+  "url": "https://t1.daumcdn.net/cfile/tistory/99CC07365EE7510A30",
+  "imageStatus": "dead"
  },
  {
   "value": "양희은",
-  "url": "https://img.sbs.co.kr/newimg/news/20180913/201227849_1280.jpg"
+  "url": "https://img.sbs.co.kr/newimg/news/20180913/201227849_1280.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "천호진",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Chun_Ho-jin.2019.jpg"
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Chun_Ho-jin.2019.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "김혜숙",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Kim_Hae-sook_in_March_2019.png"
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Kim_Hae-sook_in_March_2019.png",
+  "imageStatus": "ok"
  },
  {
   "value": "김갑수 배우",
-  "url": "http://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2017/10/19/artADJXliCAJ636440022930554894.JPG"
+  "url": "https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2017/10/19/artADJXliCAJ636440022930554894.JPG",
+  "imageStatus": "ok"
  },
  {
   "value": "서현진",
-  "url": "https://t1.daumcdn.net/cfile/tistory/9989263359D7927928"
+  "url": "https://t1.daumcdn.net/cfile/tistory/9989263359D7927928",
+  "imageStatus": "dead"
  },
  {
   "value": "이서진",
-  "url": "https://img0.yna.co.kr/etc/inner/KR/2016/05/04/AKR20160504057400033_01_i_P4.jpg"
+  "url": "https://img0.yna.co.kr/etc/inner/KR/2016/05/04/AKR20160504057400033_01_i_P4.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "마이클 조던",
-  "url": "https://mblogthumb-phinf.pstatic.net/MjAxODAzMDNfMTIw/MDAxNTIwMDg1NzkyOTYy.MIbBg0K2ACwV0n6gGRm9ettGlwhzH2JLzOjau-LOQPAg.NFJflD9Ev_ExF4bYTP7kb0B1xPhpbGZmQpTL4u4_YuYg.JPEG.harden4882/75-Motivational-Michael-Jordan-Quotes.jpg?type=w800"
+  "url": "https://mblogthumb-phinf.pstatic.net/MjAxODAzMDNfMTIw/MDAxNTIwMDg1NzkyOTYy.MIbBg0K2ACwV0n6gGRm9ettGlwhzH2JLzOjau-LOQPAg.NFJflD9Ev_ExF4bYTP7kb0B1xPhpbGZmQpTL4u4_YuYg.JPEG.harden4882/75-Motivational-Michael-Jordan-Quotes.jpg?type=w800",
+  "imageStatus": "ok"
  },
  {
   "value": "르브론 제임스",
-  "url": "https://img.seoul.co.kr/img/upload/2021/09/22/SSI_20210922152146_O2.png"
+  "url": "https://img.seoul.co.kr/img/upload/2021/09/22/SSI_20210922152146_O2.png",
+  "imageStatus": "ok"
  },
  {
   "value": "타이거 우즈",
-  "url": "https://www.motorgraph.com/news/photo/202102/27215_86445_5333.jpg"
+  "url": "https://www.motorgraph.com/news/photo/202102/27215_86445_5333.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "옹박",
-  "url": "https://t1.daumcdn.net/cfile/blog/252F744D55306D0929"
+  "url": "https://t1.daumcdn.net/cfile/blog/252F744D55306D0929",
+  "imageStatus": "dead"
  },
  {
   "value": "주성치",
-  "url": "https://w.namu.la/s/2868d87c91108cacdc8ddd0b6895f6b22782c5666ab937d5ad4b87c098fb52a224df78c26be969c1c3e017444c3ddc3cfc2ebae41c52cf04f3fd3b82611f5c185b55dd1b13520a0d5e81dee12bb99e2f3f85a34f136a62d2720109280e0b1322"
+  "url": "https://w.namu.la/s/2868d87c91108cacdc8ddd0b6895f6b22782c5666ab937d5ad4b87c098fb52a224df78c26be969c1c3e017444c3ddc3cfc2ebae41c52cf04f3fd3b82611f5c185b55dd1b13520a0d5e81dee12bb99e2f3f85a34f136a62d2720109280e0b1322",
+  "imageStatus": "unknown"
  },
  {
   "value": "김수현",
-  "url": "https://w.namu.la/s/0bbb34dc38bf1c90e853708665626fef49f9ef140b711ecf50ee533c1d16dcf735f9fc65d6dec1de4704006408b017f0223c9990674779e92d889e777dcae2d26653de74369182e9e939760c56e97acac027f9476eb1d038b0c9171fa9fc4bf7"
+  "url": "https://w.namu.la/s/0bbb34dc38bf1c90e853708665626fef49f9ef140b711ecf50ee533c1d16dcf735f9fc65d6dec1de4704006408b017f0223c9990674779e92d889e777dcae2d26653de74369182e9e939760c56e97acac027f9476eb1d038b0c9171fa9fc4bf7",
+  "imageStatus": "unknown"
  },
  {
   "value": "박지선교수님",
-  "url": "https://img.allurekorea.com/allure/2019/07/style_5d359ec660b3f.jpg"
+  "url": "https://img.allurekorea.com/allure/2019/07/style_5d359ec660b3f.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "진선규",
-  "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2017/12/06/87599738.1.jpg"
+  "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2017/12/06/87599738.1.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "권일용 프로파일러",
-  "url": "https://gnews.gg.go.kr/OP_UPDATA/UP_DATA/_FILEZ/202107/2021071308570566475118.jpg"
+  "url": "https://gnews.gg.go.kr/OP_UPDATA/UP_DATA/_FILEZ/202107/2021071308570566475118.jpg",
+  "imageStatus": "unknown"
  },
  {
   "value": "김태호",
-  "url": "https://www.ilyosisa.co.kr/data/photos/20210936/art_16309954610564_eef220.jpg"
+  "url": "https://www.ilyosisa.co.kr/data/photos/20210936/art_16309954610564_eef220.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "씨엘",
-  "url": "https://images.chosun.com/resizer/6j5dkvKwo9xWc9ZAR7Q7D5E6nk4=/530x671/smart/cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/DHFD6BOXVAOXJUIXRSAYFHGRWI.jpg"
+  "url": "https://images.chosun.com/resizer/6j5dkvKwo9xWc9ZAR7Q7D5E6nk4=/530x671/smart/cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/DHFD6BOXVAOXJUIXRSAYFHGRWI.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "크리스탈",
-  "url": "https://mblogthumb-phinf.pstatic.net/20150623_185/gayoung0205_1434987609017D8qJk_JPEG/%BF%A1%C7%C1%BF%A2%BD%BA_%C5%A9%B8%AE%BD%BA%C5%BB_%BF%C0%BA%B8%C0%CC_%C8%AD%BA%B8_%B0%ED%C8%AD%C1%FA_2015_06_07_%C7%D5%BA%BB_-4.jpg?type=w2"
+  "url": "https://mblogthumb-phinf.pstatic.net/20150623_185/gayoung0205_1434987609017D8qJk_JPEG/%BF%A1%C7%C1%BF%A2%BD%BA_%C5%A9%B8%AE%BD%BA%C5%BB_%BF%C0%BA%B8%C0%CC_%C8%AD%BA%B8_%B0%ED%C8%AD%C1%FA_2015_06_07_%C7%D5%BA%BB_-4.jpg?type=w2",
+  "imageStatus": "ok"
  },
  {
   "value": "신세경",
-  "url": "http://www.pharmnews.com/news/photo/202205/204217_74124_656.jpg"
+  "url": "http://www.pharmnews.com/news/photo/202205/204217_74124_656.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "리정",
-  "url": "https://w.namu.la/s/72890009d41b969f54bf2040adac0075930a021d0ae578ce841764c9b03b2193c188364a63af1fc9ceca7cec714b1f0a0b47215cc7a07fea1197a87cd0c526a37a8faede75a54494e04e15df8a0de331f4c602fbb3fa25f7df4a346aa8c1ea41"
+  "url": "https://w.namu.la/s/72890009d41b969f54bf2040adac0075930a021d0ae578ce841764c9b03b2193c188364a63af1fc9ceca7cec714b1f0a0b47215cc7a07fea1197a87cd0c526a37a8faede75a54494e04e15df8a0de331f4c602fbb3fa25f7df4a346aa8c1ea41",
+  "imageStatus": "unknown"
  },
  {
   "value": "혁오",
-  "url": "https://img.sbs.co.kr/newsnet/etv/upload/2018/05/31/30000603482_1280.jpg"
+  "url": "https://img.sbs.co.kr/newsnet/etv/upload/2018/05/31/30000603482_1280.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "이진욱",
-  "url": "https://mblogthumb-phinf.pstatic.net/MjAxOTA1MjlfMjA1/MDAxNTU5MTAzNDYyODgx.NIMQpfvjRzINKxEn4tdW39MVJRvUZKbO3U9fr8S7KAAg.VC-2fgIOlzEFC8cm52YGl_eCspWZeQHQ2LN14zqs5ZQg.JPEG.pola0216/%EC%9D%B4%EC%A7%84%EC%9A%B1%EB%82%A8%EC%B9%9C%EC%A7%A404.jpg?type=w800"
+  "url": "https://mblogthumb-phinf.pstatic.net/MjAxOTA1MjlfMjA1/MDAxNTU5MTAzNDYyODgx.NIMQpfvjRzINKxEn4tdW39MVJRvUZKbO3U9fr8S7KAAg.VC-2fgIOlzEFC8cm52YGl_eCspWZeQHQ2LN14zqs5ZQg.JPEG.pola0216/%EC%9D%B4%EC%A7%84%EC%9A%B1%EB%82%A8%EC%B9%9C%EC%A7%A404.jpg?type=w800",
+  "imageStatus": "dead"
  },
  {
   "value": "이경규",
-  "url": "https://pbs.twimg.com/media/E9rNPvJVoAANZZF.jpg"
+  "url": "https://pbs.twimg.com/media/E9rNPvJVoAANZZF.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "최불암",
-  "url": "https://img.sbs.co.kr/newimg/news/20211020/201601910_1280.jpg"
+  "url": "https://img.sbs.co.kr/newimg/news/20211020/201601910_1280.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "조니뎁",
-  "url": "http://www.futurekorea.co.kr/news/photo/201506/27911_18694_123.JPG"
+  "url": "http://www.futurekorea.co.kr/news/photo/201506/27911_18694_123.JPG",
+  "imageStatus": "dead"
  },
  {
   "value": "김유정",
-  "url": "https://blog.kakaocdn.net/dn/QwLTC/btrb8fTyHRi/vn13e2Kd2C3JSBChAwqxrK/img.jpg"
+  "url": "https://blog.kakaocdn.net/dn/QwLTC/btrb8fTyHRi/vn13e2Kd2C3JSBChAwqxrK/img.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "선미",
-  "url": "https://img.marieclairekorea.com/2022/02/mck_6214a60c91cbd.jpg"
+  "url": "https://img.marieclairekorea.com/2022/02/mck_6214a60c91cbd.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "현아",
-  "url": "https://img.hankyung.com/photo/202101/AKR20210128194000005_01_i_P4.jpg"
+  "url": "https://img.hankyung.com/photo/202101/AKR20210128194000005_01_i_P4.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "던",
-  "url": "https://img0.yna.co.kr/photo/yna/YH/2019/11/05/PYH2019110516880001300_P4.jpg"
+  "url": "https://img0.yna.co.kr/photo/yna/YH/2019/11/05/PYH2019110516880001300_P4.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "최시원",
-  "url": "https://dispatch.cdnser.be/wp-content/uploads/2017/02/d3949708b305255055c4d626d0388bcd.jpg"
+  "url": "https://dispatch.cdnser.be/wp-content/uploads/2017/02/d3949708b305255055c4d626d0388bcd.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "호날두",
-  "url": "https://images.chosun.com/resizer/3JLV9orE_fEc0tPgrhwzx5IBW1U=/616x0/smart/cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/FTAMI4GGMWCHB36ELYZUMOYXI4.jpg"
+  "url": "https://images.chosun.com/resizer/3JLV9orE_fEc0tPgrhwzx5IBW1U=/616x0/smart/cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/FTAMI4GGMWCHB36ELYZUMOYXI4.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "베컴",
-  "url": "https://imgnn.seoul.co.kr/img/upload/2015/03/17/SSI_20150317175358_V.jpg"
+  "url": "https://imgnn.seoul.co.kr/img/upload/2015/03/17/SSI_20150317175358_V.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "기무라 타쿠야",
-  "url": "https://t1.daumcdn.net/blogfile/fs12/10_blog_2008_06_22_00_41_485d21240e24f?x-content-disposition=inline&filename=%EA%B8%B0%EB%AC%B4%EB%9D%BC04.jpg"
+  "url": "https://t1.daumcdn.net/blogfile/fs12/10_blog_2008_06_22_00_41_485d21240e24f?x-content-disposition=inline&filename=%EA%B8%B0%EB%AC%B4%EB%9D%BC04.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "오다기리 죠",
-  "url": "https://img.hani.co.kr/imgdb/resize/2016/1201/00500524_20161201.JPG"
+  "url": "https://img.hani.co.kr/imgdb/resize/2016/1201/00500524_20161201.JPG",
+  "imageStatus": "ok"
  },
  {
   "value": "스칼렛 요한슨",
-  "url": "https://image.cine21.com/resize/cine21/person/2018/0706/16_07_53__5b3f1549238b4.jpg"
+  "url": "https://image.cine21.com/resize/cine21/person/2018/0706/16_07_53__5b3f1549238b4.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "올란도 블룸",
-  "url": "http://img.insight.co.kr/static/2018/08/14/700/5t78o8nf8zyj4accks10.jpg"
+  "url": "https://img.insight.co.kr/static/2018/08/14/700/5t78o8nf8zyj4accks10.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "크리스토퍼",
-  "url": "https://mblogthumb-phinf.pstatic.net/MjAyMDA5MDlfNDMg/MDAxNTk5NjQ3MzczODIy.vsQD0eKgiYExx14nx18QyF_sHJ_ePxancNEw8GM7CEog.u2OcM_bD8vLKfjdRp6TJy0SK_kcPubrTYDIyJwW8dEgg.JPEG.all_d2020/output_1091728725.jpg"
+  "url": "https://mblogthumb-phinf.pstatic.net/MjAyMDA5MDlfNDMg/MDAxNTk5NjQ3MzczODIy.vsQD0eKgiYExx14nx18QyF_sHJ_ePxancNEw8GM7CEog.u2OcM_bD8vLKfjdRp6TJy0SK_kcPubrTYDIyJwW8dEgg.JPEG.all_d2020/output_1091728725.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "미란다 커",
-  "url": "https://t1.daumcdn.net/cfile/tistory/246F763D57AD627730"
+  "url": "https://t1.daumcdn.net/cfile/tistory/246F763D57AD627730",
+  "imageStatus": "dead"
  },
  {
   "value": "잭 스페로우",
-  "url": "https://img.insight.co.kr/static/2018/10/26/700/j6310x1s9n130gw757rv.jpg"
+  "url": "https://img.insight.co.kr/static/2018/10/26/700/j6310x1s9n130gw757rv.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "레이디 가가",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Lady_Gaga_SAG_2019.jpg/534px-Lady_Gaga_SAG_2019.jpg?20190617233925"
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Lady_Gaga_SAG_2019.jpg/534px-Lady_Gaga_SAG_2019.jpg?20190617233925",
+  "imageStatus": "dead"
  },
  {
   "value": "빌리 아일리시",
-  "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2020/01/28/99415644.1.jpg"
+  "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2020/01/28/99415644.1.jpg",
+  "imageStatus": "ok"
  },
  {
   "value": "맷 데이먼",
-  "url": "https://mblogthumb-phinf.pstatic.net/20160801_121/xo__x_o_1470053908540yN3Yk_JPEG/15.jpg"
+  "url": "https://mblogthumb-phinf.pstatic.net/20160801_121/xo__x_o_1470053908540yN3Yk_JPEG/15.jpg",
+  "imageStatus": "dead"
  },
  {
   "value": "주드로",
-  "url": "https://t1.daumcdn.net/cfile/tistory/246F5045576E4F3025"
+  "url": "https://t1.daumcdn.net/cfile/tistory/246F5045576E4F3025",
+  "imageStatus": "dead"
  },
  {
   "value": "에단호크",
-  "url": "https://img1.daumcdn.net/thumb/C408x596/?fname=http%3A%2F%2Ft1.daumcdn.net%2Fmovie%2F6300ee95993adef47f737c00f7e7e8367ef7c99c"
+  "url": "https://img1.daumcdn.net/thumb/C408x596/?fname=http%3A%2F%2Ft1.daumcdn.net%2Fmovie%2F6300ee95993adef47f737c00f7e7e8367ef7c99c",
+  "imageStatus": "ok"
  },
  {
   "value": "새뮤얼 엘 잭슨",
-  "url": "https://img.huffingtonpost.com/asset/5c3eb6722400009d009f9f11.jpeg?ops=scalefit_630_noupscale"
+  "url": "https://img.huffingtonpost.com/asset/5c3eb6722400009d009f9f11.jpeg?ops=scalefit_630_noupscale",
+  "imageStatus": "ok"
  }
 ]

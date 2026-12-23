@@ -26,7 +26,7 @@ function walk(dir, out = []) {
   return out;
 }
 const allFiles = walk('.');
-const textExt = /\.(astro|vue|ts|js|mjs|cjs|json|md|yml|yaml|html|css|txt|svg|py)$/i;
+const textExt = /\.(astro|vue|ts|js|mjs|cjs|json|webmanifest|md|yml|yaml|html|css|txt|svg|py)$/i;
 const textFiles = allFiles.filter((f) => textExt.test(f) && !f.endsWith('package-lock.json'));
 
 // ---------- 1. 데이터 검증 ----------
@@ -105,6 +105,23 @@ ok(`데이터 파일 ${dataFiles.length}개, 오디오 항목 ${audioTotal}개 �
 const gameApp = fs.readFileSync('src/components/GameApp.vue', 'utf8');
 if (/status === 'ok'/.test(gameApp)) ok('게임이 status=ok 항목만 출제함');
 else fail('게임 코드에서 status 필터를 찾지 못함');
+if (/imageStatus === 'ok'/.test(gameApp)) ok('게임이 imageStatus=ok 이미지만 출제함');
+else fail('게임 코드에서 imageStatus 필터를 찾지 못함');
+
+// PWA 구성 확인
+try {
+  const manifest = JSON.parse(fs.readFileSync('public/manifest.webmanifest', 'utf8'));
+  const sizes = (manifest.icons || []).map((i) => i.sizes);
+  if (manifest.name && manifest.display === 'standalone' && sizes.includes('192x192') && sizes.includes('512x512'))
+    ok('PWA manifest (이름/standalone/아이콘 192·512)');
+  else fail('PWA manifest 항목 누락');
+  for (const icon of manifest.icons || []) {
+    if (!fs.existsSync('public/' + icon.src)) fail(`PWA 아이콘 파일 없음: ${icon.src}`);
+  }
+} catch { fail('PWA manifest를 읽을 수 없음'); }
+if (fs.existsSync('public/sw.js') && /CACHE_VERSION/.test(fs.readFileSync('public/sw.js', 'utf8')))
+  ok('서비스워커 존재 (캐시 버전 관리)');
+else fail('서비스워커(public/sw.js) 없음');
 
 // ---------- 2. 시크릿 스캔 ----------
 console.log('[시크릿]');
