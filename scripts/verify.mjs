@@ -208,7 +208,7 @@ if (!bigFiles) ok('2MB 초과 파일 없음');
 console.log('[외부 도메인]');
 const codeAllowlist = new Set([
   'www.youtube.com', 'www.youtube-nocookie.com', 'soundcloud.com', 'api.soundcloud.com',
-  'github.com', 'docs.astro.build', 'astro.build', 'catchmind-room.jobong212.workers.dev',
+  'github.com', 'docs.astro.build', 'astro.build', 'catchmind-room.jobong212.workers.dev', 'pagead2.googlesyndication.com',
 ]);
 const codeDomains = new Set();
 for (const f of textFiles.filter((f) => f.startsWith('src/'))) {
