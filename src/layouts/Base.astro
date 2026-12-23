@@ -104,10 +104,10 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
         color: var(--muted); font-size: 14px; border-top: 1px solid var(--border);
       }
       .offline-banner, .install-banner {
-        max-width: 760px; margin: 12px auto 0; padding: 10px 16px;
+        max-width: 720px; margin: 12px 20px 0; padding: 10px 16px;
         border: 1px solid var(--border); border-radius: 12px; background: var(--surface);
-        font-size: 14px;
-      }
+        font-size: 14px; }
+      @media (min-width: 800px) { .offline-banner, .install-banner { margin-left: auto; margin-right: auto; } }
       .install-banner button {
         margin-left: 8px; padding: 4px 12px; border-radius: 999px;
         border: 1px solid var(--border); background: var(--bg); color: var(--text); cursor: pointer;
