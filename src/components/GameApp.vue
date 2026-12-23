@@ -582,46 +582,45 @@ function nextReveal() {
 </template>
 
 <style scoped>
-.game-box {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 16px;
-  padding: 20px;
-  margin: 20px 0;
-}
+.game-box { padding: 0; margin: 20px 0; }
 .field { margin-bottom: 16px; }
 .field-label { display: block; font-weight: 700; margin-bottom: 8px; }
 .chip-row { display: flex; flex-wrap: wrap; gap: 8px; }
 .chip {
-  border: 1px solid var(--border);
-  background: var(--bg);
-  color: var(--text);
-  border-radius: 999px;
-  padding: 8px 14px;
-  font-size: 15px;
+  border: 1px solid transparent;
+  background: #f0f0f0;
+  color: #000;
+  border-radius: 20px;
+  min-height: 40px;
+  padding: 0 20px;
+  font-size: 1.05em;
+  font-weight: 700;
   cursor: pointer;
 }
 .chip:disabled { opacity: 0.4; cursor: default; }
 .nav-row { display: flex; justify-content: space-between; gap: 8px; margin: 4px 0 14px; }
-.chip.active { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 700; }
+.chip.active { background: #fff; border-color: #000; color: #000; }
 .primary {
-  background: var(--accent);
+  background: #000;
   color: #fff;
-  border: 0;
-  border-radius: 12px;
-  padding: 12px 20px;
-  font-size: 16px;
+  border: 1px solid transparent;
+  border-radius: 20px;
+  min-height: 40px;
+  padding: 0 20px;
+  font-size: 1.2em;
   font-weight: 700;
   cursor: pointer;
 }
 .primary:disabled { opacity: 0.6; }
 .ghost {
-  background: transparent;
-  color: var(--text);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 12px 18px;
-  font-size: 16px;
+  background: #f0f0f0;
+  color: #000;
+  border: 1px solid transparent;
+  border-radius: 20px;
+  min-height: 40px;
+  padding: 0 20px;
+  font-size: 1.2em;
+  font-weight: 700;
   cursor: pointer;
 }
 .btn-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
@@ -629,18 +628,18 @@ function nextReveal() {
   width: 90px; padding: 9px 12px; border: 1px solid var(--border);
   border-radius: 10px; background: var(--bg); color: var(--text); font-size: 16px;
 }
-.info { color: var(--muted); margin: 8px 0 14px; }
-.progress-wrap { height: 8px; background: var(--border); border-radius: 999px; overflow: hidden; }
+.info { color: var(--text); margin: 8px 0 4px; }
+.progress-wrap { display: none; }
 .progress { height: 100%; background: var(--accent); transition: width 0.25s; }
 .prompt { font-size: clamp(26px, 7vw, 42px); font-weight: 800; text-align: center; margin: 28px 0; word-break: keep-all; }
 .question-image { width: 100%; max-height: 420px; object-fit: contain; border-radius: 12px; background: #0002; }
-.controls { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+.controls { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; margin: 20px 0 12px; }
 .player-wrap { width: 100%; aspect-ratio: 16 / 9; margin-bottom: 10px; }
-.player-wrap :deep(iframe) { width: 100%; height: 100%; border: 0; border-radius: 12px; }
+.player-wrap :deep(iframe) { width: 100%; height: 100%; border: 0; }
 .video-cover {
   width: 100%; aspect-ratio: 16 / 9; margin-bottom: 10px;
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
-  background: var(--border); color: var(--text); border: 0; border-radius: 12px;
+  background: #f0f0f0; color: #000; border: 0; border-radius: 0;
   font-size: clamp(18px, 5vw, 26px); font-weight: 700; cursor: pointer;
 }
 .video-cover-num { font-size: clamp(40px, 12vw, 64px); font-weight: 800; }
