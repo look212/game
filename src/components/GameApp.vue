@@ -279,9 +279,14 @@ function stopAll() {
 }
 
 async function mark(correct: boolean) {
-  if (marked.value[index.value] !== undefined) return;
-  marked.value[index.value] = correct;
-  if (correct) score.value++;
+  const prevMark = marked.value[index.value];
+  if (prevMark === correct) {
+    // 같은 판정을 다시 누르면 다음 문제로만 넘어간다.
+  } else {
+    if (prevMark === true) score.value--;
+    marked.value[index.value] = correct;
+    if (correct) score.value++;
+  }
   if (index.value + 1 >= questions.value.length) {
     stopAll();
     phase.value = 'result';
@@ -293,6 +298,22 @@ async function mark(correct: boolean) {
     brokenImage.value = false;
   await nextTick();
   setupPlayers();
+}
+async function goToQuestion(nextIndex: number) {
+  if (nextIndex < 0 || nextIndex >= questions.value.length) return;
+  stopAll();
+  index.value = nextIndex;
+  revealed.value = marked.value[index.value] !== undefined;
+  brokenAudio.value = false;
+  brokenImage.value = false;
+  await nextTick();
+  setupPlayers();
+}
+function goPrev() {
+  goToQuestion(index.value - 1);
+}
+function goNext() {
+  goToQuestion(index.value + 1);
 }
 function skipBroken() {
   // 재생이 안 되는 문제는 점수에 넣지 않고 다음으로 넘긴다.
@@ -473,6 +494,17 @@ function nextReveal() {
       <p class="info">
         {{ subject?.label }} · {{ index + 1 }} / {{ questions.length }}문제 · 맞힌 개수 {{ score }}
       </p>
+      <div class="nav-row">
+        <button type="button" class="chip" :disabled="index === 0" @click="goPrev">← 이전 문제</button>
+        <button
+          type="button"
+          class="chip"
+          :disabled="index + 1 >= questions.length"
+          @click="goNext"
+        >
+          다음 문제 →
+        </button>
+      </div>
 
       <img
         v-if="current.image"
@@ -552,6 +584,8 @@ function nextReveal() {
   font-size: 15px;
   cursor: pointer;
 }
+.chip:disabled { opacity: 0.4; cursor: default; }
+.nav-row { display: flex; justify-content: space-between; gap: 8px; margin: 4px 0 14px; }
 .chip.active { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 700; }
 .primary {
   background: var(--accent);
@@ -584,7 +618,7 @@ function nextReveal() {
 .prompt { font-size: clamp(26px, 7vw, 42px); font-weight: 800; text-align: center; margin: 28px 0; word-break: keep-all; }
 .question-image { width: 100%; max-height: 420px; object-fit: contain; border-radius: 12px; background: #0002; }
 .controls { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
-.player-wrap { aspect-ratio: 16 / 9; margin-bottom: 10px; }
+.player-wrap { width: 100%; aspect-ratio: 16 / 9; margin-bottom: 10px; }
 .player-wrap :deep(iframe) { width: 100%; height: 100%; border: 0; border-radius: 12px; }
 .players-hidden { position: absolute; left: -9999px; width: 320px; height: 180px; overflow: hidden; }
 .answer { font-size: clamp(20px, 5.5vw, 28px); font-weight: 800; text-align: center; margin: 18px 0 6px; word-break: keep-all; }
