@@ -42,23 +42,31 @@ const revealShown = ref(false);
 const voted = ref<number | null>(null);
 
 // 빙고 상태
-const bingoCells = ref<number[]>([]);
-const bingoMarked = ref<boolean[]>([]);
+interface BingoBoard { cells: number[]; marked: boolean[] }
+const bingoBoards = ref<BingoBoard[]>([]);
+const bingoActive = ref(0);
+const bingoCalled = ref<number[]>([]);
+const bingoLast = ref<number | null>(null);
+const bingoSize = ref(5); // 칸 수 (3=3x3 ... 6=6x6)
 
 const current = computed(() => questions.value[index.value]);
 const progress = computed(() =>
   questions.value.length ? Math.round(((index.value + (phase.value === 'result' ? 1 : 0)) / questions.value.length) * 100) : 0,
 );
-const bingoLines = computed(() => {
-  const m = bingoMarked.value;
-  if (m.length !== 25) return 0;
+function countBingoLines(m: boolean[]): number {
+  const size = Math.round(Math.sqrt(m.length));
+  if (size * size !== m.length || size < 2) return 0;
   let lines = 0;
-  for (let r = 0; r < 5; r++) if ([0, 1, 2, 3, 4].every((c) => m[r * 5 + c])) lines++;
-  for (let c = 0; c < 5; c++) if ([0, 1, 2, 3, 4].every((r) => m[r * 5 + c])) lines++;
-  if ([0, 6, 12, 18, 24].every((i) => m[i])) lines++;
-  if ([4, 8, 12, 16, 20].every((i) => m[i])) lines++;
+  for (let r = 0; r < size; r++)
+    if (Array.from({ length: size }, (_, c) => r * size + c).every((i) => m[i])) lines++;
+  for (let c = 0; c < size; c++)
+    if (Array.from({ length: size }, (_, r) => r * size + c).every((i) => m[i])) lines++;
+  if (Array.from({ length: size }, (_, i) => i * size + i).every((i) => m[i])) lines++;
+  if (Array.from({ length: size }, (_, i) => i * size + (size - 1 - i)).every((i) => m[i])) lines++;
   return lines;
-});
+}
+const bingoBoard = computed(() => bingoBoards.value[bingoActive.value]);
+const bingoLines = computed(() => (bingoBoard.value ? countBingoLines(bingoBoard.value.marked) : 0));
 
 function shuffle<T>(arr: T[]): T[] {
   const a = [...arr];
@@ -164,8 +172,15 @@ async function start() {
   error.value = '';
   shareMsg.value = '';
   if (props.game.mode === 'bingo') {
-    bingoCells.value = shuffle(Array.from({ length: 25 }, (_, i) => i + 1));
-    bingoMarked.value = Array(25).fill(false);
+    const people = Math.min(8, Math.max(1, participants.value || 1));
+    const total = bingoSize.value * bingoSize.value;
+    bingoBoards.value = Array.from({ length: people }, () => ({
+      cells: shuffle(Array.from({ length: total }, (_, i) => i + 1)),
+      marked: Array(total).fill(false),
+    }));
+    bingoActive.value = 0;
+    bingoCalled.value = [];
+    bingoLast.value = null;
     phase.value = 'playing';
     return;
   }
@@ -334,6 +349,25 @@ function skipBroken() {
   nextTick().then(setupPlayers);
 }
 
+function drawBingoNumber() {
+  const remaining = Array.from({ length: bingoSize.value * bingoSize.value }, (_, i) => i + 1).filter(
+    (n) => !bingoCalled.value.includes(n),
+  );
+  if (!remaining.length) return;
+  const picked = remaining[Math.floor(Math.random() * remaining.length)];
+  bingoCalled.value = [...bingoCalled.value, picked];
+  bingoLast.value = picked;
+  // 뽑힌 숫자는 모든 사람 보드에 자동으로 표시된다.
+  bingoBoards.value.forEach((board) => {
+    const at = board.cells.indexOf(picked);
+    if (at >= 0) board.marked[at] = true;
+  });
+}
+function clearBingoMarks() {
+  bingoBoards.value.forEach((board) => board.marked.fill(false));
+  bingoCalled.value = [];
+  bingoLast.value = null;
+}
 async function share() {
   const text =
     phase.value === 'result'
@@ -416,6 +450,22 @@ function nextReveal() {
         <input id="participants" v-model.number="participants" type="number" min="3" max="12" class="num-input" />
       </div>
 
+      <div v-if="game.mode === 'bingo'" class="field">
+        <span class="field-label">참여 인원 (사람마다 다른 빙고판이 만들어져요)</span>
+        <div class="chip-row">
+          <button v-for="n in [1, 2, 3, 4, 5, 6, 7, 8]" :key="n" type="button" class="chip" :class="{ active: participants === n }" @click="participants = n">
+            {{ n }}명
+          </button>
+        </div>
+        <p class="info">각자 자기 휴대폰에서 1명으로 시작해도 되고, 한 휴대폰에서 인원수만큼 판을 만들어 돌려봐도 됩니다.</p>
+        <span class="field-label">칸 수</span>
+        <div class="chip-row">
+          <button v-for="n in [3, 4, 5, 6]" :key="n" type="button" class="chip" :class="{ active: bingoSize === n }" @click="bingoSize = n">
+            {{ n }}×{{ n }}
+          </button>
+        </div>
+      </div>
+
       <div v-if="game.mode === 'quiz' || game.mode === 'mix'" class="field">
         <span class="field-label">문제 수</span>
         <div class="chip-row">
@@ -431,22 +481,47 @@ function nextReveal() {
     </div>
 
     <!-- 빙고 -->
-    <div v-else-if="game.mode === 'bingo' && phase === 'playing'">
-      <p class="info">완성한 줄: <strong>{{ bingoLines }}줄</strong></p>
-      <div class="bingo-grid">
+    <div v-else-if="game.mode === 'bingo' && phase === 'playing' && bingoBoard">
+      <div v-if="bingoBoards.length > 1" class="chip-row bingo-people">
         <button
-          v-for="(n, i) in bingoCells"
+          v-for="(board, i) in bingoBoards"
+          :key="i"
+          type="button"
+          class="chip"
+          :class="{ active: bingoActive === i }"
+          @click="bingoActive = i"
+        >
+          {{ i + 1 }}번{{ countBingoLines(board.marked) ? ` · ${countBingoLines(board.marked)}줄` : '' }}
+        </button>
+      </div>
+      <p class="info">
+        {{ bingoBoards.length > 1 ? `${bingoActive + 1}번 판 · ` : '' }}완성한 줄:
+        <strong>{{ bingoLines }}줄</strong>
+        <span v-if="bingoLines > 0">🎉 빙고!</span>
+      </p>
+      <div class="bingo-grid" :style="{ gridTemplateColumns: `repeat(${bingoSize}, 1fr)` }">
+        <button
+          v-for="(n, i) in bingoBoard.cells"
           :key="i"
           type="button"
           class="bingo-cell"
-          :class="{ marked: bingoMarked[i] }"
-          @click="bingoMarked[i] = !bingoMarked[i]"
+          :class="{ marked: bingoBoard.marked[i], last: n === bingoLast }"
+          @click="bingoBoard.marked[i] = !bingoBoard.marked[i]"
         >
           {{ n }}
         </button>
       </div>
+      <div class="bingo-draw">
+        <button type="button" class="primary" :disabled="bingoCalled.length >= bingoSize * bingoSize" @click="drawBingoNumber">
+          숫자 뽑기
+        </button>
+        <span v-if="bingoLast" class="bingo-last">방금 뽑힌 숫자 <strong>{{ bingoLast }}</strong></span>
+      </div>
+      <p v-if="bingoCalled.length" class="info">나온 숫자: {{ bingoCalled.join(', ') }}</p>
       <div class="btn-row">
+        <button type="button" class="ghost" @click="clearBingoMarks">모든 숫자 선택 취소</button>
         <button type="button" class="primary" @click="start">새 판 만들기</button>
+        <button type="button" class="ghost" @click="phase = 'setup'">인원 바꾸기</button>
         <button type="button" class="ghost" @click="share">공유하기</button>
       </div>
       <p v-if="shareMsg" class="share-msg">{{ shareMsg }}</p>
@@ -655,10 +730,18 @@ function nextReveal() {
 }
 .cover span { font-size: 44px; font-weight: 800; }
 .role { font-size: 20px; font-weight: 700; text-align: center; margin: 28px 0; word-break: keep-all; }
-.bingo-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; max-width: 420px; margin: 0 auto; }
-.bingo-cell {
-  aspect-ratio: 1; font-size: 20px; font-weight: 700; border-radius: 12px;
-  border: 1px solid var(--border); background: var(--bg); color: var(--text); cursor: pointer;
+.bingo-people { margin-bottom: 12px; }
+.bingo-grid {
+  display: grid; 
+  width: 100%; max-width: 520px; margin: 0 auto;
+  border-top: 1px solid #ccc; border-left: 1px solid #ccc;
 }
-.bingo-cell.marked { background: var(--accent); color: #fff; }
+.bingo-cell {
+  aspect-ratio: 1; font-size: 20px; background: #fff; color: #000; cursor: pointer;
+  border: 0; border-right: 1px solid #ccc; border-bottom: 1px solid #ccc;
+}
+.bingo-cell.marked { background: #000; color: #fff; }
+.bingo-cell.last { outline: 3px solid #f59e0b; outline-offset: -3px; }
+.bingo-draw { display: flex; align-items: center; gap: 14px; margin-top: 20px; flex-wrap: wrap; }
+.bingo-last { font-size: 17px; }
 </style>
