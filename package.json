@@ -1,0 +1,29 @@
+{
+  "name": "game",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check && vue-tsc --noEmit",
+    "verify": "node scripts/verify.mjs --full",
+    "verify:fast": "node scripts/verify.mjs",
+    "audit:videos": "node scripts/audit-videos.mjs",
+    "extract": "node scripts/extract-legacy.mjs"
+  },
+  "dependencies": {
+    "@astrojs/vue": "^7.1.7",
+    "astro": "^7.5.3",
+    "vue": "^3.5.48"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "typescript": "^5.9.3",
+    "vue-tsc": "^3.4.4"
+  }
+}

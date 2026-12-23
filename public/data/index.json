@@ -1,0 +1,23 @@
+{
+  "generatedAt": "2026-12-23",
+  "files": {
+    "proverb.json": 116,
+    "idiom.json": 130,
+    "four-letter-vocab.json": 70,
+    "photo.json": 464,
+    "animal.json": 44,
+    "movie.json": 212,
+    "drama.json": 135,
+    "music.json": 650,
+    "stuff.json": 114,
+    "emotion.json": 55,
+    "appliance.json": 57,
+    "classic.json": 31,
+    "food.json": 72,
+    "melody.json": 37
+  },
+  "musicDeduped": 1,
+  "excluded": [
+    "hiddenList"
+  ]
+}

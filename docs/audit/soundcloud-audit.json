@@ -1,0 +1,1103 @@
+{
+  "refs": 186,
+  "unique": 186,
+  "by_status": {
+    "ok": 163,
+    "dead": 23
+  },
+  "results": {
+    "1012500850": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "BLACKPINK - Lovesick Girls by L2Share♫003"
+    },
+    "1015174678": {
+      "status": "dead",
+      "http": 404
+    },
+    "1021885099": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Red Velvet (레드벨벳) 빨간 맛 by Kpop"
+    },
+    "102789570": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "KARA - Jumping by Kosha Kamal"
+    },
+    "1028534395": {
+      "status": "dead",
+      "http": 404
+    },
+    "1044977731": {
+      "status": "dead",
+      "http": 404
+    },
+    "1050155716": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "aespa (에스파) - Next Level by L2Share♫131"
+    },
+    "105811110": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "f(x) - 첫사랑니 (rumpumpumpum) by faneeey"
+    },
+    "1061064610": {
+      "status": "dead",
+      "http": 404
+    },
+    "1063528213": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "엄정화 - Festival (인생은 아름다워).mp3 by oOs"
+    },
+    "1066292179": {
+      "status": "dead",
+      "http": 404
+    },
+    "1069737247": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "BoA (보아) - Better by 𝚅𝚒𝚅𝚒"
+    },
+    "1072224457": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "TWICE - Alcohol-Free by 수진"
+    },
+    "1076424382": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "베이비복스 (Baby V.O.X) - Killer.mp3 by oOs"
+    },
+    "1087164283": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "BTS (방탄소년단) Butter by ‎"
+    },
+    "1087496404": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Girl's Day (걸스데이) - Expectation (기대해) by Lynn"
+    },
+    "1090262587": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "여자친구(GFRIEND) _ 시간을 달려서(Rough) by GFRIEND Forever"
+    },
+    "1098221800": {
+      "status": "dead",
+      "http": 404
+    },
+    "1103164987": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "소찬휘  현명한 선택 by Duk Ge"
+    },
+    "1109677990": {
+      "status": "dead",
+      "http": 404
+    },
+    "1111899136": {
+      "status": "dead",
+      "http": 404
+    },
+    "1134414862": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "[Full Album] TWICE (트와이스) - The Feels by moocynn"
+    },
+    "1136879461": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "AESPA -  Savage by ssundays"
+    },
+    "113770653": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "SES - 너를 사랑해 (I love you) by hyeheeya2"
+    },
+    "1164027724": {
+      "status": "dead",
+      "http": 404
+    },
+    "1164027973": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "SISTAR (씨스타) - Loving U (Music Video) HD by Phi Vũ Hà"
+    },
+    "1169780656": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "IVE (아이브) - ELEVEN by L2Share♫140"
+    },
+    "1180248310": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Fire by 2NE1"
+    },
+    "1181057389": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "aespa (에스파) - Dreams Come True by L2Share♫148"
+    },
+    "1186168213": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Big Bang(빅뱅) - 하루하루(haru haru) by 휘성 팬 부계"
+    },
+    "1189330267": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "GOT the beat (Girls On Top) - Step Back by L2Share♫129"
+    },
+    "1189903570": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "IU- Hold My Hand by formyjieun"
+    },
+    "1206360904": {
+      "status": "dead",
+      "http": 404
+    },
+    "1207352614": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "🌸GIRL'S DAY - Darling by Zahira 💌"
+    },
+    "1219737598": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "STAYC - RUN2U by minasnovia"
+    },
+    "1227809347": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Big Bang - 거짓말 (Lies) by songforU"
+    },
+    "1236067441": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Red Velvet 레드벨벳 - Feel My Rhythm by adorable"
+    },
+    "1244455747": {
+      "status": "dead",
+      "http": 404
+    },
+    "1249121728": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "IVE - LOVE DIVE by shimihaxx"
+    },
+    "1253912746": {
+      "status": "dead",
+      "http": 404
+    },
+    "1258868500": {
+      "status": "dead",
+      "http": 404
+    },
+    "1259632042": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "SISTAR - SHAKE IT by byhualian"
+    },
+    "1259958352": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Psy (싸이) - That That (Prod.  Feat. SUGA of BTS) by SOOYA PINK"
+    },
+    "1260463390": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Girls On Top by BoA (보아)"
+    },
+    "1261439893": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "PSY - &#x27;Celeb&#x27; MV.mp3 by Rolando Jacinto"
+    },
+    "126544100": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Super Junior 슈퍼주니어 SORRY, SORRY(쏘리 쏘리) MUSIC VIDEO by Xcvanz"
+    },
+    "126787234": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "FX  (HOT SUMMER) by paolaorteg"
+    },
+    "127128930": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "SHINee(샤이니)   LUCIFER   MusicVideo HD by Tomoko8"
+    },
+    "1273012477": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "(여자)아이들) (G)I-DLE) -TOMBOY by Jane"
+    },
+    "1273113016": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "카라 KARA  STEP by hy"
+    },
+    "1274612752": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "우연 (coincidence) - Baby V.O.X (베이비복스) by Kitty"
+    },
+    "1274650957": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Why  - Baby V.O.X (베이비 복스) by Kitty"
+    },
+    "1275001786": {
+      "status": "dead",
+      "http": 404
+    },
+    "1279472701": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "부담 (Burden) - 백지영  (Baek Ji Young) by Ko- i"
+    },
+    "1284086521": {
+      "status": "dead",
+      "http": 404
+    },
+    "1285827775": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "god - 하늘색풍선 by 허수아비"
+    },
+    "1290059893": {
+      "status": "dead",
+      "http": 404
+    },
+    "1292606017": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "가인 - 피어나 by 안다 다 안다"
+    },
+    "1305879949": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "ITZY - SNEAKERS by 𝑐𝑎𝑙𝑖𝑠𝑡𝑖𝑎♡︎"
+    },
+    "1308346702": {
+      "status": "dead",
+      "http": 404
+    },
+    "1311630391": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "NewJeans (뉴진스) 'Attention' by fellixx97"
+    },
+    "1312291426": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "afterschool - ah by Dezzy_Boyz3"
+    },
+    "1313444692": {
+      "status": "dead",
+      "http": 404
+    },
+    "1330979155": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "러블리즈-아츄.mp3 by GOT•KARINA•WINTER"
+    },
+    "14263938": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "S.E.S - I'M YOUR GIRL by terrysiansims"
+    },
+    "14264866": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "S.E.S.- Just A Feeling by terrysiansims"
+    },
+    "144200518": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "EXO -K - Overdose [2nd Mini Album Overdose 중독] by AmaliaKim"
+    },
+    "146262128": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Miss A - Hush by _Eyeliner04"
+    },
+    "159956106": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Block B - 4th Mini Album 'HER' [Full Audio] by vanusmin4"
+    },
+    "161290970": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Sistar-Touch My Body by wahyu_putra"
+    },
+    "162756433": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "WINNER - Don't Flirt (2014 S/S Album Debut) by Pkhonie LttG"
+    },
+    "163650637": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "WINNER - Empty by Korean pop"
+    },
+    "168303712": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "소찬휘 Tears by young hwan Lee 1"
+    },
+    "179287912": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "BABY V.O.X - Doll by @InRsk17"
+    },
+    "182668290": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Sistar - Alone [EASY ROM. HAN. LYRICS] by baekhyunee_exo"
+    },
+    "184133116": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Bo Peep Bo Peep - T-ARA by Super Music Channel"
+    },
+    "186152641": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "GFriend - Glass Bead by k.i.s"
+    },
+    "19741821": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "H.O.T - 빛 by Junior0612"
+    },
+    "208396513": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "BIGBANG - BANG BANG BANG by G-Dragon Bigbang"
+    },
+    "228801674": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "BoA - No 1 by EchaRae BestfriendSone"
+    },
+    "235412131": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "DADDY - PSY ft. CL by NHLluan1"
+    },
+    "236595916": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "GFriend - 오늘부터 우리는 (Me Gustas Tu) by seuungcheol"
+    },
+    "241371402": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Shinhwa (신화) - Perfect Man by zabelle"
+    },
+    "241539138": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "PSY - GENTLEMAN M-V.mp3 by kyera johnson"
+    },
+    "25106333": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "SNSD - Into The New World (다시 만난 세계) by Jeau Jy Hervil"
+    },
+    "260229014": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Toy - Block B by Kohkunut"
+    },
+    "26754688": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Miss A - Bad Girl, Good Girl (MV) by laura-bothner"
+    },
+    "267873747": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "EXO - LOVE ME RIGHT & TENDER LOVE & FIRST LOVE by Rays2008"
+    },
+    "270840757": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Girls' Generation (소녀시대)- Kissing You by roughgxrl_"
+    },
+    "271919660": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Girls' Generation SNSD - Gee by Key."
+    },
+    "277386211": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "BLACKPINK - BOOMBAYAH (붐바야) by ゆめこちゃん〜🎀"
+    },
+    "290811457": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "PLAYING WITH FIRE - BLACK PINK (불장난) by Isablem"
+    },
+    "292312291": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "EXO - Monster & Artificial Love & Cloud 9 by rain52"
+    },
+    "300345638": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "지오디 - 촛불하나 by alittlewizard"
+    },
+    "308869497": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Red Velvet - Ice Cream Cake (Full Album) by Patience"
+    },
+    "309075251": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "젝스키스 (Sechskies)- 커플 (COUPLE) by 1667"
+    },
+    "30956415": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "베이비 복스 II - 01 야야야 by blur365"
+    },
+    "313362462": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "T-ara & Supernova(티아라 & 초신성) _ TTL (TIME TO LOVE) MV by ☆ＳＨＩＮＯ☆"
+    },
+    "3140503": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Shinee - love like oxygen by shineelovely"
+    },
+    "316022340": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "REALLY REALLY - WINNER by SONGABTME"
+    },
+    "321911450": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "New Face - PSY by HYPER_NAM5"
+    },
+    "326361005": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "젝스키스 (Sechs Kies) -  사나이 가는길 (품생품사) (Original) by BLUEMINT MELODIES2016"
+    },
+    "329465123": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "BLACKPINK - 마지막처럼 (AS IF ITS YOUR LAST) by Isablem"
+    },
+    "330263309": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Crazy - 4Minute by Crystal W. Zid"
+    },
+    "331759958": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "TWICE (트와이스) - CHEER UP & 소중한 사랑 & Touchdown by lime87"
+    },
+    "331764695": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "TWICE (트와이스) - KNOCK KNOCK & 녹아요 & 1 TO 10 by apple76"
+    },
+    "332097298": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "체리필터 - 낭만 고양이 by cruze guns"
+    },
+    "332281656": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "BoA-My Name by Kennedi Talbert"
+    },
+    "336210003": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "WINNER - LOVE ME LOVE ME by L2Share♫56"
+    },
+    "3418256": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Hyori Lee~Chitty Chitty Bang Bang (Feat.Ceejay of Freshboyz) by TingTing621"
+    },
+    "342676266": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Block B - YESTERDAY by Jenny"
+    },
+    "348107301": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "INFINITE - 내꺼하자 (Be Mine) by ImperiusDota2"
+    },
+    "357036032": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Red Velvet (레드벨벳) - 피카부 (Peek-A-Boo), 봐 (Look), I Just, Kingdom Come, 두 번째 데이트 (My Second Date) by L2Share♫52"
+    },
+    "37044876": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "현아(4minute) - Bubble Pop!.m4r by Minnie Puengwattana"
+    },
+    "377373308": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "BIGBANG - 마지막 인사 LAST FAREWELL  MV by sugamzexo"
+    },
+    "379526333": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Jessi(제시)-   Gucci by 𝓐𝓷𝓪"
+    },
+    "379584962": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Red Velvet - Dumb Dumb by boatbanana"
+    },
+    "383777879": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Uhm Jung Hwa - I Don't Know 엄정화 - 몰라 by Rebszs"
+    },
+    "384758645": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Lee Hyo Ri (이효리) - U-Go-Girl (유고걸) (With. 낯선) by Ganbolor Tamir"
+    },
+    "384882347": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "CHUNG HA - Roller Coaster by L2Share♫66"
+    },
+    "386113262": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Twice All Title Song (Like Ooh Ahh,Cheer Up,TT,Knock Knock,Signal,Likey,Heart Shaker) by rinby"
+    },
+    "41230887": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "신화-으쌰으쌰 by beaglewiggle"
+    },
+    "4130552": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "O-Jung-Ban-Hab-DBSK by Liarya"
+    },
+    "41633060": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Shinee-sherlock2 by jjongyu"
+    },
+    "433086381": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Baek Ji Young - My Ears Candy (Ft. Taecyeon) AUDIO + LYRICS by Jeon Lizzy"
+    },
+    "43406435": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Shinhwa - Wild Eyes by Absolut Shinhwa"
+    },
+    "46029376": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "KARA - Mr. by lmDaawn"
+    },
+    "481771782": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Red Velvet - Power Up, 한 여름의 크리스마스 (With You), Mr. E, Blue Lemonade, Hit That Drum by L2Share♫49"
+    },
+    "483033243": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Hot Issue by Aylanne"
+    },
+    "51867015": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "IU(아이유) _ YOU&I(너랑나) by leggotunglei"
+    },
+    "525008298": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "TWICE - YES or YES by Spring Beep: Boop 3"
+    },
+    "536496531": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "H.O.T. - Haengbok (Happiness) by J Yu"
+    },
+    "543730305": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "대쉬 (Dash)- 백지영 (Baek Ji Young) by Ko- i"
+    },
+    "544312551": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "EXO - Love Shot by L2ShareEXO♫2"
+    },
+    "55053644": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "싸이 - 강남스타일 by cande1228"
+    },
+    "55147019": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Snsd 01 - Oh by SNSDCOMMUNITY"
+    },
+    "55263453": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Fx - Electric shock by cmr_04"
+    },
+    "553362567": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "CHUNGHA - Gotta Go (벌써 12시) by L2Share♫52"
+    },
+    "56278949": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "God-05-니가 있어야 할 곳-192k by chae_e"
+    },
+    "5902093": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Himnae by asukal10a"
+    },
+    "5902101": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Ring Ding Dong by asukal10a"
+    },
+    "59316261": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Miss A - Goodbye Baby by Miss Hero"
+    },
+    "59337644": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "H.O.T 'We Are The Future' by Aehyu"
+    },
+    "600933039": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "BLACKPINK - Kill This Love by L2Share♫81"
+    },
+    "609621186": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "TWICE (트와이스) - FANCY by L2ShareTWICE"
+    },
+    "612580995": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "BTS - Boy With Luv ft. Halsey [ON THE LOOP] by DIVEin💎3"
+    },
+    "626928921": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "이효리 10minutes by SNOW K"
+    },
+    "63739851": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Remaster JINY 02.베이비복스 - Get Up by milhoiconan"
+    },
+    "650416940": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Girls day: something by $K"
+    },
+    "65243094": {
+      "status": "dead",
+      "http": 404
+    },
+    "658401137": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "GFRIEND (여자친구)-  Navillera by GFRIEND_OFFICIAL♪2"
+    },
+    "671084717": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "TEEN TOP(틴탑) No More Perfume On You(향수 뿌리지마) MV by xqvnq_"
+    },
+    "709801144": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "BTS - RUN by L2ShareBTS♫3"
+    },
+    "719935108": {
+      "status": "dead",
+      "http": 404
+    },
+    "732683581": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Red Velvet (레드벨벳) - Psycho by L2Share♫95"
+    },
+    "73644824": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "KARA - LUPIN(루팡) by Etsuko Hime"
+    },
+    "755492494": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "After School - Diva by happystrawberry"
+    },
+    "76642545": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "쿵따리 샤바라 by user845643513"
+    },
+    "773319652": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "ITZY - WANNABE by Zii Kaka Music"
+    },
+    "799878451": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "엄정화(Uhm Jung Hwa) - 포이즌(Poison) by ℮"
+    },
+    "805377256": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "이정현 (Lee Jung Hyun) - 반 (Ban) by ℮"
+    },
+    "829171744": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "비 (RAIN) - 깡 (GANG) by ʙʙ"
+    },
+    "832086130": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "TWICE - MORE & MORE by L2ShareTWICE"
+    },
+    "836919817": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "이정현_바꿔 by 심심한상수리나무"
+    },
+    "836922079": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "이정현_와 by 심심한상수리나무"
+    },
+    "848851441": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "선미 (SUNMI) - pporappippam (보라빛 밤) by L2Share♫106"
+    },
+    "869958037": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "AudioCover_2PM _10 out of 10(10점 만점에 10점)_ M_V(MP3_70K) by infinitesgirlsday"
+    },
+    "890276920": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "ITZY - Intro + DALLA DALLA + ICY + WANNABE + Intro + Not Shy by BLACKPINK BLINK 3"
+    },
+    "89909170": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "T-ara - SEXY LOVE by babyqueeners"
+    },
+    "908601841": {
+      "status": "dead",
+      "http": 404
+    },
+    "917043074": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "가시나- 선미 by 잡덕"
+    },
+    "918044914": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "트와이스 (TWICE) - I CAN'T STOP ME by Hey it's me Anna"
+    },
+    "922169929": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "BTS - Dynamite 1 Hour by DEAD MAYHEM."
+    },
+    "927932296": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "IU ft. 2AM Seulong - Nagging (잔소리) by zeightv"
+    },
+    "93174099": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Bad girls - Lee Hyori by Thu Minh Khôngđườngcong"
+    },
+    "958559656": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "IU - Twenty Three by 탱탱"
+    },
+    "974908120": {
+      "status": "dead",
+      "http": 404
+    },
+    "979452283": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Girlsday Twinkle Twinkle by ceyi"
+    },
+    "979465156": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Girlsday Ring My Bell by ceyi"
+    },
+    "98206426": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "SNSD - Tell Me Your Wish (Genie) by Brigita Tata"
+    },
+    "98410175": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "신화Shinhwa_Brand New by Littlemonkey"
+    },
+    "98410558": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "신화Shinhwa_I Pray For You by Littlemonkey"
+    },
+    "98502611": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "BoA - Atlantis Princess by user718542716"
+    },
+    "991108858": {
+      "status": "dead",
+      "http": 404
+    },
+    "992364253": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Hyuna Im Not Cool Lyrics (현아 Im Not Cool 가사) by L2♫KPOP♫12"
+    },
+    "995974900": {
+      "status": "ok",
+      "http": 200,
+      "sc_title": "Full Album SHINee 샤이니  Dont Call Me by Song Yu-Ni"
+    }
+  },
+  "non_ok_items": [
+    {
+      "singer": "핑클",
+      "music": "내 남자 친구에게",
+      "youtube_id": "YI8n7WYhU9E",
+      "soundcloud_id": "719935108",
+      "status": "dead",
+      "http": 404
+    },
+    {
+      "singer": "핑클",
+      "music": "Now",
+      "youtube_id": "0zoY7T7jLpY",
+      "soundcloud_id": "1313444692",
+      "status": "dead",
+      "http": 404
+    },
+    {
+      "singer": "핑클",
+      "music": "늘 지금처럼",
+      "youtube_id": "-0tYSbrlNoE",
+      "soundcloud_id": "1111899136",
+      "status": "dead",
+      "http": 404
+    },
+    {
+      "singer": "S.E.S",
+      "music": "꿈을 모아서",
+      "youtube_id": "3LUmDZz2m04",
+      "soundcloud_id": "1290059893",
+      "status": "dead",
+      "http": 404
+    },
+    {
+      "singer": "EXO",
+      "music": "으르렁",
+      "youtube_id": "VMKeCj6RZN8",
+      "soundcloud_id": "1044977731",
+      "status": "dead",
+      "http": 404
+    },
+    {
+      "singer": "아이유(IU)",
+      "music": "Celebrity",
+      "youtube_id": "es6bbfAjk3I",
+      "soundcloud_id": "974908120",
+      "status": "dead",
+      "http": 404
+    },
+    {
+      "singer": "OH MY GIRL",
+      "music": "Dun Dun Dance",
+      "youtube_id": "wkVlb8rSies",
+      "soundcloud_id": "1061064610",
+      "status": "dead",
+      "http": 404
+    },
+    {
+      "singer": "OH MY GIRL",
+      "music": "살짝 설렜어 (Nonstop)",
+      "youtube_id": "ztmOmJrTF5c",
+      "soundcloud_id": "1098221800",
+      "status": "dead",
+      "http": 404
+    },
+    {
+      "singer": "OH MY GIRL",
+      "music": "Dolphin",
+      "youtube_id": "4JJFrjkRxmo",
+      "soundcloud_id": "1275001786",
+      "status": "dead",
+      "http": 404
+    },
+    {
+      "singer": "ITZY",
+      "music": "달라달라",
+      "youtube_id": "miqQAzOXPBo",
+      "soundcloud_id": "1206360904",
+      "status": "dead",
+      "http": 404
+    },
+    {
+      "singer": "aespa (에스파)",
+      "music": "Black Mamba",
+      "youtube_id": "BL-aIpCLWnU",
+      "soundcloud_id": "1066292179",
+      "status": "dead",
+      "http": 404
+    },
+    {
+      "singer": "제시(Jessi)",
+      "music": "눈누난나",
+      "youtube_id": "ch-b-pfz30U",
+      "soundcloud_id": "908601841",
+      "status": "dead",
+      "http": 404
+    },
+    {
+      "singer": "제시(Jessi)",
+      "music": "ZOOM",
+      "youtube_id": "KXLCwmBVvwY",
+      "soundcloud_id": "1258868500",
+      "status": "dead",
+      "http": 404
+    },
+    {
+      "singer": "H.O.T",
+      "music": "캔디",
+      "youtube_id": "BaQDN_Ex9L4",
+      "soundcloud_id": "1015174678",
+      "status": "dead",
+      "http": 404
+    },
+    {
+      "singer": "애프터스쿨",
+      "music": "Bang",
+      "youtube_id": "OIVfaEA-tsY",
+      "soundcloud_id": "1109677990",
+      "status": "dead",
+      "http": 404
+    },
+    {
+      "singer": "티아라",
+      "music": "너 때문에 미쳐",
+      "youtube_id": "isYuJ1s8uHI",
+      "soundcloud_id": "1308346702",
+      "status": "dead",
+      "http": 404
+    },
+    {
+      "singer": "티아라",
+      "music": "Roly-Poly",
+      "youtube_id": "sF2quESVb9Y",
+      "soundcloud_id": "1164027724",
+      "status": "dead",
+      "http": 404
+    },
+    {
+      "singer": "티아라",
+      "music": "Lovey-Dovey",
+      "youtube_id": "qZmNxCx01T8",
+      "soundcloud_id": "65243094",
+      "status": "dead",
+      "http": 404
+    },
+    {
+      "singer": "브라운 아이드 걸스",
+      "music": "Abracadabra",
+      "youtube_id": "I8ciDS40Ujk",
+      "soundcloud_id": "1284086521",
+      "status": "dead",
+      "http": 404
+    },
+    {
+      "singer": "(여자)아이들",
+      "music": "덤디덤디",
+      "youtube_id": "IZwze68yHuM",
+      "soundcloud_id": "1253912746",
+      "status": "dead",
+      "http": 404
+    },
+    {
+      "singer": "선미",
+      "music": "꼬리",
+      "youtube_id": "6_vDL6_aVm8",
+      "soundcloud_id": "991108858",
+      "status": "dead",
+      "http": 404
+    },
+    {
+      "singer": "Apink",
+      "music": "FIVE",
+      "youtube_id": "xBGdw0CkUWg",
+      "soundcloud_id": "1244455747",
+      "status": "dead",
+      "http": 404
+    },
+    {
+      "singer": "STAYC (스테이씨)",
+      "music": "ASAP",
+      "youtube_id": "NsY-9MCOIAQ",
+      "soundcloud_id": "1028534395",
+      "status": "dead",
+      "http": 404
+    }
+  ]
+}

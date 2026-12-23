@@ -1,0 +1,45 @@
+---
+import Base from '../layouts/Base.astro';
+import AdSlot from '../components/AdSlot.astro';
+import { games, siteTitle } from '../lib/games';
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+---
+<Base>
+  <h1>{siteTitle}</h1>
+  <p>
+    친구, 가족, 동료와 모였을 때 휴대폰 하나로 바로 시작할 수 있는 퀴즈 게임 모음입니다.
+    노래 맞추기부터 라이어 게임까지, 주제와 문제 수만 고르면 됩니다.
+  </p>
+  <div class="grid">
+    {games.map((g) => (
+      <a class="card" href={`${base}games/${g.slug}/`}>
+        <span class="emoji">{g.emoji}</span>
+        <strong>{g.title}</strong>
+        <span class="summary">{g.summary}</span>
+      </a>
+    ))}
+  </div>
+  <AdSlot slot="home-bottom" />
+  <h2>어떻게 놀면 좋을까요?</h2>
+  <p>
+    둘이서 가볍게 할 때는 노래 맞추기나 초성 게임이 좋고, 여럿이 모였을 때는 스피드 게임이나
+    라이어 게임처럼 팀과 역할이 나뉘는 게임이 분위기를 살립니다. 각 게임 페이지에 규칙과
+    진행 팁을 적어 두었으니 처음 하는 사람도 바로 시작할 수 있습니다.
+  </p>
+</Base>
+<style>
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+    gap: 12px;
+    margin: 24px 0;
+  }
+  .card {
+    display: flex; flex-direction: column; gap: 6px;
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 16px; padding: 18px; text-decoration: none; color: var(--text);
+  }
+  .card:hover { border-color: var(--accent); }
+  .emoji { font-size: 30px; }
+  .summary { color: var(--muted); font-size: 14px; }
+</style>

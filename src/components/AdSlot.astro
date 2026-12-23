@@ -1,0 +1,11 @@
+---
+// 광고 슬롯 자리. 실제 광고 코드는 승인 후 운영자가 직접 넣는다.
+// 비어 있을 때는 화면에 아무것도 보이지 않는다.
+interface Props { slot: string }
+const { slot } = Astro.props;
+---
+<div class="ad-slot" data-ad-slot={slot} aria-hidden="true"></div>
+<style>
+  .ad-slot:empty { display: none; }
+  .ad-slot { margin: 24px 0; text-align: center; }
+</style>

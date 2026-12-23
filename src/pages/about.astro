@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro';
+import { games } from '../lib/games';
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+---
+<Base title="소개" description="퀴즈 게임 모음 소개와 게임 목록">
+  <h1>소개</h1>
+  <p>
+    이 사이트는 모임에서 가볍게 즐길 수 있는 퀴즈 게임을 모아 둔 곳입니다.
+    앱을 설치하거나 회원가입을 하지 않아도 브라우저에서 바로 시작할 수 있습니다.
+  </p>
+  <p>
+    노래·영화·드라마 문제는 공개된 영상을 임베드 방식으로 재생합니다.
+    재생되지 않는 영상은 주기적으로 점검해 출제 목록에서 제외하고 있습니다.
+  </p>
+  <h2>게임 목록</h2>
+  <ul>
+    {games.map((g) => (
+      <li><a href={`${base}games/${g.slug}/`}>{g.title}</a> - {g.summary}</li>
+    ))}
+  </ul>
+  <h2>문의</h2>
+  <p>운영자 연락처는 도메인과 함께 확정되는 대로 이 자리에 게시합니다.</p>
+</Base>
