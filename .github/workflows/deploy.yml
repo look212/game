@@ -27,8 +27,8 @@ jobs:
       - run: npm run verify
       - name: Build for GitHub Pages
         env:
-          SITE_URL: https://look212.github.io
-          BASE_PATH: /game/
+          SITE_URL: https://noriquiz.com
+          BASE_PATH: /
         run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:
