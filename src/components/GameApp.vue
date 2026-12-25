@@ -608,7 +608,7 @@ function nextReveal() {
           <button type="button" class="chip" @click="stopAll">⏹ 정지</button>
         </div>
         <button
-          v-if="coverOn && !revealed"
+          v-if="coverOn"
           type="button"
           class="video-cover"
           @click="coverOn = false"
@@ -619,7 +619,7 @@ function nextReveal() {
         <div v-else class="cover-toggle-row">
           <button type="button" class="chip" @click="coverOn = true">영상 다시 가리기</button>
         </div>
-        <div :class="{ 'players-hidden': coverOn && !revealed }">
+        <div :class="{ 'players-hidden': coverOn }">
           <div v-for="(a, i) in current.audios" :key="`${index}-${i}`" class="player-wrap">
             <div :id="`yt-player-${i}`"></div>
           </div>
@@ -631,7 +631,7 @@ function nextReveal() {
       </div>
 
       <div v-if="!revealed" class="btn-row">
-        <button type="button" class="primary" @click="revealed = true">정답 보기</button>
+        <button type="button" class="primary" @click="revealed = true; coverOn = false">정답 보기</button>
       </div>
       <div v-else class="result-box">
         <p class="answer">{{ current.answer }}</p>
